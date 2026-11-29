@@ -9,14 +9,14 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-11-28** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-11-29** (UTC).
 Back to the [main page](../README.md).
 
-1044 of 3930 papers carry venue evidence.
+1046 of 3930 papers carry venue evidence.
 
-## Top-tier venues (712)
+## Top-tier venues (714)
 
-### EMNLP (218)
+### EMNLP (219)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ Back to the [main page](../README.md).
 |**2026-08-29**|HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding|EMNLP 2026|Synthetic Preference Data|[2608.29120](https://arxiv.org/abs/2608.29120)|
 |**2026-08-28**|MERIT: Mitigating Exposure Bias in Generative XMC for User-Interest Propensity Modeling|EMNLP 2026|Self-Refine & Self-Correction|[2608.28931](https://arxiv.org/abs/2608.28931)|
 |**2026-08-28**|The Illusion of $\textit{What If}$: Evaluating the Breakdown of Counterfactual Reasoning in LLMs|EMNLP 2026|Text Quality Evaluation|[2608.27953](https://arxiv.org/abs/2608.27953)|
+|**2026-08-28**|Stranger, Fan, or Peer? A Systematic Study on the Role of Interlocutor in Persona-Based Dialogue Generation|EMNLP 2026|Text Quality Evaluation|[2608.28467](https://arxiv.org/abs/2608.28467)|
 |**2026-08-27**|STAR : Sentence Translation Alignment Rate for Document-to-Document Machine Translation|EMNLP 2026|Reward & Value Models|[2608.27161](https://arxiv.org/abs/2608.27161)|
 |**2026-08-27**|INSPIRE: An Internalize-Then-Improve Approach for Example-Driven Mathematical Reasoning|EMNLP 2026|Reward & Value Models|[2608.27501](https://arxiv.org/abs/2608.27501)|
 |**2026-08-27**|Multi-Expert Conformal Risk Control for Pairwise LLM Judging in Open-Ended Dialogue|EMNLP 2026|Text Quality Evaluation|[2608.26529](https://arxiv.org/abs/2608.26529)|
@@ -533,10 +534,11 @@ Back to the [main page](../README.md).
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
-### AAAI (68)
+### AAAI (69)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-10-28**|Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT|AAAI 2026|Text Quality Evaluation|[2610.38975](https://arxiv.org/abs/2610.38975)|
 |**2026-10-09**|Personalized Federated Direct Preference Optimization via LoRA Adapters|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2610.12885](https://arxiv.org/abs/2610.12885)|
 |**2026-08-23**|"I want to be pushed, I want to grow": Enabling social workers to design evaluations of LLM augmentation in their work|AAAI 2026|Text Quality Evaluation|[2608.22459](https://arxiv.org/abs/2608.22459)|
 |**2026-07-18**|A Method for Learning Value Systems in Generative AI|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2607.16903](https://arxiv.org/abs/2607.16903)|

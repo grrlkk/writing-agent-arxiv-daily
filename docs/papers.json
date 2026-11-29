@@ -12,14 +12,14 @@
    "Text Quality Evaluation": 687,
    "Writing Agent": 524
   },
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "venue_tiers": {
    "demo": 12,
    "findings": 98,
-   "none": 2886,
+   "none": 2884,
    "other": 39,
    "strong": 41,
-   "top": 712,
+   "top": 714,
    "workshop": 142
   }
  },
@@ -5655,8 +5655,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -7857,7 +7859,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28379,8 +28381,9 @@
     "primary_category": "cs.CL",
     "published": "2026-09-21",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -28423,8 +28426,10 @@
     "primary_category": "cs.SE",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -28459,8 +28464,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31084,9 +31091,11 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "Conference"
+     ],
+     "venue": "Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks",
      "year": 2026
     },
     "status": "accepted",
@@ -31123,7 +31132,7 @@
     "primary_category": "cs.SE",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31158,7 +31167,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -49318,9 +49327,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49330,8 +49342,8 @@
     "track": "main",
     "updated": "2026-09-04",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.27501v2"
    },
@@ -49353,11 +49365,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
+      "JournalArticle",
       "Review"
      ],
-     "venue": "",
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49367,8 +49380,8 @@
     "track": "findings",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to Findings of EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.27505v2"
    },
@@ -56283,8 +56296,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56323,8 +56338,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56362,8 +56379,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56405,8 +56424,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56441,9 +56462,12 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -56453,8 +56477,8 @@
     "track": "main",
     "updated": "2026-09-29",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to EMNLP 2026 Main Conference",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2609.36748v1"
    },
@@ -56477,8 +56501,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56515,8 +56541,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56553,8 +56581,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56592,9 +56622,11 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -56604,8 +56636,8 @@
     "track": "findings",
     "updated": "2026-09-29",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted at EMNLP 2026 (Findings)",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2609.37361v1"
    },
@@ -56631,8 +56663,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56689,8 +56723,10 @@
     "primary_category": "cs.CV",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56727,8 +56763,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -65079,7 +65117,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -65115,7 +65153,7 @@
     "primary_category": "eess.AS",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -65154,7 +65192,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -65200,7 +65238,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -65237,7 +65275,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -77151,7 +77189,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-17",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -77545,9 +77583,11 @@
     "primary_category": "cs.AI",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -77557,8 +77597,8 @@
     "track": "findings",
     "updated": "2026-08-28",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026 Findings, Long Paper",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.28229v1"
    },
@@ -78572,8 +78612,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78611,8 +78653,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78650,8 +78694,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78688,8 +78734,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78733,8 +78781,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -80193,7 +80243,7 @@
     "primary_category": "cs.AR",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -80229,9 +80279,11 @@
     "primary_category": "cs.RO",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "Conference"
+     ],
+     "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
      "year": 2026
     },
     "status": "unknown",
@@ -80267,7 +80319,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -92002,8 +92054,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-23",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92040,8 +92094,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92080,8 +92136,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92116,8 +92174,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -94362,7 +94422,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -94408,7 +94468,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -94444,7 +94504,7 @@
     "primary_category": "cs.ET",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -94478,7 +94538,7 @@
     "primary_category": "cs.SE",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -103692,11 +103752,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
+      "JournalArticle",
       "Review"
      ],
-     "venue": "",
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -103706,8 +103767,8 @@
     "track": "findings",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to Findings of EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.27505v2"
    },
@@ -104467,7 +104528,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-22",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -104659,8 +104720,10 @@
     "primary_category": "cs.CV",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -104698,8 +104761,10 @@
     "primary_category": "cs.CV",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -105766,7 +105831,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -118861,8 +118926,10 @@
     "primary_category": "q-fin.PM",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -120677,8 +120744,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -122672,7 +122741,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-13",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -122708,7 +122777,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -122746,7 +122815,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -139673,8 +139742,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -139717,9 +139788,11 @@
     "primary_category": "cs.AI",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -139729,8 +139802,8 @@
     "track": "main",
     "updated": "2026-08-28",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted by EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.27953v1"
    },
@@ -139756,8 +139829,10 @@
     "primary_category": "cs.CR",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -139795,9 +139870,11 @@
     "primary_category": "cs.CL",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -139807,8 +139884,8 @@
     "track": "findings",
     "updated": "2026-08-28",
     "venue": "EMNLP",
-    "venue_evidence": "14 pages, accepted to EMNLP 2026 Findings. Code: https://github.com/Atiyahsama/HiFTS",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.28407v1"
    },
@@ -139831,21 +139908,24 @@
     "primary_category": "cs.CL",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "Persona-based dialogue systems are usually conditioned on speaker biography, but dialogues involve at least two participants, and who has access to whose biography can vary across training, inference, and evaluation. Prior work often neglected these aspects, obscuring mechanisms that only appear when biography visibility is toggled separately across training, inference, and evaluation, a three-stage factorisation that prior work has largely treated as a single factor. We study this factorisation on a dataset of dialogues paired with speaker's biographies, varying whether the target and interlocutor speakers see each other's biographies during training and inference, and using an LLM as a judge to perform author identification. We find that (i) training-time visibility, more than inference-time visibility, determines whether models express persona traits through dialogue or fall back on copying biographical text (a known problem/phenomenon in persona-based generation); (ii) models trained with interlocutor-biography visibility copy less target-biographical text than models trained without it, while changing visibility only at inference time has a less consistent effect; and (iii) under asymmetric disclosure, where only the interlocutor sees the target biography, target content leaks into interlocutor turns more often, and dialogues containing such traces are easier for the judge to identify, especially when interlocutor turns are visible. These results suggest that biography leakage into generated turns is an artefact of how interlocutor visibility is configured across training and inference, and separating the three stages is necessary.",
-    "tier": "none",
+    "tier": "top",
     "title": "Stranger, Fan, or Peer? A Systematic Study on the Role of Interlocutor in Persona-Based Dialogue Generation",
-    "track": "",
+    "track": "main",
     "updated": "2026-08-28",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "EMNLP",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2608.28467v1"
    },
    "2608.29030": {
@@ -144819,8 +144899,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -144855,8 +144937,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -144889,8 +144973,10 @@
     "primary_category": "cs.CE",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -144929,8 +145015,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -144964,9 +145052,12 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -144976,8 +145067,8 @@
     "track": "main",
     "updated": "2026-10-27",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted as an EMNLP Main 2026 short paper (2676). v2: Improve graph labels. v3: Correct theoretical argument",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2609.37577v3"
    },
@@ -145004,8 +145095,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -149557,7 +149650,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149605,7 +149698,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149640,21 +149733,24 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "Dungeons & Dragons (D&D) is a tabletop roleplaying game (TTRPG) in which a group of players, guided by a Game Master, roleplay a fantasy adventure with simulated combat and improvisational narrative. In D&D, an encounter is a single instance of simulated combat, where the players must use their characters to attempt to defeat a selection of enemy characters that the GM controls. D&D has multiple systems that approximate encounter difficulty by summing individual difficulty values that designers predefine for each enemy. However, since players and enemies can have a wide variety of capabilities, encounter difficulty depends on more than just the estimated difficulty of each monster. For example, these metrics do not account for positioning and dungeon layout, the synergies between monster abilities, and player party composition. We have created a tool, Mage-Hand, that can simulate D&D encounters semi-randomly using Foundry Virtual Tabletop, a virtual tabletop (VTT) system. In this paper, we show that our tool's simulated winrates have a strong correlation with D&D's published difficulty evaluation metrics, while also better aligning with some players' reported experiences.",
-    "tier": "none",
+    "tier": "top",
     "title": "Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT",
-    "track": "",
+    "track": "main",
     "updated": "2026-10-28",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "AAAI",
+    "venue_evidence": "Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2610.38975v1"
    },
    "2610.39264": {
@@ -149678,7 +149774,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149718,7 +149814,7 @@
     "primary_category": "cs.HC",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -149809,7 +149905,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
@@ -172204,8 +172300,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-30",
-     "types": [],
+     "checked": "2026-11-29",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -173088,7 +173186,7 @@
     "primary_category": "cs.HC",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [
       "Review"
      ],
@@ -173126,7 +173224,7 @@
     "primary_category": "cs.HC",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-10-30",
+     "checked": "2026-11-29",
      "types": [],
      "venue": "",
      "year": 2026
