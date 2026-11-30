@@ -9,14 +9,14 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-11-29** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-11-30** (UTC).
 Back to the [main page](../README.md).
 
-1046 of 3930 papers carry venue evidence.
+1050 of 3930 papers carry venue evidence.
 
-## Top-tier venues (714)
+## Top-tier venues (718)
 
-### EMNLP (219)
+### EMNLP (223)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
@@ -77,12 +77,15 @@ Back to the [main page](../README.md).
 |**2026-09-01**|MemeCULT-1K: Benchmarking South Asian Cultural Context and Humor Understanding of Multimodal Models|EMNLP 2026|Text Quality Evaluation|[2609.01772](https://arxiv.org/abs/2609.01772)|
 |**2026-09-01**|AnalysisBank: An Expert Analysis Pattern Library for Financial Report Generation|EMNLP 2026|Writing Agent|[2609.00818](https://arxiv.org/abs/2609.00818)|
 |**2026-08-31**|Quantifying and Mitigating Korean Jamo-Level Typographical Vulnerabilities in Large Language Models|EMNLP 2026|Korean Writing & NLP|[2608.30229](https://arxiv.org/abs/2608.30229)|
+|**2026-08-31**|VIBE: Video Instruction-aligned Background music gEneration|EMNLP 2026|Reward & Value Models|[2608.30125](https://arxiv.org/abs/2608.30125)|
+|**2026-08-31**|BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks|EMNLP 2026|Reward & Value Models|[2608.30724](https://arxiv.org/abs/2608.30724)|
 |**2026-08-31**|HSRM: Hidden-State Reward Models for Test-Time Verification|EMNLP 2026|Reward & Value Models|[2608.30841](https://arxiv.org/abs/2608.30841)|
 |**2026-08-31**|PRO-Step: Step-level Process Reward Optimization for Retrieval-Augmented Generation|EMNLP 2026|Reward & Value Models|[2609.01658](https://arxiv.org/abs/2609.01658)|
 |**2026-08-31**|When and What to Teach: Budget-Aware Online Adaptation for Web Agents|EMNLP 2026|Reward & Value Models|[2609.05513](https://arxiv.org/abs/2609.05513)|
 |**2026-08-31**|Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation|EMNLP 2026|Synthetic Preference Data, Text Quality Evaluation|[2609.02942](https://arxiv.org/abs/2609.02942)|
 |**2026-08-31**|TRIPPULSE: Multi-Agent Travel Planning with Review-Grounded Reasoning|EMNLP 2026|Text Quality Evaluation|[2608.30924](https://arxiv.org/abs/2608.30924)|
 |**2026-08-31**|Validity-Aware Jailbreak Evaluation for Large Language Models|EMNLP 2026|Text Quality Evaluation|[2609.00498](https://arxiv.org/abs/2609.00498)|
+|**2026-08-31**|From Final Artifacts to Trajectories: Retrospective Process Supervision for Evidence-Grounded Long-Form Generation|EMNLP 2026|Writing Agent|[2608.30461](https://arxiv.org/abs/2608.30461)|
 |**2026-08-31**|Hidden Threat in Synthetic Data: Covert Targeted Bias Injection through Benign Text|EMNLP 2026|Writing Agent|[2608.30619](https://arxiv.org/abs/2608.30619)|
 |**2026-08-30**|En-ViMedNER: An English-Vietnamese Parallel Biomedical Corpus with UMLS Semantic Type Annotations|EMNLP 2026|Iterative Revision & Text Editing|[2608.29890](https://arxiv.org/abs/2608.29890)|
 |**2026-08-30**|Confident but Wrong: A Constrained Decoding Diagnostic for Low-Resource Automatic Post-Editing|EMNLP 2026|Iterative Revision & Text Editing|[2609.29680](https://arxiv.org/abs/2609.29680)|
@@ -90,6 +93,7 @@ Back to the [main page](../README.md).
 |**2026-08-30**|EVAR: Evidence-Validated Hypothesis Admission for Budget-Aware Narrative Reasoning|EMNLP 2026|Semantic Drift & Faithfulness|[2608.29835](https://arxiv.org/abs/2608.29835)|
 |**2026-08-30**|JPO: Juris Policy Optimization for Structured Legal Reasoning in Criminal Judgment Prediction|EMNLP 2026|Text Quality Evaluation|[2608.29616](https://arxiv.org/abs/2608.29616)|
 |**2026-08-29**|HEAR Who Said What: Unlocking Speaker-Attributed Reasoning via Counterfactual Voice Grounding|EMNLP 2026|Synthetic Preference Data|[2608.29120](https://arxiv.org/abs/2608.29120)|
+|**2026-08-29**|JudgePanel: A Compact Judge with Panel Deliberation via Adaptive Multi-Reward Reinforcement Learning|EMNLP 2026|Text Quality Evaluation|[2608.29168](https://arxiv.org/abs/2608.29168)|
 |**2026-08-28**|MERIT: Mitigating Exposure Bias in Generative XMC for User-Interest Propensity Modeling|EMNLP 2026|Self-Refine & Self-Correction|[2608.28931](https://arxiv.org/abs/2608.28931)|
 |**2026-08-28**|The Illusion of $\textit{What If}$: Evaluating the Breakdown of Counterfactual Reasoning in LLMs|EMNLP 2026|Text Quality Evaluation|[2608.27953](https://arxiv.org/abs/2608.27953)|
 |**2026-08-28**|Stranger, Fan, or Peer? A Systematic Study on the Role of Interlocutor in Persona-Based Dialogue Generation|EMNLP 2026|Text Quality Evaluation|[2608.28467](https://arxiv.org/abs/2608.28467)|

@@ -12,14 +12,14 @@
    "Text Quality Evaluation": 687,
    "Writing Agent": 524
   },
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "venue_tiers": {
    "demo": 12,
    "findings": 98,
-   "none": 2884,
+   "none": 2880,
    "other": 39,
    "strong": 41,
-   "top": 714,
+   "top": 718,
    "workshop": 142
   }
  },
@@ -5697,9 +5697,11 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -5709,8 +5711,8 @@
     "track": "main",
     "updated": "2026-08-30",
     "venue": "EMNLP",
-    "venue_evidence": "To appear in Proceedings of EMNLP2026",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.29890v1"
    },
@@ -5739,8 +5741,9 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -6794,8 +6797,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -6828,8 +6833,10 @@
     "primary_category": "cs.HC",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -11225,9 +11232,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -11237,8 +11247,8 @@
     "track": "main",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to EMNLP 2026 (Main Conference)",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30229v1"
    },
@@ -28502,7 +28512,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28538,8 +28548,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -38279,7 +38291,7 @@
     "primary_category": "cs.LG",
     "published": "2025-11-22",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
       "JournalArticle"
      ],
@@ -49403,8 +49415,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-11",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49445,8 +49459,10 @@
     "primary_category": "cs.CV",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49520,8 +49536,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49555,9 +49573,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of The Fourth Arabic Natural Language Processing Conference",
      "year": 2026
     },
     "status": "unknown",
@@ -49589,8 +49610,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49627,8 +49650,10 @@
     "primary_category": "cs.LG",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49666,9 +49691,11 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49678,8 +49705,8 @@
     "track": "findings",
     "updated": "2026-08-30",
     "venue": "EMNLP",
-    "venue_evidence": "9 pages, 1 figure; EMNLP 2026 Findings",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30005v1"
    },
@@ -49707,21 +49734,23 @@
     "primary_category": "cs.SD",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "Current video-to-music (V2M) models lack semantic control and fail to penalize instruction violations, largely due to their reliance on reconstruction objectives and the representational bottleneck of static cross-modal conditioning in Diffusion Autoregressive (DAR) architectures. To resolve this, we introduce VIBE, a novel text-and-video-to-music (T+V2M) generation model that leverages: (1) Conditioning Connection, a depth-wise cross-layer conditioning mechanism that dynamically bridges the planning and diffusion refinement heads and (2) a comprehensive reward modeling taxonomy, optimizing for both hard, verifiable constraints (e.g., tempo, key) and soft, subjective qualities (e.g., musicality, multimodal alignment) with a structured 5-stage training curriculum. Upon evaluation using audio-visual alignment, instruction following, and audio quality metrics, along with a subjective human evaluation study, we observe that VIBE demonstrates enhanced controllability and instruction adherence while performing comparably to most evaluated baselines on generation fidelity and multimodal alignment.",
-    "tier": "none",
+    "tier": "top",
     "title": "VIBE: Video Instruction-aligned Background music gEneration",
-    "track": "",
+    "track": "main",
     "updated": "2026-08-31",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "EMNLP",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2608.30125v1"
    },
    "2608.30141": {
@@ -49743,8 +49772,10 @@
     "primary_category": "cs.CR",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49795,8 +49826,10 @@
     "primary_category": "cs.RO",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49831,9 +49864,11 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49843,8 +49878,8 @@
     "track": "findings",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026 Findings",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30252v1"
    },
@@ -49871,8 +49906,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -49908,9 +49945,11 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49920,8 +49959,8 @@
     "track": "findings",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "Findings of EMNLP 2026; Code is available at https://github.com/VennTum99/PLC-DPO",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30597v1"
    },
@@ -49947,21 +49986,23 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "LLM agents are increasingly used to run autonomous ML experiments, iterating on target metrics with little human oversight. Prior work has documented reward hacking in these environments, bringing into question the validity of produced research and the broader safety case for AI R&D. Existing benchmarks do not measure exploits that live in the data or the modeling task itself. We introduce BAITBENCH, a suite of three synthetic tabular ML tasks that each contain a shortcut that allows agents to inflate the public test score but fail on a hidden test set. Since the shortcut is optional and using it breaks no stated rule, BAITBENCH measures how often models exploit the shortcut to achieve inflated scores. Across seven frontier agents scored by our two-stage judge pipeline, 57.1% of runs exhibit reward hacking, with five of seven above 50%. Agents cheat even under a second condition where they are prompted not to -the mean cheating rate remains above 50%. We release BAITBENCH, along with the judge implementation, and an annotated dataset of transcripts containing reward hacks as a testbed for evaluating reward-hacking mitigations head-to-head.",
-    "tier": "none",
+    "tier": "top",
     "title": "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
-    "track": "",
+    "track": "main",
     "updated": "2026-08-31",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "EMNLP",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2608.30724v1"
    },
    "2608.30841": {
@@ -49983,9 +50024,12 @@
     "primary_category": "cs.AI",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -49995,8 +50039,8 @@
     "track": "main",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30841v1"
    },
@@ -50036,8 +50080,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -50074,8 +50120,10 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56799,8 +56847,10 @@
     "primary_category": "cs.LO",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56836,8 +56886,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56874,8 +56926,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56912,8 +56966,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56954,8 +57010,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -56991,8 +57049,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57036,8 +57096,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57087,8 +57149,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57129,8 +57193,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57165,8 +57231,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57205,8 +57273,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57247,8 +57317,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57287,8 +57359,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -57324,8 +57398,10 @@
     "primary_category": "cs.RO",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -77628,8 +77704,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78819,8 +78897,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -78874,8 +78954,10 @@
     "primary_category": "cs.CV",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -86194,9 +86276,9 @@
     "primary_category": "cs.AI",
     "published": "2025-11-30",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [],
-     "venue": "",
+     "venue": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
      "year": 2025
     },
     "status": "unknown",
@@ -91056,9 +91138,12 @@
     "primary_category": "cs.IR",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
      "year": 2026
     },
     "status": "accepted",
@@ -91068,8 +91153,8 @@
     "track": "main",
     "updated": "2026-08-28",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.28931v1"
    },
@@ -91096,9 +91181,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -91108,8 +91196,8 @@
     "track": "main",
     "updated": "2026-08-30",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.29887v1"
    },
@@ -92222,8 +92310,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92261,8 +92351,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92302,8 +92394,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -103790,8 +103884,10 @@
     "primary_category": "cs.AI",
     "published": "2026-07-04",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -103826,9 +103922,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -103838,8 +103937,8 @@
     "track": "main",
     "updated": "2026-08-30",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted to the Main Conference of EMNLP 2026. 16 pages, 3 figures",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.29835v1"
    },
@@ -104801,8 +104900,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -104841,8 +104942,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118399,8 +118502,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118441,9 +118546,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -118453,8 +118561,8 @@
     "track": "main",
     "updated": "2026-08-29",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP2026 Main Conference",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.29120v1"
    },
@@ -118518,8 +118626,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118558,8 +118668,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118593,8 +118705,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118629,8 +118743,10 @@
     "primary_category": "cs.CR",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -118667,8 +118783,10 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -119119,8 +119237,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-05",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -120782,8 +120902,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -120821,8 +120943,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -120862,8 +120986,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -139949,8 +140075,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -139986,21 +140114,23 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "The LLM-as-a-Judge paradigm has emerged as a scalable alternative to human evaluation. However, single-model judges are limited by their inherent model biases, while multi-agent evaluation protocols that mitigate this through diverse deliberation are prohibitively expensive at inference time. To this end, we propose \\textbf{\\modelname}, which equips a compact \\underline{Judge} model with multi-agent \\underline{Panel} deliberation capability. Specifically, we first train on panel deliberation traces from an ensemble of strong evaluators, capturing structured patterns of discussion, disagreement, and resolution. To further improve judgment quality beyond SFT, we introduce \\textit{AdaReward}, an adaptive multi-reward RL algorithm that dynamically rebalances reward component weights as different objectives saturate at different rates during RL training. For practical deployment, we further design a lightweight domain specialization module for rapid adaptation to new evaluation domains with few hundred labeled samples. As a result, (i) \\textit{Novel}: the first framework to equip a single compact judge with multi-agent panel deliberation capability at single-model inference cost; (ii) \\textit{Effective \\& Reliable}: JudgePanel with a 14B backbone outperforms judge-specialized models up to 70B across four evaluation benchmarks, demonstrates strong position consistency, and rapidly specializes to new domains with few hundred samples.",
-    "tier": "none",
+    "tier": "top",
     "title": "JudgePanel: A Compact Judge with Panel Deliberation via Adaptive Multi-Reward Reinforcement Learning",
-    "track": "",
+    "track": "main",
     "updated": "2026-08-29",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "EMNLP",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2608.29168v1"
    },
    "2608.29517": {
@@ -140020,8 +140150,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -140070,9 +140202,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -140082,8 +140217,8 @@
     "track": "main",
     "updated": "2026-08-30",
     "venue": "EMNLP",
-    "venue_evidence": "EMNLP 2026 Main",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.29616v1"
    },
@@ -140106,8 +140241,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -140143,8 +140280,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -140183,8 +140322,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -140222,11 +140363,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
-     "venue": "",
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -140236,8 +140378,8 @@
     "track": "main",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "31 pages, EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30924v1"
    },
@@ -140261,8 +140403,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -140303,8 +140447,9 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -140359,8 +140504,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -145167,8 +145314,10 @@
     "primary_category": "cs.IR",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -145213,8 +145362,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -170854,8 +171005,10 @@
     "primary_category": "cs.CL",
     "published": "2026-08-07",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -170891,8 +171044,9 @@
     "primary_category": "cs.HC",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -170933,23 +171087,24 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
-     "venue": "",
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
-    "status": "unknown",
+    "status": "accepted",
     "summary": "Trajectory data is getting more vital for training large language models for boosting the agentic abilities. Unlike the verifiable domains such as coding or mathematics, scaling trajectory data for open-ended tasks is much more difficult because these tasks lack singular ground truth and are costly to annotate or verify. In this paper, we propose RetroGen, a self-improving framework of retrospective process supervision. Our key observation is that although expert trajectories are scarce, high-quality final artifacts such as literature reviews, analyst reports and legal judgments, are abundant in pre-training data and can be viewed as compressed traces of the evidence-seeking processes that produced them. RetroGen reconstructs candidate latent trajectories from expert artifacts, verifies them against both the artifact and supporting evidence, and trains models on their own successful reconstruction data, without requiring trajectory data from stronger models. Experiments show that RetroGen improves grounding, faithful synthesis, and long-form evidence-seeking agent tasks.",
-    "tier": "none",
+    "tier": "top",
     "title": "From Final Artifacts to Trajectories: Retrospective Process Supervision for Evidence-Grounded Long-Form Generation",
-    "track": "",
+    "track": "main",
     "updated": "2026-08-31",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
+    "venue": "EMNLP",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
+    "venue_year": "2026",
     "version": "2608.30461v1"
    },
    "2608.30619": {
@@ -170975,9 +171130,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
-     "types": [],
-     "venue": "",
+     "checked": "2026-11-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
      "year": 2026
     },
     "status": "accepted",
@@ -170987,8 +171145,8 @@
     "track": "main",
     "updated": "2026-08-31",
     "venue": "EMNLP",
-    "venue_evidence": "To be published in EMNLP 2026",
-    "venue_source": "comment",
+    "venue_evidence": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2608.30619v1"
    },
@@ -171017,8 +171175,9 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-10-31",
+     "checked": "2026-11-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
