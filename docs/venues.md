@@ -9,14 +9,14 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-11-30** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-01** (UTC).
 Back to the [main page](../README.md).
 
-1050 of 3930 papers carry venue evidence.
+1070 of 4010 papers carry venue evidence.
 
-## Top-tier venues (718)
+## Top-tier venues (731)
 
-### EMNLP (223)
+### EMNLP (227)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
@@ -68,9 +68,12 @@ Back to the [main page](../README.md).
 |**2026-09-03**|Decoupled Analysis-Judging: An Automated Creativity Evaluator Using LLMs in Complex Multi-step Creativity Tasks|EMNLP 2026|Text Quality Evaluation|[2609.03432](https://arxiv.org/abs/2609.03432)|
 |**2026-09-02**|CoMerge: Conflict-Driven Preference Optimization for Multi-Task Model Merging|EMNLP 2026|Reward & Value Models, Synthetic Preference Data|[2609.02273](https://arxiv.org/abs/2609.02273)|
 |**2026-09-02**|Learning to Zoom Efficiently with a Contrastive Curriculum|EMNLP 2026|Synthetic Preference Data|[2609.03206](https://arxiv.org/abs/2609.03206)|
+|**2026-09-01**|SFAD: Speculative Factuality-Aware Decoding|EMNLP 2026|Reward & Value Models, Synthetic Preference Data|[2609.00796](https://arxiv.org/abs/2609.00796)|
 |**2026-09-01**|CARE: Contrastive Anchor-based Rubric Evolution for Large Language Model Post-Training|EMNLP 2026|Reward & Value Models|[2609.00892](https://arxiv.org/abs/2609.00892)|
+|**2026-09-01**|CopyShield: A Cross-Level Benchmark of Copyright Defenses in LLMs|EMNLP 2026|Reward & Value Models|[2609.01161](https://arxiv.org/abs/2609.01161)|
 |**2026-09-01**|Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation|EMNLP 2026|Synthetic Preference Data, Text Quality Evaluation|[2609.01604](https://arxiv.org/abs/2609.01604)|
 |**2026-09-01**|Post-hoc Alignment of LLM-judges to Human Judgment Distribution|EMNLP 2026|Text Quality Evaluation|[2609.01073](https://arxiv.org/abs/2609.01073)|
+|**2026-09-01**|EDRAC: Benchmarking Arabic Dialect Reading Comprehension|EMNLP 2026|Text Quality Evaluation|[2609.01113](https://arxiv.org/abs/2609.01113)|
 |**2026-09-01**|Overfitting Mitigation via Singular Value Decomposition in Minimum Bayes Risk Decoding|EMNLP 2026|Text Quality Evaluation|[2609.01135](https://arxiv.org/abs/2609.01135)|
 |**2026-09-01**|Does task decomposition improve automatic NLG evaluation?|EMNLP 2026|Text Quality Evaluation|[2609.01139](https://arxiv.org/abs/2609.01139)|
 |**2026-09-01**|Citing Less Critically: LLMs Reshape the Rhetoric and Reach of Scientific Citation|EMNLP 2026|Text Quality Evaluation|[2609.01432](https://arxiv.org/abs/2609.01432)|
@@ -80,6 +83,7 @@ Back to the [main page](../README.md).
 |**2026-08-31**|VIBE: Video Instruction-aligned Background music gEneration|EMNLP 2026|Reward & Value Models|[2608.30125](https://arxiv.org/abs/2608.30125)|
 |**2026-08-31**|BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks|EMNLP 2026|Reward & Value Models|[2608.30724](https://arxiv.org/abs/2608.30724)|
 |**2026-08-31**|HSRM: Hidden-State Reward Models for Test-Time Verification|EMNLP 2026|Reward & Value Models|[2608.30841](https://arxiv.org/abs/2608.30841)|
+|**2026-08-31**|Uncovering and Mitigating Aggregation-Induced Reward Hacking in Multi-Reward Reinforcement Learning|EMNLP 2026|Reward & Value Models|[2609.00213](https://arxiv.org/abs/2609.00213)|
 |**2026-08-31**|PRO-Step: Step-level Process Reward Optimization for Retrieval-Augmented Generation|EMNLP 2026|Reward & Value Models|[2609.01658](https://arxiv.org/abs/2609.01658)|
 |**2026-08-31**|When and What to Teach: Budget-Aware Online Adaptation for Web Agents|EMNLP 2026|Reward & Value Models|[2609.05513](https://arxiv.org/abs/2609.05513)|
 |**2026-08-31**|Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation|EMNLP 2026|Synthetic Preference Data, Text Quality Evaluation|[2609.02942](https://arxiv.org/abs/2609.02942)|
@@ -359,10 +363,14 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (88)
+### NeurIPS (92)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-11-29**|An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules|NeurIPS 2026|Reward & Value Models|[2611.39371](https://arxiv.org/abs/2611.39371)|
+|**2026-11-29**|Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task|NeurIPS 2026|Reward & Value Models|[2611.39347](https://arxiv.org/abs/2611.39347)|
+|**2026-11-27**|SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling|NeurIPS 2026|Reward & Value Models|[2611.37191](https://arxiv.org/abs/2611.37191)|
+|**2026-11-25**|Prompt Optimization Makes Reward Hacking Legible|NeurIPS 2026|Reward & Value Models|[2611.35282](https://arxiv.org/abs/2611.35282)|
 |**2026-11-24**|Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges|NeurIPS 2026|Text Quality Evaluation|[2611.33065](https://arxiv.org/abs/2611.33065)|
 |**2026-11-17**|Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat)|NeurIPS 2026|Writing Agent|[2611.22148](https://arxiv.org/abs/2611.22148)|
 |**2026-11-16**|MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Modeling and Analysis|NeurIPS 2026|Reward & Value Models|[2611.20671](https://arxiv.org/abs/2611.20671)|
@@ -612,10 +620,11 @@ Back to the [main page](../README.md).
 |**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
 |**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
 
-### ICML (42)
+### ICML (43)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-11-27**|Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks|ICML 2026|Synthetic Preference Data|[2611.37917](https://arxiv.org/abs/2611.37917)|
 |**2026-11-19**|Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing|ICML 2026|Reward & Value Models|[2611.26900](https://arxiv.org/abs/2611.26900)|
 |**2026-11-04**|Rubric Curriculum RL: Exploiting the Generation-Verification Gap in Non-Verifiable Domains|ICML 2026|Reward & Value Models, Text Quality Evaluation, Writing Agent|[2611.06244](https://arxiv.org/abs/2611.06244)|
 |**2026-09-22**|SambaGraph: Action-Reaction Spatio-Temporal Graphs for Soccer Tactical Response Modeling|ICML 2026|Synthetic Preference Data|[2609.25569](https://arxiv.org/abs/2609.25569)|
@@ -698,11 +707,15 @@ Back to the [main page](../README.md).
 |**2024-02-26**|mEdIT: Multilingual Text Editing via Instruction Tuning|NAACL 2024|Iterative Revision & Text Editing|[2402.16472](https://arxiv.org/abs/2402.16472)|
 |**2024-02-18**|KMMLU: Measuring Massive Multitask Language Understanding in Korean|NAACL 2024|Korean Writing & NLP|[2402.11548](https://arxiv.org/abs/2402.11548)|
 
-### EACL (23)
+### EACL (27)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-11-28**|Towards Diagnostic Feedback for Related Work Writing: A Span-Level Benchmark|EACL 2027|Text Quality Evaluation|[2611.38499](https://arxiv.org/abs/2611.38499)|
+|**2026-11-27**|Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries|EACL 2027|Text Quality Evaluation|[2611.37292](https://arxiv.org/abs/2611.37292)|
+|**2026-11-26**|G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning|EACL 2027|Reward & Value Models, Synthetic Preference Data|[2611.36404](https://arxiv.org/abs/2611.36404)|
 |**2026-11-22**|Refine, Don't Reinvent: RASA-Bench for Source-Grounded Hindi Prose Refinement|EACL 2027|Reward & Value Models, Semantic Drift & Faithfulness|[2611.29750](https://arxiv.org/abs/2611.29750)|
+|**2026-10-22**|From Structured Records to Patient Narratives: Preserving Clinical Alignment in LLM-Generated Health Summaries|EACL 2027|Semantic Drift & Faithfulness|[2610.31467](https://arxiv.org/abs/2610.31467)|
 |**2026-09-06**|From Reading Code to Reading Spec: A Verified Layer for LLM-Driven Codebase Maintenance|EACL 2027|Semantic Drift & Faithfulness|[2609.06383](https://arxiv.org/abs/2609.06383)|
 |**2026-01-31**|Intention-Adaptive LLM Fine-Tuning for Text Revision Generation|EACL 2026|Iterative Revision & Text Editing|[2602.00477](https://arxiv.org/abs/2602.00477)|
 |**2025-12-31**|Korean Canonical Legal Benchmark: Toward Knowledge-Independent Evaluation of LLMs' Legal Reasoning Capabilities|EACL 2025|Text Quality Evaluation|[2512.24572](https://arxiv.org/abs/2512.24572)|
@@ -877,7 +890,7 @@ Back to the [main page](../README.md).
 |---|---|---|---|---|
 |**2026-11-12**|Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression|WSDM|Synthetic Preference Data|[2611.16384](https://arxiv.org/abs/2611.16384)|
 
-## Findings tracks (98)
+## Findings tracks (105)
 
 ### EMNLP (60)
 
@@ -976,14 +989,21 @@ Back to the [main page](../README.md).
 |**2024-06-13**|Multi-Agent Collaboration via Cross-Team Orchestration|ACL 2024 (findings)|Writing Agent|[2406.08979](https://arxiv.org/abs/2406.08979)|
 |**2024-06-05**|Knowledge-Infused Legal Wisdom: Navigating LLM Consultation through the Lens of Diagnostics and Positive-Unlabeled Reinforcement Learning|ACL 2024 (findings)|Search & Control for Generation|[2406.03600](https://arxiv.org/abs/2406.03600)|
 
-### EACL (6)
+### EACL (13)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-11-30**|Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.40686](https://arxiv.org/abs/2611.40686)|
+|**2026-11-27**|Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.37659](https://arxiv.org/abs/2611.37659)|
+|**2026-11-27**|REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank|EACL 2027 (findings)|Reward & Value Models|[2611.37705](https://arxiv.org/abs/2611.37705)|
+|**2026-11-27**|LLM Judges Can Encode More About Summary Quality Than Their Scores Report|EACL 2027 (findings)|Text Quality Evaluation|[2611.38282](https://arxiv.org/abs/2611.38282)|
+|**2026-11-27**|HistXLS: Cross-Lingual Text Summarization of Historical Documents|EACL 2027 (findings)|Text Quality Evaluation|[2611.37746](https://arxiv.org/abs/2611.37746)|
+|**2026-11-26**|BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation|EACL (findings)|Multilingual & Cross-Lingual Agents|[2611.36259](https://arxiv.org/abs/2611.36259)|
 |**2026-11-25**|IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.34303](https://arxiv.org/abs/2611.34303)|
 |**2026-11-23**|LUCID: Statistically Grounded Self-Correction for LLM Reasoning Evaluation|EACL 2027 (findings)|Self-Refine & Self-Correction|[2611.31595](https://arxiv.org/abs/2611.31595)|
 |**2026-11-19**|Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation|EACL 2027 (findings)|Text Quality Evaluation|[2611.26077](https://arxiv.org/abs/2611.26077)|
 |**2026-11-16**|EVIDENT: Evaluating Evidence Grounding in GUI Agents|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.20488](https://arxiv.org/abs/2611.20488)|
+|**2025-08-11**|Expert Preference-based Evaluation of Automated Related Work Generation|EACL 2027 (findings)|Writing Agent|[2508.07955](https://arxiv.org/abs/2508.07955)|
 |**2024-02-14**|GrounDial: Human-norm Grounded Safe Dialog Response Generation|EACL 2024 (findings)|Search & Control for Generation|[2402.08968](https://arxiv.org/abs/2402.08968)|
 |**2024-02-02**|Let's Negotiate! A Survey of Negotiation Dialogue Systems|EACL 2024 (findings)|Multilingual & Cross-Lingual Agents|[2402.01097](https://arxiv.org/abs/2402.01097)|
 
