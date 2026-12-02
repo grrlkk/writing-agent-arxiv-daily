@@ -2,15 +2,16 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-267 papers, newest first. Generated on **2026-12-01** (UTC).
+268 papers, newest first. Generated on **2026-12-02** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (155)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
+Browse by year: [2026 (156)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-01**|<details><summary>Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction</summary><br>The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypot...</details>|-|Nisrine Ait Khayi|[2612.00610](https://arxiv.org/abs/2612.00610)|null|
 |**2026-11-29**|<details><summary>The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization</summary><br>Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, an...</details>|-|Jiyun Chun et al.|[2611.39970](https://arxiv.org/abs/2611.39970)|null|
 |**2026-11-25**|<details><summary>Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages</summary><br>Across benchmarks, large language models have demonstrated impressive summarization capabilities for high-resource languages. In contrast, summarization benchmarks are largely unavailable for low-resource languages. This scarcity poses a challenge for both evaluating LLM summarization capabilities and measuring the effectiveness of LLM-as-a-Judge approaches in these languages. However, previous work in machine translation has contributed parallel datasets that pair sentences in low-resource lang...</details>|-|Ahmed Jaber et al.|[2611.35264](https://arxiv.org/abs/2611.35264)|**[link](https://github.com/Ajaberr/ParaWeave)**|
 |**2026-11-25**|<details><summary>PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank</summary><br>Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their p...</details>|-|Bich Ngoc Doan et al.|[2611.34785](https://arxiv.org/abs/2611.34785)|null|

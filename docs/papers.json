@@ -3,24 +3,24 @@
   "topics": {
    "Iterative Revision & Text Editing": 208,
    "Korean Writing & NLP": 74,
-   "Multilingual & Cross-Lingual Agents": 500,
-   "Reward & Value Models": 950,
-   "Search & Control for Generation": 281,
+   "Multilingual & Cross-Lingual Agents": 503,
+   "Reward & Value Models": 966,
+   "Search & Control for Generation": 286,
    "Self-Refine & Self-Correction": 360,
-   "Semantic Drift & Faithfulness": 267,
-   "Synthetic Preference Data": 453,
-   "Text Quality Evaluation": 709,
-   "Writing Agent": 530
+   "Semantic Drift & Faithfulness": 268,
+   "Synthetic Preference Data": 455,
+   "Text Quality Evaluation": 711,
+   "Writing Agent": 533
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "venue_tiers": {
    "demo": 12,
    "findings": 105,
-   "none": 2940,
+   "none": 2967,
    "other": 39,
    "strong": 41,
-   "top": 731,
-   "workshop": 142
+   "top": 734,
+   "workshop": 143
   }
  },
  "topics": {
@@ -31635,7 +31635,7 @@
     "abs_url": "https://arxiv.org/abs/2611.08281",
     "authors": [
      "Zhitao He",
-     "Chi Him Zhang",
+     "Chi Him Zheng",
      "Chengru Han",
      "Yi R Fung"
     ],
@@ -31647,7 +31647,7 @@
     "matched": [
      "chinese"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.08281v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.08281v2",
     "primary_category": "cs.CL",
     "published": "2026-11-05",
     "s2": {
@@ -31661,12 +31661,12 @@
     "tier": "none",
     "title": "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks",
     "track": "",
-    "updated": "2026-11-05",
+    "updated": "2026-12-01",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.08281v1"
+    "version": "2611.08281v2"
    },
    "2611.08334": {
     "abs_url": "https://arxiv.org/abs/2611.08334",
@@ -31819,7 +31819,7 @@
     "authors": [
      "Zhitao He",
      "Chengru Han",
-     "Chi Him Zhang",
+     "Chi Him Zheng",
      "Yi R Fung"
     ],
     "code_url": "",
@@ -31830,7 +31830,7 @@
     "matched": [
      "chinese"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.10037v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.10037v2",
     "primary_category": "cs.CR",
     "published": "2026-11-05",
     "s2": {
@@ -31844,12 +31844,12 @@
     "tier": "none",
     "title": "Toward Safety-Aware AI Agents in Realistic Social Engineering Attack Scenarios",
     "track": "",
-    "updated": "2026-11-05",
+    "updated": "2026-12-01",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.10037v1"
+    "version": "2611.10037v2"
    },
    "2611.10224": {
     "abs_url": "https://arxiv.org/abs/2611.10224",
@@ -33143,14 +33143,14 @@
      "Weihao Xuan"
     ],
     "code_url": "https://github.com/TokenWave-AI/NL2Repo-Pro",
-    "comment": "25 pages, 6 figures, 12 tables. Project page: https://tokenwave-ai.github.io/NL2Repo-Pro-Page/ Code: https://github.com/TokenWave-AI/NL2Repo-Pro Data: https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro",
+    "comment": "25 pages, 6 figures, 12 tables. Project page: https://tokenwave-ai.github.io/NL2Repo-Pro/ Code: https://github.com/TokenWave-AI/NL2Repo-Pro Data: https://huggingface.co/datasets/Tokenwave-AI/NL2Repo-Pro. v2: corrected the project page address and added the code link on the first page",
     "first_seen": "2026-12-01",
     "id": "2611.38050",
     "journal_ref": "",
     "matched": [
      "multilingual"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.38050v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.38050v2",
     "primary_category": "cs.CL",
     "published": "2026-11-25",
     "s2": {
@@ -33164,12 +33164,12 @@
     "tier": "none",
     "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
     "track": "",
-    "updated": "2026-11-25",
+    "updated": "2026-12-01",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.38050v1"
+    "version": "2611.38050v2"
    },
    "2611.38796": {
     "abs_url": "https://arxiv.org/abs/2611.38796",
@@ -33315,6 +33315,121 @@
     "venue_source": "comment",
     "venue_year": "2027",
     "version": "2611.40686v1"
+   },
+   "2612.00941": {
+    "abs_url": "https://arxiv.org/abs/2612.00941",
+    "authors": [
+     "Yi-Wei Chen",
+     "Jiaqi Yin",
+     "Meng-Lung Lee",
+     "Xiya Liu"
+    ],
+    "code_url": "https://github.com/YIWEI-CHEN/lineage-lm",
+    "comment": "Accepted at the 2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET), NeurIPS 2026. 11 pages, 1 figure. Project page: https://yiwei-chen.github.io/lineage-lm/",
+    "first_seen": "2026-12-02",
+    "id": "2612.00941",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00941v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "accepted",
+    "summary": "Enterprise data pipelines encode operational knowledge in multilingual scripts, yet coding and data agents struggle to recover the long-range dependencies, transformations, and aggregations needed to interpret derived columns. We present a compact-model framework that converts production pipeline code into target-specific schema lineage for downstream agents. GPT-4.1 transforms expert annotations into reasoning traces and structured answers. Traces whose final answers score above 0.95 under the Schema Lineage Composite Evaluation (SLiCE) are used for supervised fine-tuning of Qwen2.5-Coder-7B, followed by group relative policy optimization with Graded SLiCE, a reward that retains hard validity constraints while providing component-level partial credit. The resulting 7B model reaches GPT-4o-level pipeline-macro SLiCE (0.5843 vs. 0.5764) under the same evaluator. Supplying its lineage to a text-to-SQL agent increases execution accuracy on lineage-dependent questions from 27.4% with matched metadata but no lineage to 75.0%. These results show that a compact, locally deployable task-specialized model can recover structured knowledge from enterprise code and make it useful to downstream agents. The project is available at https://github.com/YIWEI-CHEN/lineage-lm.",
+    "tier": "workshop",
+    "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
+    "track": "workshop",
+    "updated": "2026-12-01",
+    "venue": "NeurIPS",
+    "venue_evidence": "Accepted at the 2nd Workshop on Agentic AI Benchmarks and Applications for Enterprise Tasks (AABA4ET), NeurIPS 2026. 11 pages, 1 figure. Project page: https://y",
+    "venue_source": "comment",
+    "venue_year": "2026",
+    "version": "2612.00941v1"
+   },
+   "2612.01540": {
+    "abs_url": "https://arxiv.org/abs/2612.01540",
+    "authors": [
+     "Zhaoyang Zhu",
+     "Sicong Li",
+     "Zihan Liao",
+     "Luyao Ma",
+     "Zhihua Zhang",
+     "Lei Liu",
+     "Yue Shen",
+     "Jian Wang",
+     "Jinjie Gu"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.01540",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01540v1",
+    "primary_category": "cs.SE",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+    "tier": "none",
+    "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01540v1"
+   },
+   "2612.02295": {
+    "abs_url": "https://arxiv.org/abs/2612.02295",
+    "authors": [
+     "Rituraj Sharma",
+     "Noah Provenzano",
+     "Tu Vu"
+    ],
+    "code_url": "",
+    "comment": "23 pages, 6 figures, 11 tables, preprint",
+    "first_seen": "2026-12-02",
+    "id": "2612.02295",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02295v1",
+    "primary_category": "cs.CL",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to internalize individual skills as lightweight parameter updates, these adapters are not necessarily composable---directly combining them often suffers from negative interference. We introduce SkillVec, a method for extracting skill representations from independently trained LoRA adapters that naturally support composition. Our approach exploits the asymmetric structure of LoRA weight updates to remove sensitivity to common input directions and, when multiple training runs are available, preserve output directions that are consistently learned across these runs. Each skill vector is extracted independently and can be combined with others through simple addition without further training or coordination. We evaluate the effectiveness of SkillVec by composing a set of six diverse skills across six open-weight language models. SkillVec attains an average score of 70.5%, outperforming the strongest evaluated model merging baseline by 9.2 points while retaining approximately 96% of the base models' original performance on general knowledge and reasoning benchmarks. Furthermore, we demonstrate that independently trained telecom-support and multilingual skills can cooperate within a joint task (i.e., operating telecom tools and communicating in a specific language), achieving higher joint success than both merging baselines and joint multitask training across the base models we evaluate on.",
+    "tier": "none",
+    "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+    "track": "",
+    "updated": "2026-11-30",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02295v1"
    }
   },
   "Reward & Value Models": {
@@ -68494,7 +68609,7 @@
     "matched": [
      "reward hacking"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.14996v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.14996v2",
     "primary_category": "cs.CL",
     "published": "2026-11-11",
     "s2": {
@@ -68508,12 +68623,12 @@
     "tier": "none",
     "title": "Breaking Bad: \"Going Badly\" Activations Drive Reward Hacking",
     "track": "",
-    "updated": "2026-11-11",
+    "updated": "2026-11-30",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.14996v1"
+    "version": "2611.14996v2"
    },
    "2611.15346": {
     "abs_url": "https://arxiv.org/abs/2611.15346",
@@ -72026,14 +72141,14 @@
      "Shuchang Zhou"
     ],
     "code_url": "https://github.com/Skywalker-yqz/ZoomLynx",
-    "comment": "26 pages, 11 figures, including the appendix. Project page: https://skywalker-yqz.github.io/ZoomLynx/ Code: https://github.com/Skywalker-yqz/ZoomLynx Model: https://huggingface.co/Skywalker0410/ZoomLynx Benchmark: https://huggingface.co/Skywalker0410/Aperture-580",
+    "comment": "26 pages, 11 figures, including the appendix. Project page: https://skywalker-yqz.github.io/ZoomLynx/ Code: https://github.com/Skywalker-yqz/ZoomLynx Model: https://huggingface.co/Skywalker0410/ZoomLynx Benchmark: https://huggingface.co/datasets/Skywalker0410/Aperture-580",
     "first_seen": "2026-12-01",
     "id": "2611.40816",
     "journal_ref": "",
     "matched": [
      "preference optimization"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.40816v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40816v2",
     "primary_category": "cs.CV",
     "published": "2026-11-30",
     "s2": {
@@ -72047,12 +72162,12 @@
     "tier": "none",
     "title": "ZoomLynx: Learning to Zoom In on What Matters",
     "track": "",
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.40816v1"
+    "version": "2611.40816v2"
    },
    "2611.40931": {
     "abs_url": "https://arxiv.org/abs/2611.40931",
@@ -72127,6 +72242,616 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.41186v1"
+   },
+   "2612.00274": {
+    "abs_url": "https://arxiv.org/abs/2612.00274",
+    "authors": [
+     "Gustavo A. Sandoval"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00274",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00274v1",
+    "primary_category": "cs.LG",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Post-training pipelines typically follow supervised fine-tuning (SFT) with preference optimization (DPO) and reinforcement learning (RLVR) to improve helpfulness and reduce benign over-refusal. Yet these later stages can also erode refusal on harmful requests, and it remains unclear whether activation-space refusal directions explain that decline. Tracing Tülu~3 8B across three harmful-prompt benchmarks, we find that refusal falls from 91.5\\% after SFT to 74.7\\% after DPO and 68.1\\% after RLVR, while harmful answers rise from 5.0\\% to 15.6\\% (confirmed by a second judge). We extract the SFT refusal direction and track activations across stages: DPO shifts benign prompts along it while RLVR stays flat. Adding one fixed vector along this direction recovers 91.6\\% of the lost harmful refusal, but raises benign over-refusal by 11.8 points. For comparison, fine-tuning on ten refusal examples (WildGuard-scored) recovers 38.4\\% of the lost refusal while raising benign over-refusal by 0.9 points. Yet neither reversing each harmful prompt's measured shift along that direction nor replacing the top-ranked DPO preference pairs restores refusal. Steering and light fine-tuning can recover refusal without explaining why post-training eroded it; the cause of the decline remains open.",
+    "tier": "none",
+    "title": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+    "track": "",
+    "updated": "2026-11-30",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00274v1"
+   },
+   "2612.00323": {
+    "abs_url": "https://arxiv.org/abs/2612.00323",
+    "authors": [
+     "Marzieh Mehdizadeh",
+     "Nathan Brown",
+     "Ricardo Castro Garcia"
+    ],
+    "code_url": "",
+    "comment": "12 pages, 4 figures",
+    "first_seen": "2026-12-02",
+    "id": "2612.00323",
+    "journal_ref": "",
+    "matched": [
+     "verifier"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00323v1",
+    "primary_category": "cs.AI",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan. We evaluate GLIMPSE on GeoPlan-Bench, a benchmark of 291 requests, including 255 generated from executed reference plans. On the 286 answerable requests, GLIMPSE achieves execution accuracy ranging from 86.7 to 88.8 percent. A single-pass retrieval-augmented generation baseline achieves 11.2 percent with its original model and 26.6 percent with gpt-5.5. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. By contrast, verifier feedback without tools does not significantly improve the original baseline. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. On this benchmark, checking what a service actually stores is more useful than revising a plan from error feedback alone.",
+    "tier": "none",
+    "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+    "track": "",
+    "updated": "2026-11-30",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00323v1"
+   },
+   "2612.00480": {
+    "abs_url": "https://arxiv.org/abs/2612.00480",
+    "authors": [
+     "Ke Wang",
+     "Xiaoyi Wang",
+     "Linwei Hu",
+     "Freddy Lecue"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00480",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "process reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00480v1",
+    "primary_category": "cs.AI",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) have demonstrated strong reasoning capabilities through extended chain-of-thought generation, yet they may take suboptimal directions at critical reasoning transitions or continue reasoning after a correct answer has already emerged. We introduce Self-teaching Decision and Exit for Reasoning (SeDER), a lightweight framework that adaptively controls both the direction and length of reasoning while keeping the underlying language model frozen. At its core, a decision-token head selectively intervenes at uncertain reasoning transitions. Using successful rollouts generated by the base model itself, we construct counterfactual alternatives and evaluate them based on their compatibility with successful continuations and stability under short stochastic rollouts. The resulting utility differences yield weighted pairwise preferences for training the decision-token head to rerank plausible reasoning operators, without requiring a stronger teacher, a separate process reward model, or reinforcement learning. We further incorporate a lightweight stopping head that terminates reasoning once a sufficient solution has been reached. Experiments across multiple reasoning benchmarks with DeepSeek-R1-Distill-Qwen-1.5B and 7B demonstrate consistent accuracy improvements while substantially reducing reasoning length. SeDER achieves the highest accuracy among the evaluated baselines across all benchmarks, while ablation studies validate the effectiveness of its utility construction and selective intervention strategy.",
+    "tier": "none",
+    "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+    "track": "",
+    "updated": "2026-11-30",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00480v1"
+   },
+   "2612.00961": {
+    "abs_url": "https://arxiv.org/abs/2612.00961",
+    "authors": [
+     "Jiachao Zhang",
+     "Lingfan Tan",
+     "Jinjin Gong",
+     "Guo-Sen Xie",
+     "Xiangbo Shu",
+     "Binqian Xu"
+    ],
+    "code_url": "",
+    "comment": "11 pages",
+    "first_seen": "2026-12-02",
+    "id": "2612.00961",
+    "journal_ref": "",
+    "matched": [
+     "preference learning",
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00961v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Federated preference learning aligns large language models with preference comparisons held by different clients. Response attributes such as length can correlate differently with preferences across clients. These comparisons stay local during federated selector training. Grouping clients by prediction loss can overlook these differences because similar losses can arise from reliance on different cues. FedNAP groups clients by attribute-preference associations and applies niche-specific regularization during local selector training via gradient reversal with frozen attribute heads. It aggregates updates within each niche and fuses calibrated elite-selector scores to label and weight pairs for direct preference optimization. Under reference-first Auto-J evaluation on TLDR, FedNAP has a higher strict win-rate point estimate than FedBis in all six selector-policy settings. With Qwen2-0.5B selectors and a Gemma-2B policy, FedNAP reaches 85.14%, compared with 82.63% for FedBis. On AlpacaEval, FedNAP has the highest point estimate in four of six settings, and all 18 paired intervals include zero. In a fixed-threshold TLDR replay, two-bit niche codes reproduce all 53 client assignments. Given other clients' descriptors and codes, a passive observer estimates the target's descriptors more accurately when it can see the target code.",
+    "tier": "none",
+    "title": "FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00961v1"
+   },
+   "2612.01106": {
+    "abs_url": "https://arxiv.org/abs/2612.01106",
+    "authors": [
+     "Gaurab Panthee"
+    ],
+    "code_url": "https://github.com/igaurab/writer-not-reader",
+    "comment": "32 pages, 11 figures. Code and data: https://github.com/igaurab/writer-not-reader",
+    "first_seen": "2026-12-02",
+    "id": "2612.01106",
+    "journal_ref": "",
+    "matched": [
+     "verifier"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01106v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Linear probes on hidden states can predict which of a code model's own attempts will fail its tests, which makes them attractive as cheap verifiers. Measured within each task, so that knowing which tasks are hard does not help, this signal is much weaker for instruction-tuned models. On six base/instruct pairs from three families (1.5B to 14B parameters) on HumanEval and MBPP, the within-task AUROC falls from 0.78 to 0.64, and 10 of 12 comparisons pass a rule fixed in advance. A cross-reading design shows that the instruct model is not a worse reader: it finds the failures in base-written programs as well as the base model does (12 of 12), while the base model cannot find the failures in instruct-written programs (11 of 12). The signal follows the writer. The same instruct weights writing in completion format recover most of it (0.74 against 0.62 in chat format). Chat-format failures read as correct to every reader we tried: they do not surprise the reader, and evidence of the error does not build up along the program. Seven other explanations account for almost none of the gap. In practice, on chat-format output a probe is no better than the writer's own token probability. Follow-up tests with rules fixed in advance show that reading the program inside the chat request changes nothing, that the gap survives removing type hints and renaming variables, and that it repeats for Qwen3-8B; on tasks that both models get partly right it is about half as large. A weak probe on an instruct model is therefore not evidence of a hidden representation.",
+    "tier": "none",
+    "title": "It's the Writer, Not the Reader: Why Hidden-State Probes of Code Correctness Weaken on Chat-Format Instruct Models",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01106v1"
+   },
+   "2612.01116": {
+    "abs_url": "https://arxiv.org/abs/2612.01116",
+    "authors": [
+     "Saikat Mondal",
+     "Deeksha Varshney",
+     "Mamta",
+     "Lokesh Sahuji",
+     "Asif Ekbal"
+    ],
+    "code_url": "",
+    "comment": "22 pages",
+    "first_seen": "2026-12-02",
+    "id": "2612.01116",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01116v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training techniques intended to align their behavior with human values and safety policies. These techniques aim to make models refuse requests for harmful content. However, aligned LLMs still remain vulnerable to jailbreak attacks that preserve harmful intent while altering the surface form of a request. While prior work has examined multilingual jailbreaks, most approaches rely on translated prompts or generic stylistic obfuscation, and overlook harmful intent expressed through culturally grounded figurative language. In this work, we introduce CulturaVerse, the first multilingual attack framework to evaluate robustness of LLM safety alignment using culturally grounded figurative transformations across Indian languages. CulturaVerse transforms harmful queries using language-specific cultural references, symbolism, and figurative expression across English, Bengali, Hindi, Marathi, Punjabi, and Urdu. We evaluate 12 open-source and one proprietary LLMs under a black-box single-turn setting. Our experiments demonstrate that CulturaVerse significantly weaken the safety alignment across models and languages. Large models such as Gemma3-27B and Gemini2.0-Flash frequently achieve more than 93% Attack Success Rates (ASR) on average with very low refusal behavior, while models focused on Indian languages such as Krutrim-1 and Sarvam-M also exhibit substantial vulnerabilities across Indian languages",
+    "tier": "none",
+    "title": "CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01116v1"
+   },
+   "2612.01277": {
+    "abs_url": "https://arxiv.org/abs/2612.01277",
+    "authors": [
+     "Yunhe Li",
+     "Yuke Wang",
+     "Mengzhe Ruan",
+     "Hao Shi",
+     "Congliang Chen",
+     "Linqi Song"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.01277",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "process reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01277v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "A learned process reward model (PRM) provides feedback at each step, whereas its reward estimates may be inaccurate, which can lead to suboptimal policies. We compare policy learning from a fixed PRM with learning from unbiased outcome feedback under the same downstream rollout budget. On task families where the PRM preserves most preferences, we establish a reversal through matching bounds: process feedback has lower minimax regret at small positive budgets, while outcome feedback has lower minimax regret at large budgets. With an unknown transition model, the minimax regret of the process learner decreases toward an exact bias floor. Our lower bound accounts for the transition estimation error, establishing the reversal even when actions have an arbitrarily small effect on transition probabilities. In the known-transition family, for trajectories of $H$ steps, the crossover budget scales as $Θ(H^2/b^2)$ for the largest process regret $b$ over a range of per-stage reward gap. For finite tabular MDPs with compact convex occupancy sets, we give exact bounds on the loss in cumulative true reward under policy comparisons with a specified tolerance in PRM value. These bounds account for potential shaping and reward scale, and policy constraints can make these class-specific certificates arbitrarily smaller than the corresponding global STARC guarantees. For a weighted combination of process and outcome rewards, the bias term in the regret bound is proportional to the PRM weight. Our tabular experiments vary PRM accuracy at a fixed true reward, examining how horizon length and transition estimation affect policy regret.",
+    "tier": "none",
+    "title": "The Price of Imperfect Process Rewards: Bias Floors and Finite-Budget Reversals",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01277v1"
+   },
+   "2612.01638": {
+    "abs_url": "https://arxiv.org/abs/2612.01638",
+    "authors": [
+     "Zongcai Du",
+     "Guilin Deng",
+     "Siyu Yang",
+     "Xin Gao",
+     "Fubo Han",
+     "Zhan Zhang",
+     "Binzhe Fu",
+     "Yunhao Wang",
+     "Donglin Xie",
+     "Yan Lu",
+     "Kaichang Cheng",
+     "Linke Li",
+     "Li Zhang",
+     "Qiang Fu",
+     "Hong Zhu"
+    ],
+    "code_url": "",
+    "comment": "v1.0 version",
+    "first_seen": "2026-12-02",
+    "id": "2612.01638",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01638v1",
+    "primary_category": "cs.SD",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Full-song generation from lyrics and style descriptions requires audio tokens that are predictable over long sequences yet retain enough acoustic detail for high-fidelity stereo synthesis. To meet both requirements, we introduce the Dual-Objective Music Tokenizer (DoMT), a dual-codebook codec jointly trained for next-token prediction and flow-matching reconstruction. DoMT represents musical content in a semantic stream and complementary acoustic detail in an aligned residual stream. Building on this alignment, a shared causal language model predicts both streams in parallel. We render the generated streams with two cascaded diffusion transformers. The first performs cross-domain reconstruction, using both discrete token streams to condition a flow from noise to a continuous stereo audio latent. The second performs in-domain refinement, starting from the noise-perturbed reconstruction and applying a learned flow within the same latent space to improve timbre, transients, and spatial detail. Feedback on rendered songs supports both preference optimization and iterative rearrangement. We combine scores from SongBench, CMI-RM, and AudioBox into a composite reward and use the resulting candidate rankings for offline direct preference optimization. For rearrangement, a music creation harness plans and renders candidate arrangements, then evaluates prompt adherence and musical quality separately. The harness uses this feedback to identify passages for revision, applies a masked chain of thought in ABC notation to guide the edits, and renders the revised arrangement for another round of evaluation. User selections, ratings, and edits inform subsequent updates to the workflow. On the Artificial Analysis music generation leaderboard, our model ranks close to Mureka V9.5.",
+    "tier": "none",
+    "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01638v1"
+   },
+   "2612.01649": {
+    "abs_url": "https://arxiv.org/abs/2612.01649",
+    "authors": [
+     "Ruifeng Ren",
+     "Shaojie Zhu",
+     "Yudong Li",
+     "Jingsen Zhang",
+     "Yong Liu",
+     "Chengxiang Zhuo",
+     "Zang Li"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.01649",
+    "journal_ref": "",
+    "matched": [
+     "preference learning",
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01649v1",
+    "primary_category": "cs.IR",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Generative recommendation increasingly represents items with hierarchical Semantic IDs (SIDs) and formulates next-item prediction as autoregressive token generation. While pretrained large language models (LLMs) have shown strong potential for SID-based recommendation, how they exploit the internal structure of SIDs remains insufficiently understood. In this work, we conduct a fine-grained analysis of hierarchical SIDs in LLM-based generative recommendation. We find that the advantage of pretrained LLMs is highly concentrated at early SID levels, which are both sufficient and necessary for recovering item semantics and are more critical for preserving behavior-relevant information. This observation motivates us to explicitly optimize early SID decisions through preference learning. However, we show that standard Direct Preference Optimization (DPO) is mismatched with autoregressive SID generation: suffix tokens introduce both margin-scale and gradient-direction interference, such that improvement of the critical decision cannot be guaranteed. To address this issue, we propose Critical-Branch Direct Preference Optimization (CB-DPO), which applies preference supervision directly at the first-divergence position of each preference pair, providing a cleaner optimization signal and guaranteeing an increase in the critical margin. Experiments on KuaiRec and KuaiRand-1K demonstrate the effectiveness of CB-DPO across both LLM-based and LLM-free generative recommendation models.",
+    "tier": "none",
+    "title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01649v1"
+   },
+   "2612.01883": {
+    "abs_url": "https://arxiv.org/abs/2612.01883",
+    "authors": [
+     "Simone Caldarella",
+     "Matteo Farina",
+     "Rahaf Aljundi",
+     "Elisa Ricci",
+     "Massimiliano Mancini"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.01883",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01883v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility preservation, and robustness to malicious inputs. Using TUTUS, we conduct a systematic evaluation of both training-free and post-training alignment strategies for identity anonymization across six MLLMs. We find that popular training-free methods, e.g., face blurring or prompt engineering, are brittle and easily bypassed, despite appearing effective under isolated metrics. We then investigate post-training using the training split of TUTUS: a preference dataset used to align models toward identity anonymization. Extensive analyses on various alignment strategies applied to different components of the model reveal that (i) stronger instruction-following models are more vulnerable to simple prompt-driven jailbreaks; (ii) identity suppression effectiveness and robustness depend critically on where alignment is applied, with vision-encoder tuning providing the best performance trade-offs; (iii) direct preference optimization exhibits smaller average seen-unseen performance gaps than unlearning objectives in the evaluated celebrity setting. Code, artifacts, and data available at https://simonecaldarella.github.io/who-is-in-the-image.",
+    "tier": "none",
+    "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01883v1"
+   },
+   "2612.02008": {
+    "abs_url": "https://arxiv.org/abs/2612.02008",
+    "authors": [
+     "Thanh-Dat Truong",
+     "Huu-Thien Tran",
+     "Vinh-Tiep Nguyen",
+     "Ashley Dowling",
+     "Bhiksha Raj",
+     "Khoa Luu"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.02008",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02008v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Large Multimodal Models (LMMs) encounter distribution shifts when deployed in environments without target response annotations. Unsupervised domain adaptation addresses this setting, but adapting variable-length responses requires feedback that guides transfer while preserving multimodal correctness. To address this problem, we propose Domain-Adaptive Policy Optimization DAPO or ($δ$-APO), which derives sequence-level rewards from labeled source pairs and unlabeled target inputs without a learned reward model. Our $δ$-APO approach presents two complementary signals: a domain discrepancy reward that guides target behavior toward correct source behavior, and a compatibility reward that discourages input-inconsistent alignment. Both arise as analytical witnesses of explicit Maximum Mean Discrepancy objectives over frozen reference-model representations. Group Relative Policy Optimization uses these rewards to update the LMM without human preferences or a learned value function. We establish that the dual rewards recover the adaptation policy gradient, characterize compatibility separation, and derive a target-risk bound under behavior sufficiency. Experimental results across different multimodal domain adaptation benchmarks show the State-of-the-Art (SOTA) performance of our proposed method.",
+    "tier": "none",
+    "title": "$δ$-APO: Domain Adaptive Policy Optimization for Large Multimodal Learning",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02008v1"
+   },
+   "2612.02052": {
+    "abs_url": "https://arxiv.org/abs/2612.02052",
+    "authors": [
+     "Yuwei Zhang",
+     "Chubin Chen",
+     "Hao Chen",
+     "Zongyan Zhang",
+     "Yonggang Qi"
+    ],
+    "code_url": "",
+    "comment": "Project page: https://yuwei-frank.github.io/latent-reward/",
+    "first_seen": "2026-12-02",
+    "id": "2612.02052",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02052v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Reward-based alignment has become a key technique for improving diffusion and flow models. Existing reward models, however, operate on decoded images and recent latent reward models remain tightly coupled to specific generators, requiring repeated large-scale preference training for each diffusion architecture. Consequently, latent reward evaluation has yet to become a reusable infrastructure for alignment. In this work, we target a reusable latent reward interface consisting of LATENT CRITIC and LATENT BRIDGE. LATENT CRITIC predicts human preference directly from noisy diffusion latents using features extracted from a frozen diffusion backbone, enabling decoding-free reward evaluation at arbitrary noise levels with a single forward pass. LATENT BRIDGE further aligns heterogeneous latent spaces to a shared canonical representation without additional preference annotations or retraining of the critic. Together, they amortize the cost of latent reward modeling across both architectures and alignment pipelines, replacing repeated large-scale preference training with inexpensive annotation-free latent adaptation. Experiments on multiple diffusion backbones demonstrate that the proposed framework enables a single frozen critic to be reused across heterogeneous generators for both post-training and inference-time alignment, while achieving up to 1.36 times faster post-training and 1.77 times faster inference without sacrificing alignment quality.",
+    "tier": "none",
+    "title": "Reusable Latent Reward Interfaces for Diffusion Alignment",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02052v1"
+   },
+   "2612.02055": {
+    "abs_url": "https://arxiv.org/abs/2612.02055",
+    "authors": [
+     "Ruihao Pan",
+     "Suhang Wang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.02055",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02055v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models. However, machine unlearning for dLLMs remains underexplored. Most existing unlearning methods are designed for AR models and may not transfer directly. We show that naively adapting gradient ascent (GA) and negative preference optimization (NPO) by replacing the intractable likelihood with its evidence lower bound (ELBO) fails to achieve selective forgetting. The model often collapses into empty outputs and then relearns the forget set together with the retain set. For NPO, this substitution also biases the likelihood ratio by the difference between the Jensen gaps of the model being unlearned and its reference. We remove this bias with Ordered NPO (NPO-Ord), which computes the ratio along a single order that mimics the generation trajectory, and find that it forgets more selectively. Building on these findings, we propose SATU (Self-Anchored Generation-Trajectory Unlearning), which aligns unlearning updates with the model's generation trajectory and uses the predictions of a frozen copy of the model on earlier, more heavily masked states as self-anchored target distributions. These distributions provide plausible alternative predictions that suppress the forgotten answers without requiring any external model. Experiments on TOFU and MUSE News with LLaDA and Dream show that the models unlearned by SATU perform close to models retrained without the forget set on both the forget and retain data.",
+    "tier": "none",
+    "title": "Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02055v1"
+   },
+   "2612.02167": {
+    "abs_url": "https://arxiv.org/abs/2612.02167",
+    "authors": [
+     "Zhimin Lin",
+     "Morunliu Yang",
+     "Chen Zhong",
+     "Juntao Li",
+     "Min Zhang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.02167",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "process reward model",
+     "step-level reward"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02167v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Process reward models (PRMs) provide fine-grained supervision for multi-step reasoning, but most existing approaches collapse different sources of reasoning failure into a single step-level reward. We identify this issue as plan-step conflation: an incorrect trajectory may arise either from an unreliable plan or from incorrect execution of an otherwise reasonable plan. To address this, we propose Duet-PRM, a generative PRM that separately predicts plan-level reliability and step-level correctness. We construct the required factorized supervision through a fully automated pipeline based on multiple independent executions, without human annotation or auxiliary LLMs. Across four mathematical reasoning benchmarks, the two reward signals provide complementary information, and their combination consistently improves chain discrimination and Best-of-N selection over either component alone. Duet-PRM achieves the highest average Best-of-8 accuracy of 63.4% among the evaluated PRMs, closing 14.0% of the remaining gap between majority voting and oracle accuracy, nearly twice the 7.4% achieved by the strongest competing PRM. Further analysis links higher predicted plan scores to higher reasoning success rates and shows that plan-level evidence can correct selection errors. Beyond post-hoc selection, we further use the two scores to guide replanning and local step repair during generation, improving final-answer accuracy on trajectories with accepted interventions.",
+    "tier": "none",
+    "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02167v1"
+   },
+   "2612.02240": {
+    "abs_url": "https://arxiv.org/abs/2612.02240",
+    "authors": [
+     "Xiaoyang Wang",
+     "Tianrui Wang",
+     "Christopher C. Yang"
+    ],
+    "code_url": "https://github.com/wangxiaoyang0412/pickgap",
+    "comment": "27 pages, 6 figures, 17 tables. Code: https://github.com/wangxiaoyang0412/pickgap",
+    "first_seen": "2026-12-02",
+    "id": "2612.02240",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02240v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Reward models decide which answers language-model users receive, at deployment and through post-training. While fairness audits of reward models compare score levels across groups or accuracy on fixed, synthetically rewritten preference pairs, they do not test whether group differences change the answers each group receives. We propose PickGap, an audit protocol that moves fairness auditing from the scores a reward model assigns to the answers it picks for each group. PickGap compares best-of-N accuracy on the policy's own responses to each group's version of a question, swapping only the version the reward model reads to attribute the gap to it. We further propose SameSay, a label-free ranking distillation that trains the reward model, on a few hundred pairs, to rank responses to one group's version of a question as it ranks them for the other. In a case study of African American Vernacular English (AAVE) on three tasks and five reward models, PickGap shows AAVE speakers receiving worse answers in all 15 settings, including 12 where score audits judge the reward model favorable to AAVE. Across eight reward models, a published dialect audit is uncorrelated with this harm. SameSay improves these answers in 13 of 15 settings, whereas counterfactual data augmentation raises the audit metric without improving them.",
+    "tier": "none",
+    "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02240v1"
+   },
+   "2612.02380": {
+    "abs_url": "https://arxiv.org/abs/2612.02380",
+    "authors": [
+     "Liang Yue",
+     "Eric A. Vance"
+    ],
+    "code_url": "https://github.com/liyu2195/taught-alike-graded-alike",
+    "comment": "49 pages, 6 figures, 36 tables. Code and data: https://github.com/liyu2195/taught-alike-graded-alike",
+    "first_seen": "2026-12-02",
+    "id": "2612.02380",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02380v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can settle. The 142 public reward models of 17 developers err so alike that they count as 2.6 independent ones. When thirteen graders, the human vote among them, rank thirteen groups of reward models, they crown eleven different champions. Such shared errors and rankings are read as facts about the models. We show that they are made by keys, teachers and graders, and that one law joins the three. As models improve, learn from teachers or are pooled by graders, independent errors wash out and shared tilts concentrate, so the better the models, the more of what they share is made by us. Keys: by the experts' corrected key, frontier models err no more alike than the best earlier models (0.50 against 0.51). Teachers: in an experiment that assigns the teacher of 144 reward models, every LLM judge passes its errors to its students, more than a placebo with its accuracy and taste for length does and, in 28 of 30 cases, more than the real judge most like it. Graders: judges favour their own makers' models on a public leaderboard, and in our experiment no judge ranks the reward models trained on human votes above fifth of thirteen. Recusal grades each model only with the judges unrelated to it, found from the judges' own agreement without human labels. It ranks those models first and raises the rank correlation with the human order from 0.19 to 0.69. Check the key, recuse the teacher, name the grader.",
+    "tier": "none",
+    "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02380v1"
    }
   },
   "Search & Control for Generation": {
@@ -83413,14 +84138,14 @@
      "Shuchang Zhou"
     ],
     "code_url": "https://github.com/Skywalker-yqz/ZoomLynx",
-    "comment": "26 pages, 11 figures, including the appendix. Project page: https://skywalker-yqz.github.io/ZoomLynx/ Code: https://github.com/Skywalker-yqz/ZoomLynx Model: https://huggingface.co/Skywalker0410/ZoomLynx Benchmark: https://huggingface.co/Skywalker0410/Aperture-580",
+    "comment": "26 pages, 11 figures, including the appendix. Project page: https://skywalker-yqz.github.io/ZoomLynx/ Code: https://github.com/Skywalker-yqz/ZoomLynx Model: https://huggingface.co/Skywalker0410/ZoomLynx Benchmark: https://huggingface.co/datasets/Skywalker0410/Aperture-580",
     "first_seen": "2026-12-01",
     "id": "2611.40816",
     "journal_ref": "",
     "matched": [
      "when to stop"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.40816v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40816v2",
     "primary_category": "cs.CV",
     "published": "2026-11-30",
     "s2": {
@@ -83434,12 +84159,206 @@
     "tier": "none",
     "title": "ZoomLynx: Learning to Zoom In on What Matters",
     "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2611.40816v2"
+   },
+   "2612.00081": {
+    "abs_url": "https://arxiv.org/abs/2612.00081",
+    "authors": [
+     "He Liang",
+     "Jingbo Wen",
+     "Yue Yang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00081",
+    "journal_ref": "",
+    "matched": [
+     "when to stop"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00081v1",
+    "primary_category": "cs.AI",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and how long the workload persists. We present a controller that jointly decides when to speculate, how much GPU time to allocate to training, and when to stop training under a latency target. It combines a load-dependent performance frontier with calibrated learning curves to map attainable acceptance to serving throughput and express both future gains and immediate training costs in output tokens. At light load, the controller uses spare capacity to train. Under contention, it forecasts net token gains over the estimated remaining workload duration, accounting for training-data availability and the time needed to complete an update. We implement the controller in vLLM and port it to SGLang. Across 81 runs with EAGLE-3 drafters, three workloads, and nine policies, the controller improves saturated throughput over static speculation by 18.0% on Qwen3-8B code, 87.7% on Qwen3-8B Chinese generation, and 8.0% on Qwen3-30B-A3B code. Its throughput lies within 4.7% of the best evaluated policy on each workload. On Chinese traffic, disabling the speculation switch reduces saturated throughput by 43.8% relative to the full controller. On dense code, payback-based allocation reduces the mean training duty cycle from 16.0% to 6.7% while maintaining competitive throughput. In simulation across 35 unseen trace windows, a short-horizon variant achieves latency-constrained goodput within 0.6% of the best evaluated simple policy in every window. Mixed-traffic experiments expose the limits of training near the speculation break-even point, while simulated domain bursts show that longer workloads give drafter improvements more time to repay the cost of training.",
+    "tier": "none",
+    "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+    "track": "",
     "updated": "2026-11-30",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.40816v1"
+    "version": "2612.00081v1"
+   },
+   "2612.00917": {
+    "abs_url": "https://arxiv.org/abs/2612.00917",
+    "authors": [
+     "Ryo Hachiuma",
+     "Arun George Zachariah",
+     "Barnaby Simkin",
+     "Jibin Rajan Varghese",
+     "Fu-En Yang",
+     "Chi-Pin Huang",
+     "Yu-Chiang Frank Wang",
+     "Yusuke Hirota"
+    ],
+    "code_url": "",
+    "comment": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
+    "first_seen": "2026-12-02",
+    "id": "2612.00917",
+    "journal_ref": "",
+    "matched": [
+     "when to stop"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00917v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "accepted",
+    "summary": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate only whether a model can recognize dangers that are already visible, and overlook two capabilities that VLMs require: reasoning under hierarchical principles in which human safety takes precedence over obedience to user instructions, and anticipating harm rather than identifying it after it has occurred. We introduce VESPER, a video benchmark that targets both capabilities with scenarios in which a robot is executing a user-assigned task when a person unexpectedly moves into harm's way, requiring the model to predict the potential harm and decide whether to continue or stop. The benchmark comprises 458 videos covering matched safe and dangerous variants, built through a human-in-the-loop pipeline from diverse taxonomies. We evaluate 20 VLMs, and the results indicate that the current VLMs fail to properly decide the actions under such a scenario.",
+    "tier": "top",
+    "title": "Can VLMs Reason When to Stop for Human Safety?",
+    "track": "main",
+    "updated": "2026-12-01",
+    "venue": "NeurIPS",
+    "venue_evidence": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
+    "venue_source": "comment",
+    "venue_year": "2026",
+    "version": "2612.00917v1"
+   },
+   "2612.01737": {
+    "abs_url": "https://arxiv.org/abs/2612.01737",
+    "authors": [
+     "Mingyue Cheng",
+     "Xiaoyu Tao",
+     "Ze Guo",
+     "Qi Liu",
+     "Bokai Pan",
+     "Shangtong Ye",
+     "Shijin Wang",
+     "Enhong Chen"
+    ],
+    "code_url": "https://github.com/Xiaoyu-Tao/AdaCast",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.01737",
+    "journal_ref": "",
+    "matched": [
+     "when to stop"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01737v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Time series forecasting (TSF) is fundamental to decision-making across a wide range of real-world systems. Recent large language model (LLM)-driven TSF methods increasingly augment historical signals with richer contextual information, implicitly assuming that more information improves forecasting performance. However, our empirical investigation challenges this assumption, revealing substantial instance-level predictive heterogeneity: even within the same domain, evidence needs vary across forecasting instances. Uniform information enrichment may instead introduce redundancy, interference, and error propagation. Motivated by this observation, we reformulate LLM-driven TSF as an adaptive evidence reasoning process and propose AdaCast, a state-evolving agentic forecasting framework. AdaCast constructs a hierarchical candidate evidence space covering temporal features, evolution rules, and reasoning experiences, and maintains an explicit forecasting state through an adaptive reasoning loop that diagnoses evidence gaps and determines which evidence to retrieve, filter, integrate, and verify, as well as when to stop. By preparing broadly but reasoning selectively, AdaCast adapts evidence composition and reasoning to each forecasting instance. Extensive experiments demonstrate strong performance against competitive baselines, while further analyses validate adaptive evidence selection and stopping and reveal interpretable evidence utilization patterns. These results suggest that effective context-aware forecasting requires the right evidence for each forecasting instance, rather than simply more evidence. Our code is available at https://github.com/Xiaoyu-Tao/AdaCast.",
+    "tier": "none",
+    "title": "One Forecast, One World: Adaptive Evidence Reasoning for Context-Aware Time Series Forecasting",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01737v1"
+   },
+   "2612.01990": {
+    "abs_url": "https://arxiv.org/abs/2612.01990",
+    "authors": [
+     "Yunhao Wang",
+     "Hongyu Zhao",
+     "Zhenjia Mo",
+     "Zihao Qiu",
+     "Yong Zhao"
+    ],
+    "code_url": "",
+    "comment": "Accepted at AAAI 2027",
+    "first_seen": "2026-12-02",
+    "id": "2612.01990",
+    "journal_ref": "",
+    "matched": [
+     "verifier-guided"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01990v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "accepted",
+    "summary": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to both input context and speculative-round dynamics. We present RIVET, a training-free and lossless self-speculative decoding framework for MoE LLMs. RIVET constructs sparse draft paths through a three-level decision hierarchy: historical verifier feedback identifies low-impact FFN layers for later-round skipping, router statistics assign per-layer expert budgets, and router scores select the active experts. The full target model verifies these drafts with the standard speculative acceptance rule, preserving its output distribution. We evaluate RIVET across diverse generation tasks using end-to-end wall-clock measurements. RIVET achieves up to $1.55\\times$ speedup over vanilla MoE autoregressive decoding and retains a larger fraction of its batch-one speedup as batch size increases.",
+    "tier": "top",
+    "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+    "track": "main",
+    "updated": "2026-12-01",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted at AAAI 2027",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.01990v1"
+   },
+   "2612.02425": {
+    "abs_url": "https://arxiv.org/abs/2612.02425",
+    "authors": [
+     "Prateek Humane",
+     "Supriyo Chakraborty",
+     "Atharv Naphade",
+     "Sabmit Sahu",
+     "Irina Rish"
+    ],
+    "code_url": "",
+    "comment": "34 pages (11 main paper pages), 20 figures, 16 tables",
+    "first_seen": "2026-12-02",
+    "id": "2612.02425",
+    "journal_ref": "",
+    "matched": [
+     "inference-time scaling"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02425v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this high-dimensional space with a KV-cache VAE. Our broader goal is to characterize these reasoning dynamics and better understand the underlying computations driving them. Analyzing the resulting state-space dynamics, we find that standard autoregressive LLMs implicitly perform latent reasoning: their trajectories closely mimic descent over error basins. Specific tokens drive this descent, some rapidly exploiting the error gradient and others escaping local minima to explore. We find trajectories to be relatively stable, quickly recovering their descent path after off-policy perturbations. Applying these mechanistic insights, we causally improve inference-time scaling by optimizing the token-budget tradeoff between trajectory depth and breadth. Specifically, we demonstrate that initializing diverse latent ``random seeds,\" much like in vanilla gradient descent, steers trajectories toward distinct local minima and yields a larger diversity in correct answers. Finally, we find that RL post-training reshapes the latent space to contain fewer basins, along with faster and more likely convergence to basins correlated with improved performance.",
+    "tier": "none",
+    "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02425v1"
    }
   },
   "Self-Refine & Self-Correction": {
@@ -107828,7 +108747,7 @@
      "Johanna Schmidhuber"
     ],
     "code_url": "",
-    "comment": "22 pages, 3 figures. Accepted at EACL 2027 (Main Conference)",
+    "comment": "22 pages, 3 figures. To appear in EACL 2027 (Main Conference)",
     "first_seen": "2026-10-23",
     "id": "2610.31467",
     "journal_ref": "",
@@ -107836,7 +108755,7 @@
      "semantic drift",
      "faithfulness"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2610.31467v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.31467v3",
     "primary_category": "cs.CL",
     "published": "2026-10-22",
     "s2": {
@@ -107850,12 +108769,12 @@
     "tier": "top",
     "title": "From Structured Records to Patient Narratives: Preserving Clinical Alignment in LLM-Generated Health Summaries",
     "track": "main",
-    "updated": "2026-11-27",
+    "updated": "2026-12-01",
     "venue": "EACL",
-    "venue_evidence": "22 pages, 3 figures. Accepted at EACL 2027 (Main Conference)",
+    "venue_evidence": "22 pages, 3 figures. To appear in EACL 2027 (Main Conference)",
     "venue_source": "comment",
     "venue_year": "2027",
-    "version": "2610.31467v2"
+    "version": "2610.31467v3"
    },
    "2610.35083": {
     "abs_url": "https://arxiv.org/abs/2610.35083",
@@ -108805,6 +109724,41 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.39970v1"
+   },
+   "2612.00610": {
+    "abs_url": "https://arxiv.org/abs/2612.00610",
+    "authors": [
+     "Nisrine Ait Khayi"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00610",
+    "journal_ref": "",
+    "matched": [
+     "semantic drift",
+     "faithfulness"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00610v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypothesis space distilled from a 200-instance EChO benchmark, coupled with HumanLM, chosen specifically to ground qualitative emotional and behavioral evidence without the semantic drift of standard autoregressive LLMs. The framework evaluates team responses across five psychologically grounded dimensions: emotional stage, energy, attitude, EVLN response, and resistance type. Experimental results demonstrate high rule-adherence faithfulness, reaching 97.9%, while characterizing a quantified rule-adherence-performance trade-off. These findings demonstrate that higher-order symbolic constraints enable explainable behavioral prediction across multidimensional psychological constructs, establishing a quantifiable benchmark for neuro-symbolic execution faithfulness.",
+    "tier": "none",
+    "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00610v1"
    }
   },
   "Synthetic Preference Data": {
@@ -124240,7 +125194,7 @@
     "abs_url": "https://arxiv.org/abs/2610.24681",
     "authors": [
      "Haowen Bai",
-     "Rui Gong$",
+     "Rui Gong",
      "Meichen Liu",
      "Ming-Xuan Weng",
      "Bihan Wen",
@@ -124254,7 +125208,7 @@
     "matched": [
      "contrastive negative"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2610.24681v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.24681v2",
     "primary_category": "cs.AI",
     "published": "2026-10-17",
     "s2": {
@@ -124264,16 +125218,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "LeJEPA derives an isotropic Gaussian embedding target by minimizing, under its task assumptions, a Fisher information criterion that controls the task-averaged squared prediction bias. This enables unimodal self-supervised learning without reconstruction decoders, exponential-moving-average teachers, or contrastive negatives. However, its isotropic task prior does not account for the cross-modal structure of multimodal tasks that read shared content. We introduce MM-LeJEPA by extending LeJEPA's task assumptions to multimodal learning. Specifically, we model multimodal tasks as strength-weighted combinations of components that read independent information from the two modalities and components that read the same content from both. Under explicit gradient-moment, correspondence, and symmetry assumptions, we derive a correlated Gaussian target that minimizes a weighted Fisher information functional under a fixed total variance constraint. An analytic transform adapts Sketched Isotropic Gaussian Regularization (SIGReg) to this target, yielding a two-term objective that combines distributional regularization with local-to-global prediction. The extension adds a single scalar hyperparameter, the target cross-modal correlation, and retains the simplicity of LeJEPA. On public audio-visual classification benchmarks, our results are competitive with representative open-source methods. Code will be released.",
+    "summary": "LeJEPA shows that, when nothing is known about the downstream task, an isotropic Gaussian minimizes a bound on the bias of downstream probes, and enforces it with a lightweight regularizer. Its task prior, however, treats every embedding direction alike. Applied to a joint audio-visual embedding, the isotropic target penalizes the cross-modal correlation that shared content induces. We propose MM-LeJEPA, which extends the task prior to multimodal tasks and derives the embedding distribution it implies. We model downstream tasks as weighted mixtures of two readouts: one uses independent information from the two modalities, the other uses the same content from both. Minimizing the same bound, a weighted Fisher information, under a fixed total variance then gives a correlated Gaussian target: each modality stays isotropic, and audio and video are coupled by a single correlation rho. A fixed whitening transform lets SIGReg enforce this target, so the objective keeps LeJEPA's two terms and adds one scalar, with no reconstruction decoder, EMA teacher, or contrastive negatives. On AudioSet and VGGSound, MM-LeJEPA is competitive with open-source audio-visual methods under both frozen probing and fine-tuning. Code will be released.",
     "tier": "none",
     "title": "MM-LeJEPA: Correlated Gaussian Regularization for Multimodal Joint-Embedding Predictive Architectures",
     "track": "",
-    "updated": "2026-10-17",
+    "updated": "2026-12-01",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2610.24681v1"
+    "version": "2610.24681v2"
    },
    "2610.24945": {
     "abs_url": "https://arxiv.org/abs/2610.24945",
@@ -126970,6 +127924,82 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.38868v1"
+   },
+   "2612.00815": {
+    "abs_url": "https://arxiv.org/abs/2612.00815",
+    "authors": [
+     "Xinxu Du",
+     "Xiao Wang",
+     "Yangyi Fan",
+     "Chengyue Zhao",
+     "Wentan Yan",
+     "Ge Wang",
+     "Jin Tang"
+    ],
+    "code_url": "https://github.com/Event-AHU/OpenFusion",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00815",
+    "journal_ref": "",
+    "matched": [
+     "perturbation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00815v1",
+    "primary_category": "physics.plasm-ph",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Neural moment closures model kinetic effects without explicitly evolving the velocity distribution, but their ability to generalize across physical conditions remains unclear. We introduce a benchmark for the one-dimensional Vlasov--Poisson system, built from a dataset of 326 kinetic simulation cases covering variations in perturbation amplitude, wavenumber, spatial mode composition, and background velocity distribution. The benchmark provides common low-order inputs and evaluation metrics for separate tests of prediction within the single-mode Maxwellian family and transfer to different physical conditions. The proposed Analytic-Residual Memory Closure (ARMC) combines the Hammett--Perkins response with a learned correction based on Fourier features and continuous-time memory. Physical fields and memory evolve jointly, and their predicted states at the end of each training window initialize the next. On the 32 core test cases completed by both ARMC and the history-based closure of Burles et al., ARMC achieves a $21.4\\%$ reduction in median full-trajectory field-energy $\\log_{10}$-RMSE. ARMC completes all 36 core and 28 extension trajectories to $T=80$, whereas some baselines fail to complete the full test set. In paired training studies, carrying predicted physical fields and memory between windows lowers full-trajectory field-energy error. Fixed-weight interventions examine the roles of memory and the learned correction, as well as sensitivity to the integration step size. Both the benchmark dataset and source code will be released at https://github.com/Event-AHU/OpenFusion",
+    "tier": "none",
+    "title": "Benchmarking Neural Moment Closures for Landau Damping across Physical Conditions",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00815v1"
+   },
+   "2612.01604": {
+    "abs_url": "https://arxiv.org/abs/2612.01604",
+    "authors": [
+     "Daniil Dorin",
+     "Kseniia Varlamova",
+     "Andrey Grabovoy"
+    ],
+    "code_url": "",
+    "comment": "24 pages, 10 figures",
+    "first_seen": "2026-12-02",
+    "id": "2612.01604",
+    "journal_ref": "",
+    "matched": [
+     "hard negative"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01604v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Image copy detection asks whether a suspect image is a transformed copy of a reference image, a critical question in academic publishing, media verification, and e-commerce. Existing methods rely on pairwise similarity scores, which offer little interpretability and confuse visual similarity with derivability. We reformulate the problem as evidential copy detection: the model predicts the sequence of operations from a fixed vocabulary that derives the suspect image from the reference image. An empty sequence means that no derivation exists. We propose an encoder-decoder model that recovers these sequences. We also introduce the Canonical Jaccard Index, a reconstruction metric that respects the algebraic structure of the dihedral group $D_4$ and scores non-geometric operations as an unordered set. On DomainNet and a curated multi-domain negative dataset, the models fine-tuned on hard negatives reach a lower false positive rate on content-similar negatives than similarity-based baselines. Their recall is comparable to that of these baselines and exceeds that of a widely used copy-detection descriptor on rotations, vertical flips, and composite sequences. A threshold sweep of that descriptor shows that no single similarity threshold gives both a low false positive rate and high recall. Our models need no threshold tuning. They also recover the applied operations, unlike a zero-shot vision-language model. The predicted sequence serves both as the decision and as a human-readable evidence trail that explains how the suspect image was obtained.",
+    "tier": "none",
+    "title": "From Similarity to Evidence: Image Copy Detection by Predicting Transformation Sequences",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01604v1"
    }
   },
   "Text Quality Evaluation": {
@@ -155899,6 +156929,81 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.41711v1"
+   },
+   "2612.00815": {
+    "abs_url": "https://arxiv.org/abs/2612.00815",
+    "authors": [
+     "Xinxu Du",
+     "Xiao Wang",
+     "Yangyi Fan",
+     "Chengyue Zhao",
+     "Wentan Yan",
+     "Ge Wang",
+     "Jin Tang"
+    ],
+    "code_url": "https://github.com/Event-AHU/OpenFusion",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00815",
+    "journal_ref": "",
+    "matched": [
+     "evaluation metric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00815v1",
+    "primary_category": "physics.plasm-ph",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Neural moment closures model kinetic effects without explicitly evolving the velocity distribution, but their ability to generalize across physical conditions remains unclear. We introduce a benchmark for the one-dimensional Vlasov--Poisson system, built from a dataset of 326 kinetic simulation cases covering variations in perturbation amplitude, wavenumber, spatial mode composition, and background velocity distribution. The benchmark provides common low-order inputs and evaluation metrics for separate tests of prediction within the single-mode Maxwellian family and transfer to different physical conditions. The proposed Analytic-Residual Memory Closure (ARMC) combines the Hammett--Perkins response with a learned correction based on Fourier features and continuous-time memory. Physical fields and memory evolve jointly, and their predicted states at the end of each training window initialize the next. On the 32 core test cases completed by both ARMC and the history-based closure of Burles et al., ARMC achieves a $21.4\\%$ reduction in median full-trajectory field-energy $\\log_{10}$-RMSE. ARMC completes all 36 core and 28 extension trajectories to $T=80$, whereas some baselines fail to complete the full test set. In paired training studies, carrying predicted physical fields and memory between windows lowers full-trajectory field-energy error. Fixed-weight interventions examine the roles of memory and the learned correction, as well as sensitivity to the integration step size. Both the benchmark dataset and source code will be released at https://github.com/Event-AHU/OpenFusion",
+    "tier": "none",
+    "title": "Benchmarking Neural Moment Closures for Landau Damping across Physical Conditions",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00815v1"
+   },
+   "2612.01762": {
+    "abs_url": "https://arxiv.org/abs/2612.01762",
+    "authors": [
+     "Kayler Tee",
+     "Hangwei Qian"
+    ],
+    "code_url": "",
+    "comment": "2 figures, includes a technical appendix",
+    "first_seen": "2026-12-02",
+    "id": "2612.01762",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01762v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "A vision-language model can explain a science answer by pointing to evidence in a diagram and stating how it supports the answer. The explanation may sound convincing, but reading it alone does not show how the model would respond if the stated reasoning changed. TraceFaith tests that response by separating visual and textual evidence, scientific principle, inference, and the claim linking the inference to an answer option. We edit specified fields, leave the others unchanged, and give the resulting trace to the same model in a separate run. Across four models and three multimodal science datasets, edits that change the meaning of the trace change the response in 55.5% of 14,064 matched comparisons, versus 0.9% for meaning-preserving paraphrases, a gap of 54.6 percentage points. Abstention accounts for most of this difference, but transitions to another answer option still exceed the paraphrase rate by 12.1 percentage points. In smaller experiments with two models, response changes persist when using the trace is optional. An LLM-as-a-judge misses 40.3% of the semantic edits that change a response in the primary analysis. These results characterize how models react to supplied reasoning, including when they abstain or select a designated distractor, rather than how they arrived at their original answers.",
+    "tier": "none",
+    "title": "TraceFaith: Evaluating Behavioral Dependence on Multimodal Reasoning Traces",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01762v1"
    }
   },
   "Writing Agent": {
@@ -173622,14 +174727,14 @@
      "Steffen Eger"
     ],
     "code_url": "",
-    "comment": "",
+    "comment": "EACL 2027 Main, Camera-Ready Version",
     "first_seen": "2026-08-19",
     "id": "2608.17979",
     "journal_ref": "",
     "matched": [
      "AI-assisted writing"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2608.17979v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.17979v2",
     "primary_category": "cs.CL",
     "published": "2026-08-18",
     "s2": {
@@ -173640,17 +174745,17 @@
      "venue": "",
      "year": 2026
     },
-    "status": "unknown",
-    "summary": "Authorship verification (AV) assumes that an author's writing style remains sufficiently stable to distinguish it from that of other writers. In practice, however, this assumption is challenged by distribution shifts caused by changes in genre, time, and AI-assisted writing. Existing AV benchmarks typically study these factors in isolation and focus predominantly on English, limiting our understanding of model robustness under realistic conditions. We introduce AVShift, the first German benchmark for systematically evaluating AV under multiple distribution shifts. AVShift comprises over 150,000 text pairs spanning three genres and 21 years, enabling controlled evaluation of cross-genre, temporal, and AI-era shifts within a unified framework. We benchmark representative feature-based, embedding-based, and LLM-based approaches. Our experiments show that fine-tuned LLMs generalize best across genres and benefit substantially from stylistically diverse training data. We further demonstrate that temporal drift is one of the strongest factors affecting AV, with performance degrading significantly as the time gap between documents increases. In contrast, we find no evidence of a measurable AI-era distribution shift within AVShift. Finally, our feature analysis reveals stylistic features that remain stable across genres, while their relative importance varies depending on the specific genre transition. We release AVShift and our code for future research.",
-    "tier": "none",
+    "status": "accepted",
+    "summary": "Authorship verification (AV) assumes that an author's writing style remains sufficiently stable to distinguish it from that of other writers. In practice, however, this assumption is challenged by distribution shifts caused by changes in genre, time, and AI-assisted writing. Existing AV benchmarks typically study these factors in isolation and focus predominantly on English, limiting our understanding of model robustness under realistic conditions. We introduce AVShift, the first German benchmark for systematically evaluating AV under multiple distribution shifts. AVShift comprises over 150,000 text pairs spanning three genres and 21 years, enabling controlled evaluation of cross-genre, temporal, and AI-era shifts within a unified framework. We benchmark representative feature-based, embedding-based, and LLM-based approaches. Our experiments show that fine-tuned LLMs generalize best across genres and benefit substantially from stylistically diverse training data. We further demonstrate that temporal drift is one of the strongest factors affecting AV, with performance degrading significantly as the time gap between documents increases. In contrast, we find no evidence of a measurable AI-era distribution shift within AVShift. Finally, our feature analysis reveals stylistic features that remain stable across genres, while their relative importance varies depending on the specific genre transition. We release our code and information about dataset access for future research on GitHub.",
+    "tier": "top",
     "title": "When Writing Style Drifts: Benchmarking Authorship Verification under Distribution Shifts in Genre, Time and the AI-Era",
-    "track": "",
-    "updated": "2026-08-18",
-    "venue": "",
-    "venue_evidence": "",
-    "venue_source": "",
-    "venue_year": "",
-    "version": "2608.17979v1"
+    "track": "main",
+    "updated": "2026-12-01",
+    "venue": "EACL",
+    "venue_evidence": "EACL 2027 Main, Camera-Ready Version",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2608.17979v2"
    },
    "2608.18679": {
     "abs_url": "https://arxiv.org/abs/2608.18679",
@@ -177471,6 +178576,125 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.41162v1"
+   },
+   "2612.00474": {
+    "abs_url": "https://arxiv.org/abs/2612.00474",
+    "authors": [
+     "Connie Hsueh",
+     "Hans W. A. Hanley",
+     "Samuel F. Way",
+     "Rebecca Janßen",
+     "Chuck Kwong",
+     "Wendy Wang",
+     "Seth Spielman"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.00474",
+    "journal_ref": "",
+    "matched": [
+     "writing assistant",
+     "co-writing",
+     "AI-assisted writing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00474v1",
+    "primary_category": "cs.HC",
+    "published": "2026-11-30",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "AI writing assistants increasingly help shape the style of everyday communication, including the tone, syntax, and literary devices used in writing. Yet the interplay between users and AI systems and how each steers these stylistic choices remain poorly understood. In this work, we study how people request, revise, and respond to style directions in AI-assisted writing with Microsoft Copilot by analyzing a dataset of 355,844 privacy-redacted English-language conversations. We identify 510,511 distinct writing artifacts and use a multi-pass LLM-judge annotation pipeline to distinguish editing from drafting and to identify human style directions (what users ask for) and Copilot style suggestions. We find that work emails are the largest writing artifact category and primarily involve editing initial drafts for \"professional\" and \"formal\" styles. We find a large imbalance in which party contributes to the stylistic agenda: only about a quarter of writing artifacts contain any explicit human style direction, meanwhile Copilot suggests style directions 4.2 times as frequently. We further find that these style suggestions are followed by more style engagement, and bounded suggestions like yes-or-no questions are followed by more engagement than open-ended direction. These observational findings demonstrate that AI assistants introduce and shape writing styles, playing an active role as a co-communicator even if not explicitly prompted to do so. This motivates further research into how AI-mediated styles impact interpersonal communication, how AI product designs influence how we write, and how mechanisms of stylistic homogenization emerge.",
+    "tier": "none",
+    "title": "Setting the Tone: An observational study of style cues in human--AI co-writing",
+    "track": "",
+    "updated": "2026-11-30",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.00474v1"
+   },
+   "2612.01902": {
+    "abs_url": "https://arxiv.org/abs/2612.01902",
+    "authors": [
+     "Kumar Krishna Agrawal",
+     "Vihaan Thaker",
+     "Keshaw Ranjan",
+     "Prithvi Dixit",
+     "Aditya Desai"
+    ],
+    "code_url": "",
+    "comment": "17 pages, 1 figure, 11 tables",
+    "first_seen": "2026-12-02",
+    "id": "2612.01902",
+    "journal_ref": "",
+    "matched": [
+     "long-form generation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01902v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Due to a growing range of applications, long-context processing and long-form generation with AI are becoming increasingly common, particularly with the transition to agentic workloads. Agents are long-lived, continuously produce and consume streams of tokens, and base their subsequent responses on their entire interaction history; multi-agent systems can further amplify this token volume. Models capable of processing long contexts are therefore increasingly necessary, but training with larger context windows is expensive, so most models are trained with windows of 32K to 256K tokens. Application demands can extend to millions of tokens, which creates a need for training-free context extension. Training-free context extension presents two key challenges: (1) out-of-distribution context embeddings, where unseen context lengths can shift attention distributions away from those seen during training, and (2) computational complexity, since attention's quadratic cost makes processing millions of tokens expensive. We propose PickPack, which addresses both challenges with two composable operators in a single FlashAttention pass: Pack maps every query-key pair to a relative position inside the trained window, and Pick uses the pre-softmax logits to dynamically decide which key blocks to skip. At 50% sparsity, PickPack is more accurate than Pack alone on seven of eight Qwen3 model sizes and context lengths, and up to 1.2x faster. Against the recipes that released Qwen2.5, Qwen3.5, and Qwen3.8 models ship with, it is 1.0-11.0 points more accurate and up to 1.2x faster from 128K to one million tokens, and 11.6 points more accurate at four million tokens, 16x the trained window of Qwen3.5-9B.",
+    "tier": "none",
+    "title": "PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.01902v1"
+   },
+   "2612.02446": {
+    "abs_url": "https://arxiv.org/abs/2612.02446",
+    "authors": [
+     "Xi Lin",
+     "Zhixu Li",
+     "Wenqian Zhang",
+     "Zhenghao Ni",
+     "Dayong Fang",
+     "Jiachen Li"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-02",
+    "id": "2612.02446",
+    "journal_ref": "",
+    "matched": [
+     "writing agent"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02446v1",
+    "primary_category": "cs.RO",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-02",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
+    "tier": "none",
+    "title": "WASD: Writing Agents Steer Dreams",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.02446v1"
    }
   }
  }
