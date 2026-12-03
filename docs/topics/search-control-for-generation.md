@@ -2,15 +2,16 @@
 
 > Tree search, verifier-guided decoding, backtracking, stopping criteria — the control layer around accept / reject / rollback / stop (B3/W4).
 
-286 papers, newest first. Generated on **2026-12-02** (UTC).
+287 papers, newest first. Generated on **2026-12-03** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (188)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
+Browse by year: [2026 (189)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-02**|<details><summary>Sequential Stopping Rules for LLM Reasoning</summary><br>Long-context reasoning in large language models (LLMs) is sequential evidence accumulation: each added sample, token, or step contributes information, and when computation is costly, deciding when to stop is a statistical problem. Existing heuristics (fixed budgets, confidence thresholds, entropy-based early exit) lack formal guarantees. We develop a framework grounded in classical sequential analysis, testing whether accumulated evidence has positive drift, with Type I error controlled at any d...</details>|-|Terence D. Agbeyegbe et al.|[2612.04034](https://arxiv.org/abs/2612.04034)|null|
 |**2026-12-01**|<details><summary>Characterizing Latent Reasoning Dynamics in LLMs</summary><br>Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this h...</details>|-|Prateek Humane et al.|[2612.02425](https://arxiv.org/abs/2612.02425)|null|
 |**2026-12-01**|<details><summary>RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding</summary><br>Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to bo...</details>|AAAI 2027|Yunhao Wang et al.|[2612.01990](https://arxiv.org/abs/2612.01990)|null|
 |**2026-12-01**|<details><summary>One Forecast, One World: Adaptive Evidence Reasoning for Context-Aware Time Series Forecasting</summary><br>Time series forecasting (TSF) is fundamental to decision-making across a wide range of real-world systems. Recent large language model (LLM)-driven TSF methods increasingly augment historical signals with richer contextual information, implicitly assuming that more information improves forecasting performance. However, our empirical investigation challenges this assumption, revealing substantial instance-level predictive heterogeneity: even within the same domain, evidence needs vary across fore...</details>|-|Mingyue Cheng et al.|[2612.01737](https://arxiv.org/abs/2612.01737)|**[link](https://github.com/Xiaoyu-Tao/AdaCast)**|

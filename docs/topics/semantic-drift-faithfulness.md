@@ -2,15 +2,16 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-268 papers, newest first. Generated on **2026-12-02** (UTC).
+269 papers, newest first. Generated on **2026-12-03** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (156)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
+Browse by year: [2026 (157)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-01**|<details><summary>What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models</summary><br>Concept unlearning aims to erase unwanted knowledge from pretrained diffusion models while preserving their generative capabilities. While existing approaches target complete semantic concepts (e.g. art styles, objects, identities), fine-grained visual features, like facial expressions, colors, textures, and object states, pose a distinct challenge: they are shared across diverse concepts and often entangled with semantic information that must be retained. In this work, we take the first steps t...</details>|-|Arani Roy et al.|[2612.02745](https://arxiv.org/abs/2612.02745)|null|
 |**2026-12-01**|<details><summary>Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction</summary><br>The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypot...</details>|-|Nisrine Ait Khayi|[2612.00610](https://arxiv.org/abs/2612.00610)|null|
 |**2026-11-29**|<details><summary>The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization</summary><br>Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, an...</details>|-|Jiyun Chun et al.|[2611.39970](https://arxiv.org/abs/2611.39970)|null|
 |**2026-11-25**|<details><summary>Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages</summary><br>Across benchmarks, large language models have demonstrated impressive summarization capabilities for high-resource languages. In contrast, summarization benchmarks are largely unavailable for low-resource languages. This scarcity poses a challenge for both evaluating LLM summarization capabilities and measuring the effectiveness of LLM-as-a-Judge approaches in these languages. However, previous work in machine translation has contributed parallel datasets that pair sentences in low-resource lang...</details>|-|Ahmed Jaber et al.|[2611.35264](https://arxiv.org/abs/2611.35264)|**[link](https://github.com/Ajaberr/ParaWeave)**|

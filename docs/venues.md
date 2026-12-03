@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-02** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-03** (UTC).
 Back to the [main page](../README.md).
 
-1074 of 4041 papers carry venue evidence.
+1078 of 4057 papers carry venue evidence.
 
-## Top-tier venues (734)
+## Top-tier venues (736)
 
 ### EMNLP (227)
 
@@ -363,11 +363,13 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (93)
+### NeurIPS (95)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-02**|PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation|NeurIPS 2026|Reward & Value Models|[2612.04051](https://arxiv.org/abs/2612.04051)|
 |**2026-12-01**|Can VLMs Reason When to Stop for Human Safety?|NeurIPS 2026|Search & Control for Generation|[2612.00917](https://arxiv.org/abs/2612.00917)|
+|**2026-12-01**|Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training|NeurIPS 2026|Synthetic Preference Data|[2612.02551](https://arxiv.org/abs/2612.02551)|
 |**2026-11-29**|Ultra-DPO: Reimagining LLM Alignment as a Semi-Supervised Task|NeurIPS 2026|Reward & Value Models|[2611.39347](https://arxiv.org/abs/2611.39347)|
 |**2026-11-29**|An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules|NeurIPS 2026|Reward & Value Models|[2611.39371](https://arxiv.org/abs/2611.39371)|
 |**2026-11-27**|SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling|NeurIPS 2026|Reward & Value Models|[2611.37191](https://arxiv.org/abs/2611.37191)|
@@ -1096,13 +1098,14 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (143)
+## Workshops (145)
 
-### NeurIPS (50)
+### NeurIPS (51)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
 |**2026-12-01**|From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.00941](https://arxiv.org/abs/2612.00941)|
+|**2026-12-01**|Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.02844](https://arxiv.org/abs/2612.02844)|
 |**2026-11-25**|Agent-as-a-Verifier: From Scores to Evidence for General Verification|NeurIPS 2026 (workshop)|Reward & Value Models|[2611.34132](https://arxiv.org/abs/2611.34132)|
 |**2026-11-25**|Reliable User Simulation in Complex Multi-Step Workflows|NeurIPS 2026 (workshop)|Semantic Drift & Faithfulness|[2611.34044](https://arxiv.org/abs/2611.34044)|
 |**2026-11-16**|AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents|NeurIPS 2026 (workshop)|Reward & Value Models|[2611.20605](https://arxiv.org/abs/2611.20605)|
@@ -1270,10 +1273,11 @@ Back to the [main page](../README.md).
 |**2024-08-23**|Systematic Evaluation of LLM-as-a-Judge in LLM Alignment Tasks: Explainable Metrics and Diverse Prompt Templates|ICLR 2025 (workshop)|Text Quality Evaluation|[2408.13006](https://arxiv.org/abs/2408.13006)|
 |**2024-03-18**|ClimateQ&A: Bridging the gap between climate scientists and the general public|ICLR 2024 (workshop)|Multilingual & Cross-Lingual Agents|[2403.14709](https://arxiv.org/abs/2403.14709)|
 
-### IJCAI (4)
+### IJCAI (5)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-02**|From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation|IJCAI 2026 (workshop)|Reward & Value Models|[2612.03981](https://arxiv.org/abs/2612.03981)|
 |**2026-09-25**|Accounting for Bias Enables Sustainable LLM Evaluation|IJCAI 2026 (workshop)|Text Quality Evaluation|[2609.31184](https://arxiv.org/abs/2609.31184)|
 |**2026-08-16**|PL-Guard: Probabilistic Logic Reasoning for LLM Guardrails|IJCAI 2026 (workshop)|Text Quality Evaluation|[2608.15673](https://arxiv.org/abs/2608.15673)|
 |**2026-07-20**|LLM Safety Alignment in Low-Resource Languages: A Systematic Literature Review|IJCAI (workshop)|Synthetic Preference Data|[2608.14626](https://arxiv.org/abs/2608.14626)|
