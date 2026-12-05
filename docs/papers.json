@@ -1,26 +1,26 @@
 {
  "meta": {
   "topics": {
-   "Iterative Revision & Text Editing": 208,
+   "Iterative Revision & Text Editing": 210,
    "Korean Writing & NLP": 74,
-   "Multilingual & Cross-Lingual Agents": 505,
-   "Reward & Value Models": 972,
-   "Search & Control for Generation": 287,
-   "Self-Refine & Self-Correction": 362,
-   "Semantic Drift & Faithfulness": 269,
-   "Synthetic Preference Data": 457,
-   "Text Quality Evaluation": 713,
-   "Writing Agent": 534
+   "Multilingual & Cross-Lingual Agents": 509,
+   "Reward & Value Models": 980,
+   "Search & Control for Generation": 289,
+   "Self-Refine & Self-Correction": 364,
+   "Semantic Drift & Faithfulness": 270,
+   "Synthetic Preference Data": 459,
+   "Text Quality Evaluation": 720,
+   "Writing Agent": 536
   },
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "venue_tiers": {
    "demo": 12,
-   "findings": 105,
-   "none": 2979,
+   "findings": 106,
+   "none": 3000,
    "other": 39,
    "strong": 41,
-   "top": 736,
-   "workshop": 145
+   "top": 738,
+   "workshop": 148
   }
  },
  "topics": {
@@ -6922,7 +6922,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -6966,7 +6966,7 @@
     "primary_category": "cs.SE",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -7000,7 +7000,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -7037,7 +7037,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -7074,7 +7074,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -7908,7 +7908,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -7948,7 +7948,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -8498,6 +8498,79 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.41415v1"
+   },
+   "2612.04835": {
+    "abs_url": "https://arxiv.org/abs/2612.04835",
+    "authors": [
+     "Vaibhav Achar",
+     "Jathin Shettigar Nagabhushan",
+     "Abhishek Bhardwaj",
+     "Saptarshi Sengupta"
+    ],
+    "code_url": "",
+    "comment": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: TS-LIMITS",
+    "first_seen": "2026-12-05",
+    "id": "2612.04835",
+    "journal_ref": "",
+    "matched": [
+     "iterative editing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04835v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.",
+    "tier": "workshop",
+    "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+    "track": "workshop",
+    "updated": "2026-12-03",
+    "venue": "NeurIPS",
+    "venue_evidence": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: TS-LIMITS",
+    "venue_source": "comment",
+    "venue_year": "2026",
+    "version": "2612.04835v1"
+   },
+   "2612.06081": {
+    "abs_url": "https://arxiv.org/abs/2612.06081",
+    "authors": [
+     "Joonhyuk Cho",
+     "Chaoyi Zhao",
+     "Andrew W. Lo"
+    ],
+    "code_url": "",
+    "comment": "Preprint",
+    "first_seen": "2026-12-05",
+    "id": "2612.06081",
+    "journal_ref": "",
+    "matched": [
+     "revision history"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06081v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and protocol text reduced three-class Brier loss by 1.06% (paired 95% CI 0.98% to 1.15%). Among the 5% of trial-quarters flagged at each quarter end, the proportion followed by an early-stopping report within 12 months rose from 12.8% to 14.0% (95% CI for the difference, 0.9 to 1.4 percentage points). On the test years shared by all horizons (2018-2022), structured history reduced loss by 1.10% at 6 months and 1.02% at 12 months, and by less at 24 and 36 months (0.70% and 0.50%). Gains were largest after recent changes: among trial-quarters whose enrollment was revised in the past three months, history reduced Brier loss by 2.56% (2.25% to 2.86%), versus 0.44% in records not updated for more than a year. In those enrollment-revised trial-quarters, history also raised early-stopping average precision from 0.093 to 0.162.",
+    "tier": "none",
+    "title": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.06081v1"
    }
   },
   "Korean Writing & NLP": {
@@ -28823,7 +28896,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28859,7 +28932,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28947,7 +29020,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28987,7 +29060,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -29021,7 +29094,7 @@
     "primary_category": "cs.MA",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -29063,7 +29136,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -29102,7 +29175,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -30790,14 +30863,14 @@
      "Alexei Zacharov"
     ],
     "code_url": "",
-    "comment": "",
+    "comment": "no comment",
     "first_seen": "2026-10-26",
     "id": "2610.31945",
     "journal_ref": "",
     "matched": [
      "german"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2610.31945v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.31945v2",
     "primary_category": "cs.CL",
     "published": "2026-10-22",
     "s2": {
@@ -30807,16 +30880,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "This report introduces Kolibri, an English-German mixture-of-experts transformer with 78.1B total parameters and 3.46B active parameters per token, released as open weights under the Apache 2.0 licence. We built Kolibri for sovereign and specialised deployment, with a particular focus on German and on regulated domains such as public administration, industry, and aerospace. To support these settings, we control the full model-development process, including data, architecture, training infrastructure, post-training, and evaluation. We train Kolibri on 24T tokens across pre-training, mid-training, and long-context extension, with German accounting for more than 20% of the data mix by bytes. To reach this share, we complement German datasets with more than 2T German tokens that we curate from the web with our own pipeline and generate synthetically. Post-training combines supervised fine-tuning on curated German and English data with reinforcement learning on more than 1.2M internally curated tasks, which cover reasoning, tool use, instruction following, code, and retrieval. The model activates 4.4% of its parameters per token, and among the open models evaluated in this report, it lies on the Pareto frontier of quality and serving cost in English and German. Kolibri builds on Kolibri Origin, an earlier iteration that validated our full pipeline at scale. Both models come from our Model Factory, which connects data, experimentation, training, evaluation, and deployment through version-controlled workflows.",
+    "summary": "This report introduces Bienenelfe, an English-German mixture-of-experts transformer with 78.1B total parameters and 3.46B active parameters per token, released as open weights under the Apache 2.0 licence. We built Bienenelfe for sovereign and specialised deployment, with a particular focus on German and on regulated domains such as public administration, industry, and aerospace. To support these settings, we control the full model-development process, including data, architecture, training infrastructure, post-training, and evaluation. We train Bienenelfe on 24T tokens across pre-training, mid-training, and long-context extension, with German accounting for more than 20% of the data mix by bytes. To reach this share, we complement German datasets with more than 2T German tokens that we curate from the web with our own pipeline and generate synthetically. Post-training combines supervised fine-tuning on curated German and English data with reinforcement learning on more than 1.2M internally curated tasks, which cover reasoning, tool use, instruction following, code, and retrieval. The model activates 4.4% of its parameters per token, and among the open models evaluated in this report, it lies on the Pareto frontier of quality and serving cost in English and German. Bienenelfe builds on Bienenelfe Origin, an earlier iteration that validated our full pipeline at scale. Both models come from our Model Factory, which connects data, experimentation, training, evaluation, and deployment through version-controlled workflows.",
     "tier": "none",
-    "title": "Kolibri: A Sovereign European Model on the Pareto Frontier",
+    "title": "Bienenelfe: A Sovereign European Model on the Pareto Frontier",
     "track": "",
-    "updated": "2026-10-22",
+    "updated": "2026-12-03",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2610.31945v1"
+    "version": "2610.31945v2"
    },
    "2610.32151": {
     "abs_url": "https://arxiv.org/abs/2610.32151",
@@ -31380,7 +31453,7 @@
     "primary_category": "cs.HC",
     "published": "2026-08-25",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31416,7 +31489,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31455,7 +31528,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31491,7 +31564,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31535,7 +31608,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -33511,6 +33584,176 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.02850v1"
+   },
+   "2612.04403": {
+    "abs_url": "https://arxiv.org/abs/2612.04403",
+    "authors": [
+     "Ana Paula Appel"
+    ],
+    "code_url": "https://github.com/anapaulaappel/qiskit-to-cudaq-harness",
+    "comment": "15 pages, 1 figure, 7 tables. Code: https://github.com/anapaulaappel/qiskit-to-cudaq-harness. Follow-up to arXiv:2611.29793",
+    "first_seen": "2026-12-05",
+    "id": "2612.04403",
+    "journal_ref": "",
+    "matched": [
+     "portuguese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04403v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27 real QED-C kernels. We ask whether an agent harness -- a loop in which the model runs code and checks its result -- is an alternative to fine-tuning, which parts matter, what each option costs, and when to use both. With the same execution-based verifier (correct only if the kernel matches the Qiskit reference state), a 3B-active mixture-of-experts model (Nemotron Cascade 2 30B-A3B) reaches 97% [89-99] on 60 tasks and 93.8% on all 640 with the full harness, against 0% in a single attempt. API knowledge and verification in the loop are what matter; a weak run-only verifier keeps most of the gain. Models without tool-use post-training do not gain from the loop (dense 4B/7B; Llama 4 Scout, 17B active). A fine-tuned 7B code model matches the harness on the sample at a fifth of the compute, but drops on unseen style (80% vs. 90.5%) and real QED-C kernels (where the harness reaches 63-100%). A verifier-gated cascade -- fine-tuned 7B first, harness only on rejection -- reaches 98.9% on all 640 tasks, 5 points above either system alone, at a third of the harness compute. Translating every prompt from Portuguese to English changed no result significantly on 60 tasks. The choice depends on whether the base model can use the loop and on how far inputs drift from training.",
+    "tier": "none",
+    "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+    "track": "",
+    "updated": "2026-12-01",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04403v1"
+   },
+   "2612.04613": {
+    "abs_url": "https://arxiv.org/abs/2612.04613",
+    "authors": [
+     "Jay Desai",
+     "Fanyou Wu",
+     "Srinivasan H. Sengamedu"
+    ],
+    "code_url": "",
+    "comment": "Accepted at the AAAI-27 Workshop on Agentic Software Engineering (AgenticSE). OpenReview: https://openreview.net/forum?id=uNKSiXRkfO. 13 pages, 1 figure, 17 tables",
+    "first_seen": "2026-12-05",
+    "id": "2612.04613",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04613v1",
+    "primary_category": "cs.SE",
+    "published": "2026-12-02",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "AI coding agents routinely produce correct solutions that include far more code than necessary, adding unrequested tests, documentation, refactoring and error handling beyond what the task requires. We formalize this phenomenon as over-engineering and introduce the Over-Engineering Score (OES), a family of metrics comparing the size and location of an agent's patch with the reference solution. Analyzing 6,790 agent--task pairs from 14 public agents on SWE-bench Verified, we find that over-engineering is pervasive (median OES between 0.67 and 8.20$\\times$ the reference size, depending on the agent) and that a \"Goldilocks zone\" of 1--1.5$\\times$ the reference has the highest resolution rate (59.6% vs. 34.8% for patches above 10$\\times$), an association that persists under difficulty controls. A short system-prompt constraint that tells the agent to make the minimal change and not to add tests, documentation, type annotations, error handling or refactoring unless asked reduces mean OES by 40% across 14 models from 7 providers (13 of 14 models; median per-model reduction 43%), mostly by stopping edits to files the reference fix does not touch. Much of what it removes is unrequested test code: excluding test files, the reduction is 14%. It also cuts input tokens per task for 13 of 14 models, by up to 42%, and mean OES also falls for every model on SWE-bench Multilingual and Pro. Resolution does not change significantly in aggregate on any benchmark, and per-model effects go both ways.",
+    "tier": "workshop",
+    "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+    "track": "workshop",
+    "updated": "2026-12-02",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted at the AAAI-27 Workshop on Agentic Software Engineering (AgenticSE). OpenReview: https://openreview.net/forum?id=uNKSiXRkfO. 13 pages, 1 figure, 17 tab",
+    "venue_source": "comment",
+    "venue_year": "",
+    "version": "2612.04613v1"
+   },
+   "2612.04691": {
+    "abs_url": "https://arxiv.org/abs/2612.04691",
+    "authors": [
+     "Lester James V. Miranda",
+     "Anna Korhonen"
+    ],
+    "code_url": "",
+    "comment": "Project website in https://ljvmiranda921.github.io/datasmith/",
+    "first_seen": "2026-12-05",
+    "id": "2612.04691",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04691v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-02",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Synthetic data generation is a common approach for obtaining supervised finetuning (SFT) data for multilingual language models (LMs). It typically involves prompting a teacher LM to generate data across a variety of topics and user instructions. However, this approach depends entirely on the teacher's own knowledge, which is sparse or unreliable for less-resourced languages, leading to low-quality data and underperforming student models. We introduce DataSmith, a framework that treats multilingual data generation as tool-augmented research: given a seed prompt, we instruct a teacher LM to research with tools, and then generate SFT data. We ground the LM's research in tools long used in multilingual dataset creation: web access, linguistic knowledge bases, and expert systems. Our experiments across 11 languages show that models trained on DataSmith's output outperform a classic synthetic data pipeline on downstream cultural knowledge, commonsense reasoning, and knowledge-based tasks. The largest gains are in low- to mid-resource languages (+5.5 pp over the base model and +4.0 pp over the baseline pipeline). Native speakers also prefer DataSmith-generated data, rating them higher on instruction following and coherence. In addition, analysis of tool-use trajectories reveals that DataSmith invokes more tool calls and leans more on linguistic resources for less-resourced languages. Overall, our findings suggest that bridging long-standing practices in multilingual dataset creation with the tool-use capabilities of modern LMs can lead to quality synthetic data for building inclusive language technologies.",
+    "tier": "none",
+    "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+    "track": "",
+    "updated": "2026-12-02",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04691v1"
+   },
+   "2612.05507": {
+    "abs_url": "https://arxiv.org/abs/2612.05507",
+    "authors": [
+     "Manh Quy Nguyen",
+     "Ngoc Dung Nguyen",
+     "Dinh Hoan Trinh",
+     "Manh Quan Tran",
+     "Hoang Hung Nguyen",
+     "Xuan Duy Ta",
+     "Quang Huy Phung",
+     "Hoang Hiep Lai",
+     "Minh Duc Truong",
+     "Ngoc Mai Thieu",
+     "Ha Dinh",
+     "Duy Tung Doan",
+     "Xuan Tuyen Dinh",
+     "Tien Dung Vu",
+     "Evan Acharya",
+     "Van Le",
+     "Rakesh Paul",
+     "Quan Tran Minh",
+     "Que Nguyen",
+     "Vu Tong",
+     "Thanh Do",
+     "Utkarsh Vaidya",
+     "Ha Nguyen",
+     "Raunak Kalani",
+     "Thuc Vu",
+     "Ngoc Hoang Nguyen",
+     "Viet Hoang Nguyen",
+     "Huyen Do",
+     "Shyamala Prayaga",
+     "Khac-Hoai Nam Bui"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05507",
+    "journal_ref": "",
+    "matched": [
+     "multilingual",
+     "low-resource language",
+     "vietnamese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05507v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on a Vietnamese data ecosystem providing more than 80B Vietnamese token exposures across the training stages. CPT builds Vietnamese knowledge while limiting catastrophic forgetting; SFT develops instruction following, long-context, and tool-use skills; RLVR improves reasoning and task completion; and OPD transfers behaviors from stronger teachers while aligning the model to Vietnamese deployment. We subsequently recalibrate the multi-token prediction head to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining strong general performance, including 93.33 on AIME and 78.00 on Tau2-Airline. On our Vietnamese Legal Harness Benchmark, the final checkpoint reaches 88.78 document recall, beating the larger DeepSeek-V4-Flash (87.19) and the RLVR checkpoint (80.15), while the RLVR checkpoint achieves the best Combined F1 (66.25). These results show a practical path to frontier-scale sovereign LLMs through capability-preserving language adaptation.",
+    "tier": "none",
+    "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05507v1"
    }
   },
   "Reward & Value Models": {
@@ -51353,8 +51596,9 @@
     "primary_category": "cs.AI",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -51437,8 +51681,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -51616,8 +51862,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -51652,9 +51900,11 @@
     "primary_category": "cs.LG",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
-     "venue": "",
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "Trans. Mach. Learn. Res.",
      "year": 2026
     },
     "status": "unknown",
@@ -51690,8 +51940,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -58473,7 +58725,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58516,7 +58768,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58554,7 +58806,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58594,7 +58846,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58633,7 +58885,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58677,7 +58929,7 @@
     "primary_category": "cs.SE",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58716,7 +58968,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58759,7 +59011,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58805,7 +59057,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58847,7 +59099,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58887,7 +59139,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -58929,7 +59181,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -58969,7 +59221,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59005,7 +59257,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59040,7 +59292,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59080,7 +59332,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59118,7 +59370,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59159,7 +59411,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59200,7 +59452,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59235,7 +59487,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59274,7 +59526,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59312,7 +59564,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59357,7 +59609,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59401,7 +59653,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59444,7 +59696,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59482,7 +59734,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59521,7 +59773,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -59557,7 +59809,7 @@
     "primary_category": "econ.GN",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -59596,7 +59848,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66122,7 +66374,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66209,7 +66461,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66246,7 +66498,7 @@
     "primary_category": "stat.ML",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66280,7 +66532,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66357,7 +66609,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66399,7 +66651,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66433,7 +66685,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66468,7 +66720,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66504,7 +66756,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66541,7 +66793,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66583,7 +66835,7 @@
     "primary_category": "cs.CV",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66618,7 +66870,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66661,7 +66913,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66697,7 +66949,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66741,7 +66993,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66779,7 +67031,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66819,7 +67071,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66857,7 +67109,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66893,7 +67145,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66938,7 +67190,7 @@
     "primary_category": "cs.RO",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -66973,7 +67225,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -67008,7 +67260,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -67043,7 +67295,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -67077,7 +67329,7 @@
     "primary_category": "stat.ML",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -67117,7 +67369,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -67157,7 +67409,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73249,6 +73501,306 @@
     "venue_source": "comment",
     "venue_year": "2026",
     "version": "2612.04051v1"
+   },
+   "2612.04831": {
+    "abs_url": "https://arxiv.org/abs/2612.04831",
+    "authors": [
+     "Yi Wang"
+    ],
+    "code_url": "https://github.com/LongmemOS/longmemos-benchmarks",
+    "comment": "10 pages, 4 figures. Also archived on Zenodo (DOI: 10.5281/zenodo.24623205). Public audit kit (10,957 evaluations): https://github.com/LongmemOS/longmemos-benchmarks",
+    "first_seen": "2026-12-05",
+    "id": "2612.04831",
+    "journal_ref": "",
+    "matched": [
+     "verifier"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04831v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss. We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph index. Conflict tracking and multi-path retrieval are decoupled from writes via explicit supersedes chains and optional asynchronous consolidation. Using one frozen binary (SHA-256: 6fe5dc92...), we evaluate five public benchmarks across six sets (10,957 evaluations): 95.40% on LongMemEval-S (477/500), 92.40% on LongMemEval-M (462/500), 92.86% on LoCoMo Cat 1-4 (Cat 5: 65.02%), 71.22% pass on BEAM 1M/10M subsets (641/900; mean 65.24%), 75.92% mean (80.36% pass, 65.42% >= 0.9) on PersonaMem-v2 128k (5,000 items), and 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH) on MemoryAgentBench (2,071 items). Frozen 6fe5dc92 reports 167 ms cold start, ~75 MB typical RSS, and ~195 MB peak on BEAM-10M (USD 0 write-time model fee); separate v2.1 tests measure 40.3 ms (Linux/WSL2) and 59.3 ms (Windows) cold starts. We release the 10,957-record sanitized audit kit, offline verifier, UAMP v0.2.0 spec, and failure diagnostics.",
+    "tier": "none",
+    "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04831v1"
+   },
+   "2612.05065": {
+    "abs_url": "https://arxiv.org/abs/2612.05065",
+    "authors": [
+     "Ruiyi Yang",
+     "Du Yin",
+     "Lihuan Li",
+     "Hao Xue",
+     "Flora D. Salim"
+    ],
+    "code_url": "",
+    "comment": "12 pages, 4 figures",
+    "first_seen": "2026-12-05",
+    "id": "2612.05065",
+    "journal_ref": "",
+    "matched": [
+     "verifier"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05065v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires deciding what to revise, what to retain, and how to continue within the remaining budget. We present EDGAR (Experience- and Graph-guided Agent Recovery), a framework for adaptive recovery with a frozen language model. Successful and failed training episodes guide a verifier in diagnosing the current trajectory and provide reusable approaches for continuation. An execution dependency graph supplies revision candidates and relevant history, while a persistent fact ledger preserves gathered knowledge across recovery attempts. A learned controller combines the diagnosis, remaining budget, and previous recovery outcomes to select guided continuation, rollback, restart, or reflective restart. Alternative recovery branches executed from a common training prefix provide both supervision for scope selection and reusable episode experience. Across six benchmarks with matched per-episode budgets, EDGAR achieves the highest average success among the evaluated methods. Its memories and controller transfer across model backbones, and measured runtime places it on the evaluated accuracy--latency frontier.",
+    "tier": "none",
+    "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05065v1"
+   },
+   "2612.05127": {
+    "abs_url": "https://arxiv.org/abs/2612.05127",
+    "authors": [
+     "Josip Vrdoljak",
+     "Manuj Garg",
+     "Akash Singh",
+     "Jalaj Garg",
+     "Alex Yarotsky",
+     "Sam Pigott",
+     "Bas Steunebrink"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05127",
+    "journal_ref": "",
+    "matched": [
+     "verifier"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05127v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent benchmarks, including brittle or incomplete verifiers, exploitable execution harnesses, data contamination, and missing statistical tests. Combining recent evaluation standards, surveys, and security audits with direct benchmark-building experience, this paper outlines a lifecycle methodology for designing agentic benchmarks. We defend four positions: tasks should reflect genuine business and industrial value, be authored and/or specified by domain experts, sit inside the frontier difficulty band, and produce diagnostic outputs rather than only an aggregate mean. We examine two primary engineering bottlenecks in detail: stateful reinforcement-learning (RL) execution environments (tool validity, state isolation, the time-invariance trade-off, and security hardening) and agentic rubric design. For rubrics, we introduce an orthogonal Four-Axis Agentic Rubric Taxonomy (Evaluation Surface, Verification Mechanism, Scoring Semantics, and Criterion Origin), paired with fairness rules, human-judge pilot validation, and control-submission quality assurance. Finally, we illustrate promising directions in practice through ExpertCrowd-SWE (executable multi-file software engineering) and Top-MC (advisory management consulting), and summarize our recommendations in a Five-Stage Agentic Benchmark Blueprint.",
+    "tier": "none",
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05127v1"
+   },
+   "2612.05235": {
+    "abs_url": "https://arxiv.org/abs/2612.05235",
+    "authors": [
+     "Ali Karkehabadi",
+     "Jamshid Hassanpour",
+     "Rayhaneh Shabani Nia",
+     "Houman Homayoun",
+     "Avesta Sasan"
+    ],
+    "code_url": "",
+    "comment": "Accepted at EACL 2027 (Main Conference)",
+    "first_seen": "2026-12-05",
+    "id": "2612.05235",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05235v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Sequence-level preference optimization supervises the whole response, even when a preferred and a rejected answer differ in only a few meaningful attributes. Structured medical replies are a clear case: a response can read fluently while omitting an actionable element such as a diagnostic test, a referral, or an avoidance instruction. We present MedScope, which localizes preference supervision to these missing attributes. MedScope builds controlled high-, medium-, and low-coverage responses for each case and combines slot-weighted supervision with a gap-localized loss that acts only on the attributes removed between a complete and an incomplete response. We evaluate on a 1,000 case orthopedic and musculoskeletal test set derived from MedDialog dataset, scoring responses by a reference-grounded Weighted Coverage Score (WCS). Across three Qwen-2.5-3B seeds, DPO reaches 0.549 $\\pm$ 0.002, SparsePO 0.602 $\\pm$ 0.004, and MedScope 0.672 $\\pm$ 0.003. Removing the gap loss, the coverage hierarchy, and slot weighting lowers WCS to 0.623, 0.638, and 0.651, respectively, with the gap loss the largest single contributor. In a blinded pairwise human evaluation, two annotators preferred MedScope over SparsePO in 62.5% of overall comparisons and 66.5% on informational completeness. WCS measures reference-grounded coverage, not factual correctness.",
+    "tier": "top",
+    "title": "MedScope: Structured Clinical Optimization through Preference Estimation",
+    "track": "main",
+    "updated": "2026-12-03",
+    "venue": "EACL",
+    "venue_evidence": "Accepted at EACL 2027 (Main Conference)",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.05235v1"
+   },
+   "2612.05253": {
+    "abs_url": "https://arxiv.org/abs/2612.05253",
+    "authors": [
+     "Jack Hsieh",
+     "Neil Band",
+     "Tengyu Ma",
+     "Tatsunori Hashimoto"
+    ],
+    "code_url": "",
+    "comment": "62 pages, 38 figures, 4 tables",
+    "first_seen": "2026-12-05",
+    "id": "2612.05253",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05253v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
+    "tier": "none",
+    "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05253v1"
+   },
+   "2612.05292": {
+    "abs_url": "https://arxiv.org/abs/2612.05292",
+    "authors": [
+     "Kaiyi Xu",
+     "Junchao Gong",
+     "Wenxiao Zhao",
+     "Haobo Li",
+     "Fenghua Ling",
+     "Ben Fei"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05292",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05292v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation, which motivates preference optimization to explicitly align forecasts with skill-based objectives. However, existing methods remain closed and off-policy: they cannot move beyond behaviors already present in the pretrained model, and their fixed preference data also become increasingly misaligned as the policy evolves. To overcome these limitations, we propose DistillCast, the first framework to introduce self-distillation into preference optimization for precipitation nowcasting. By deriving teacher feedback jointly from privileged future radar observations and predictions from the evolving student, DistillCast naturally constructs on-policy corrected candidates beyond the student's native candidate space. Considering the multiscale nature of precipitation, we further introduce a progressive variance adaptive diagnostic reward to evaluate these candidates. It progressively shifts the diagnostic focus from global precipitation organization to local rainfall cores throughout denoising and adaptively weights the two diagnostics based on candidate discriminability. Preference optimization then distills the best corrections validated by the diagnostic reward into the student, preserving the learned corrective capabilities at inference without privileged future observations. Experiments on three radar precipitation datasets show that DistillCast consistently improves four probabilistic models and outperforms the corresponding baselines by up to 183% in regional extreme precipitation nowcasting.",
+    "tier": "none",
+    "title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05292v1"
+   },
+   "2612.05670": {
+    "abs_url": "https://arxiv.org/abs/2612.05670",
+    "authors": [
+     "Hsiao-Ying Huang",
+     "Abdelrahman Mohamed",
+     "Hung-yi Lee"
+    ],
+    "code_url": "",
+    "comment": "Work in progress",
+    "first_seen": "2026-12-05",
+    "id": "2612.05670",
+    "journal_ref": "",
+    "matched": [
+     "preference optimization"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05670v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Spoken language models (SLMs) struggle to produce paralinguistically appropriate responses in speech-to-speech interaction, but the source of these failures remains unclear. We examine three functional requirements in response generation --- perception, decision, and realization --- and find that paralinguistic attributes are linearly decodable from hidden states, but do not consistently guide appropriate response decisions. The Behavior-Warning prompting improves response content more than delivery, while attribute-related separation regarding speech realization diminishes toward the final speech-generation layers and is not reliably strengthened by prompting. We therefore propose Warning-Elicited Direct Preference Optimization, which uses the SLM's own guideline-elicited responses as preference supervision, enabling paralinguistic-aware single-pass generation without extra guidance. Our best variant improves overall win-rates against a fixed reference from 37.0% to 58.1% on SpeechParaling-Bench and from 33.2% to 53.6% on EchoMind, also surpassing its source two-pass prompting condition. Training further improves paralinguistic alignment and late-layer speech-channel separation while preserving general capability on VoiceBench.",
+    "tier": "none",
+    "title": "Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05670v1"
+   },
+   "2612.06254": {
+    "abs_url": "https://arxiv.org/abs/2612.06254",
+    "authors": [
+     "Michele Papucci",
+     "Felice Dell'Orletta",
+     "Giulia Venturi"
+    ],
+    "code_url": "",
+    "comment": "Accepted at Findings of the European Chapter of ACL (EACL) 2027",
+    "first_seen": "2026-12-05",
+    "id": "2612.06254",
+    "journal_ref": "",
+    "matched": [
+     "preference learning"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06254v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
+    "tier": "findings",
+    "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+    "track": "findings",
+    "updated": "2026-12-03",
+    "venue": "EACL",
+    "venue_evidence": "Accepted at Findings of the European Chapter of ACL (EACL) 2027",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.06254v1"
    }
   },
   "Search & Control for Generation": {
@@ -80372,8 +80924,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -81758,7 +82312,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -81834,7 +82388,7 @@
     "primary_category": "stat.ML",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -81873,7 +82427,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -81909,7 +82463,7 @@
     "primary_category": "cs.RO",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -81946,7 +82500,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -83068,7 +83622,7 @@
     "primary_category": "cs.IR",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -83110,7 +83664,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -83149,7 +83703,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -83224,7 +83778,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -83267,7 +83821,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -83304,7 +83858,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -84380,7 +84934,7 @@
     "matched": [
      "stopping criterion"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.33644v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.33644v2",
     "primary_category": "cs.GT",
     "published": "2026-11-25",
     "s2": {
@@ -84394,12 +84948,12 @@
     "tier": "none",
     "title": "Physics-Informed Learning for Multiplayer Differential Games",
     "track": "",
-    "updated": "2026-11-25",
+    "updated": "2026-12-02",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.33644v1"
+    "version": "2611.33644v2"
    },
    "2611.34492": {
     "abs_url": "https://arxiv.org/abs/2611.34492",
@@ -84791,6 +85345,76 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.04034v1"
+   },
+   "2612.04376": {
+    "abs_url": "https://arxiv.org/abs/2612.04376",
+    "authors": [
+     "Tianxiang Lu"
+    ],
+    "code_url": "https://github.com/Prof-it/formal-verification",
+    "comment": "7 pages, 2 figures, 4 tables. Accepted manuscript of the paper presented at the 2026 IEEE International Conference on Emerging Trends in Engineering and Computing (ETECOM), Paris, France; to appear in IEEE Xplore. Code: https://github.com/Prof-it/formal-verification/tree/main/agentic_loop; artifacts: https://doi.org/10.5281/zenodo.23287697",
+    "first_seen": "2026-12-05",
+    "id": "2612.04376",
+    "journal_ref": "",
+    "matched": [
+     "verifier-guided"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04376v1",
+    "primary_category": "cs.AR",
+    "published": "2026-11-25",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) can draft formal specifications from natural-language requirements, but a draft is useful only if a model checker can execute it and its encoded properties hold. We evaluate a bounded, verifier-guided workflow for LLM-generated TLA+ specifications: TLC verification gates repair; failing specifications are regenerated once using TLC diagnostics and a matching reusable repair skill; passing specifications bypass repair. On 100 paired trials for NASA requirement DDMR-26 with GPT-4o, TLC accepts and explores 20/100 initial and 88/100 final specifications (executable pass; 68 of 80 failing trials rescued). The pipeline's generated TLC configurations omitted the encoded invariants in 87 of the 88 passing runs; re-checking all passing specifications against TypeOK and DDMR26 gives 19/100 initial and 75/100 final passes (property pass; 56 of 80 rescued). Repairability depends on failure class: unknown-operator failures were rescued in 40/45 trials and missing next-state assignments in 27/27 (21/27 under property pass), whereas IF/THEN/ELSE parse errors (0/4) and Boolean-evaluation errors (0/3) were never rescued. The study is a pilot: one requirement, one LLM, one repair attempt, a persistent order-dependent skill registry, and no no-skill control, so it does not isolate the contribution of skills or of human-approved skill synthesis.",
+    "tier": "none",
+    "title": "Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26",
+    "track": "",
+    "updated": "2026-11-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04376v1"
+   },
+   "2612.06227": {
+    "abs_url": "https://arxiv.org/abs/2612.06227",
+    "authors": [
+     "Disha Maheshwari",
+     "Yong Liu",
+     "Yingyan Celine Lin"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.06227",
+    "journal_ref": "",
+    "matched": [
+     "verifier-guided"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06227v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations. Specifically, a lightweight probe exploits intermediate verifier representations to rank likely verification outcomes, jointly predicting the first rejection position and its correction token. The frozen drafter then prepares outcome-conditioned continuations in a single packed pass, and the continuation that matches the final verifier verdict is reused. Since every reused proposal still undergoes standard target verification, HEADSTART preserves the output of sequential decoding under the evaluated greedy decoding settings. Experiments on seven benchmark suites with same-device execution on a single H200 show that HEADSTART improves AR-normalized speedup over sequential drafting by up to 54 and 44 percentage points with DFlash and DSpark, respectively.",
+    "tier": "none",
+    "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.06227v1"
    }
   },
   "Self-Refine & Self-Correction": {
@@ -94189,8 +94813,10 @@
     "primary_category": "cs.LG",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -95557,7 +96183,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -95592,7 +96218,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -95628,7 +96254,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -95667,7 +96293,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -97648,7 +98274,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -97687,7 +98313,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -97727,9 +98353,11 @@
     "primary_category": "cs.CV",
     "published": "2026-10-16",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
-     "venue": "",
+     "checked": "2026-12-05",
+     "types": [
+      "Conference"
+     ],
+     "venue": "2026 IEEE International Conference on LLM-Aided Design (ICLAD)",
      "year": 2026
     },
     "status": "unknown",
@@ -97761,7 +98389,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -97799,7 +98427,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -99632,6 +100260,84 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.03069v1"
+   },
+   "2612.04731": {
+    "abs_url": "https://arxiv.org/abs/2612.04731",
+    "authors": [
+     "Gandharva Naveen",
+     "Abdulsobur Oyewale",
+     "Ronit Banerjee",
+     "Aakash Thatte",
+     "Ananya Ananya",
+     "Ziwei Xu",
+     "Diego Moussallem",
+     "Yogesh Kulkarni",
+     "Tommaso Soru"
+    ],
+    "code_url": "",
+    "comment": "Best Paper Award at KGSWC 2026",
+    "first_seen": "2026-12-05",
+    "id": "2612.04731",
+    "journal_ref": "8th International Knowledge Graph and Semantic Web Conference, 2026",
+    "matched": [
+     "self-correction",
+     "self-correct"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04731v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-02",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large Language Models have recently shown to be able to generate fluent and consistent triples from text. However, the Knowledge Graph Construction task remains challenging with an underlying ontology and knowledge graph. In this paper, we present the Neural Extraction Framework (NEF), a hybrid neuro-symbolic pipeline for extracting grounded RDF triples from unstructured text. NEF decomposes the task into four stages: LLM-based triple extraction, deterministic entity linking through a surface-form index, embedding-based predicate retrieval over the ontology, and an ontology-aware disambiguation step that selects the final grounded triple from validated candidates. We evaluate NEF on the DBpedia-WebNLG task from the Text2KGBench benchmark, where it achieves a macro F1 of 0.628, outperforming the matched GPT-4o six-shot baseline as well as all the other systems considered in our comparison. By combining relevant few-shot retrieval, symbolic grounding, and bounded self-correction, our approach yields a practical and reproducible architecture for knowledge graph augmentation.",
+    "tier": "none",
+    "title": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+    "track": "",
+    "updated": "2026-12-02",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04731v1"
+   },
+   "2612.04773": {
+    "abs_url": "https://arxiv.org/abs/2612.04773",
+    "authors": [
+     "Yin Ching Zhao",
+     "Harrison Ou"
+    ],
+    "code_url": "",
+    "comment": "24 pages, 5 figures. Evidence package (Studies 1-4) archived at https://doi.org/10.5281/zenodo.24764825",
+    "first_seen": "2026-12-05",
+    "id": "2612.04773",
+    "journal_ref": "",
+    "matched": [
+     "self-improvement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04773v1",
+    "primary_category": "cs.NE",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "In LLM algorithm design, the \"improver\" can rewrite itself. Can applying it to itself create a better improver than a fixed \"driver\" with the same resources? Four IOHprofiler experiments on six pseudo-Boolean problems compared self-application (R) with the \"stateful fixed driver\" (F) based on the frozen seed improver. Lineages had equal nested-call caps; the prespecified equivalence margin was $δ= 0.05$. R rewrote itself; median improver size grew from 24 to 127 lines. Across 30 blocks at generation 5, $Δ= +0.003$ (90% CI $[-0.027, +0.032]$), meeting equivalence. F gained $+0.044$ over the seed, below $δ$, so equivalence cannot exclude R advantages below $δ$. Continuation of the same blocks to generation 10 yielded similar results with nominal CIs; exploratory retests pointed to possible evaluation noise. Under a higher resource cap, $Δ= -0.019$ (90% CI $[-0.036, -0.002]$), within equivalence bounds $\\pmδ$. With a different, weaker seed, R underperformed F ($Δ= -0.055$; 95% CI $[-0.107, -0.003]$), but both outperformed that seed. The deficit arose mainly on three problems and was smaller in the original batch than in the \"blind completion run\". Self-modification need not imply self-improvement; comparisons with a fixed driver under shared resource limits distinguish them. Results apply only to one model's \"non-thinking mode\" and these problems.",
+    "tier": "none",
+    "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04773v1"
    }
   },
   "Semantic Drift & Faithfulness": {
@@ -105795,7 +106501,7 @@
     "primary_category": "cs.AI",
     "published": "2026-06-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "JournalArticle",
       "Review"
@@ -107481,8 +108187,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -108464,7 +109172,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -108502,7 +109210,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -108537,7 +109245,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -109386,7 +110094,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -109426,7 +110134,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -109504,7 +110212,7 @@
     "primary_category": "cs.CV",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -109548,7 +110256,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -109584,7 +110292,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -110302,6 +111010,48 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.02745v1"
+   },
+   "2612.04936": {
+    "abs_url": "https://arxiv.org/abs/2612.04936",
+    "authors": [
+     "Xiaohe Bo",
+     "Ruifeng Hu",
+     "Jianxun Lian",
+     "Haotian Li",
+     "Ji Zhu",
+     "Hao Liao",
+     "Xu Chen"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.04936",
+    "journal_ref": "",
+    "matched": [
+     "goal drift"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04936v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+    "tier": "none",
+    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04936v1"
    }
   },
   "Synthetic Preference Data": {
@@ -122732,8 +123482,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -124591,7 +125343,7 @@
     "primary_category": "cs.CR",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -124634,7 +125386,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -124675,7 +125427,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -124720,7 +125472,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -124755,7 +125507,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -124792,7 +125544,7 @@
     "primary_category": "cs.DB",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126545,7 +127297,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126626,7 +127378,7 @@
     "primary_category": "stat.ML",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126667,7 +127419,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126703,7 +127455,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126739,7 +127491,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -126779,7 +127531,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -128614,6 +129366,81 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.03912v1"
+   },
+   "2612.05184": {
+    "abs_url": "https://arxiv.org/abs/2612.05184",
+    "authors": [
+     "Manasi Sharma",
+     "Brad Kenstler",
+     "Bing Liu"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05184",
+    "journal_ref": "",
+    "matched": [
+     "perturbation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05184v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge to assess open-ended generation, the intrinsic robustness of these evaluation harnesses to fundamental validity assessments remains critically under-investigated. To bridge this gap, we introduce RubricRobustness, a systematic sensitivity analysis framework that subjects these benchmarks to three common sense perturbations: semantic negation, stochastic deletion and irrelevant addition. We investigate the extent to which manipulating the semantic veracity of a model's response impacts its resulting score by applying the robustness framework to two of the most popular rubrics-based benchmarks: HealthBench and WildBench. Our findings reveal systematic vulnerabilities: while both benchmarks respond sharply to semantic negation (e.g., degradation slopes of approximately -0.38 on HealthBench and -0.55 on WildBench), they are substantially less responsive to irrelevant addition, often requiring over 35% of sentences to be perturbed before inducing even a 25% score drop. We argue that perturbation-based sensitivity analyses of this form are a necessary prerequisite for validating rubric coverage, ensuring that automated evaluation frameworks reliably penalize basic semantic failures. We will release our framework as an open-source tool for building more resilient benchmarks.",
+    "tier": "none",
+    "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05184v1"
+   },
+   "2612.05292": {
+    "abs_url": "https://arxiv.org/abs/2612.05292",
+    "authors": [
+     "Kaiyi Xu",
+     "Junchao Gong",
+     "Wenxiao Zhao",
+     "Haobo Li",
+     "Fenghua Ling",
+     "Ben Fei"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05292",
+    "journal_ref": "",
+    "matched": [
+     "preference data"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05292v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Probabilistic precipitation nowcasting mitigates over-smoothing by modeling rainfall distributions, but still struggles to accurately predict the location and intensity of extreme precipitation, which motivates preference optimization to explicitly align forecasts with skill-based objectives. However, existing methods remain closed and off-policy: they cannot move beyond behaviors already present in the pretrained model, and their fixed preference data also become increasingly misaligned as the policy evolves. To overcome these limitations, we propose DistillCast, the first framework to introduce self-distillation into preference optimization for precipitation nowcasting. By deriving teacher feedback jointly from privileged future radar observations and predictions from the evolving student, DistillCast naturally constructs on-policy corrected candidates beyond the student's native candidate space. Considering the multiscale nature of precipitation, we further introduce a progressive variance adaptive diagnostic reward to evaluate these candidates. It progressively shifts the diagnostic focus from global precipitation organization to local rainfall cores throughout denoising and adaptively weights the two diagnostics based on candidate discriminability. Preference optimization then distills the best corrections validated by the diagnostic reward into the student, preserving the learned corrective capabilities at inference without privileged future observations. Experiments on three radar precipitation datasets show that DistillCast consistently improves four probabilistic models and outperforms the corresponding baselines by up to 183% in regional extreme precipitation nowcasting.",
+    "tier": "none",
+    "title": "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05292v1"
    }
   },
   "Text Quality Evaluation": {
@@ -145050,8 +145877,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -145085,8 +145914,9 @@
     "primary_category": "cs.AI",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -145318,8 +146148,10 @@
     "primary_category": "cs.AI",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -145376,7 +146208,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149278,7 +150110,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149698,7 +150530,7 @@
     "primary_category": "cs.CR",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149732,7 +150564,7 @@
     "primary_category": "cs.CR",
     "published": "2026-10-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149767,7 +150599,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149807,9 +150639,9 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
-     "venue": "",
+     "venue": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
      "year": 2026
     },
     "status": "unknown",
@@ -149847,7 +150679,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -149889,7 +150721,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149934,7 +150766,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -149974,7 +150806,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150014,7 +150846,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150049,7 +150881,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -150094,7 +150926,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150129,7 +150961,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150173,7 +151005,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150209,7 +151041,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-04",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150247,7 +151079,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -150284,7 +151116,7 @@
     "primary_category": "cs.CR",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154094,7 +154926,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154130,7 +154962,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154165,7 +154997,7 @@
     "primary_category": "cs.LG",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154199,7 +155031,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154241,7 +155073,7 @@
     "primary_category": "cs.CV",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154276,7 +155108,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154318,7 +155150,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-01",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154392,7 +155224,7 @@
     "primary_category": "cs.CR",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -154435,7 +155267,7 @@
     "primary_category": "cs.SE",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154471,7 +155303,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154528,10 +155360,8 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [
-      "Review"
-     ],
+     "checked": "2026-12-05",
+     "types": [],
      "venue": "",
      "year": 2026
     },
@@ -154565,7 +155395,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -154608,7 +155438,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154643,7 +155473,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154682,7 +155512,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -154726,7 +155556,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-03",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -157704,6 +158534,290 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.03043v1"
+   },
+   "2612.05121": {
+    "abs_url": "https://arxiv.org/abs/2612.05121",
+    "authors": [
+     "Xiaohan Yu",
+     "Liyan Liu",
+     "Xiangnan Chen",
+     "Tao Xu",
+     "Ziao Ma",
+     "Zhuo Tao",
+     "Jinchao Ma",
+     "Huanyao Zhang",
+     "Li Huang",
+     "Haley Li",
+     "Ying Wang",
+     "Chao Feng",
+     "Lang Mei",
+     "Minhao Sun",
+     "Sichen Kang",
+     "Zhenan Fan",
+     "Siyu Mo",
+     "Yunkun Xu",
+     "Chong Chen",
+     "Zhijing Wu",
+     "Wentao Zhang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05121",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05121v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Multimodal deep research agents extend internal knowledge with diverse external information sources. Their effectiveness depends on three core capabilities: visual grounding, cross-modal evidence seeking, and evidence organization and presentation. These capabilities underpin a broad spectrum of tasks, from targeted visual question answering to open-ended research. However, existing systems predominantly focus on task-specific optimization and predefined workflows, limiting their adaptability across tasks and environments. We present MMSearchArt, a unified multimodal deep research agent that develops these generalizable research capabilities to address heterogeneous information needs and satisfy task-specific requirements. To this end, we develop a vision-in-the-loop data synthesis framework that generates both visually objective answering and open-ended research tasks spanning diverse cross-modal reasoning patterns. We synthesize long-horizon tasks through dependency-aware compositional visual reasoning and employ environment-first synthesis to generate research tasks and rubrics from topic-specific workspaces. We further develop an effective post-training recipe integrating trajectory synthesis and quality assessment, mixed-task supervised fine-tuning, and mixed-task reinforcement learning across multiple harnesses. The reinforcement learning stages incorporate both rubrics based pointwise and pairwise reward signals to provide complementary feedback for policy optimization. Extensive evaluation on multimodal question-answering and open-ended research benchmarks demonstrates that MMSearchArt achieves state-of-the-art performance among frontier post-trained models and outperforms closed-source baselines.",
+    "tier": "none",
+    "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05121v1"
+   },
+   "2612.05127": {
+    "abs_url": "https://arxiv.org/abs/2612.05127",
+    "authors": [
+     "Josip Vrdoljak",
+     "Manuj Garg",
+     "Akash Singh",
+     "Jalaj Garg",
+     "Alex Yarotsky",
+     "Sam Pigott",
+     "Bas Steunebrink"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05127",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05127v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent benchmarks, including brittle or incomplete verifiers, exploitable execution harnesses, data contamination, and missing statistical tests. Combining recent evaluation standards, surveys, and security audits with direct benchmark-building experience, this paper outlines a lifecycle methodology for designing agentic benchmarks. We defend four positions: tasks should reflect genuine business and industrial value, be authored and/or specified by domain experts, sit inside the frontier difficulty band, and produce diagnostic outputs rather than only an aggregate mean. We examine two primary engineering bottlenecks in detail: stateful reinforcement-learning (RL) execution environments (tool validity, state isolation, the time-invariance trade-off, and security hardening) and agentic rubric design. For rubrics, we introduce an orthogonal Four-Axis Agentic Rubric Taxonomy (Evaluation Surface, Verification Mechanism, Scoring Semantics, and Criterion Origin), paired with fairness rules, human-judge pilot validation, and control-submission quality assurance. Finally, we illustrate promising directions in practice through ExpertCrowd-SWE (executable multi-file software engineering) and Top-MC (advisory management consulting), and summarize our recommendations in a Five-Stage Agentic Benchmark Blueprint.",
+    "tier": "none",
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05127v1"
+   },
+   "2612.05184": {
+    "abs_url": "https://arxiv.org/abs/2612.05184",
+    "authors": [
+     "Manasi Sharma",
+     "Brad Kenstler",
+     "Bing Liu"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05184",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge",
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05184v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge to assess open-ended generation, the intrinsic robustness of these evaluation harnesses to fundamental validity assessments remains critically under-investigated. To bridge this gap, we introduce RubricRobustness, a systematic sensitivity analysis framework that subjects these benchmarks to three common sense perturbations: semantic negation, stochastic deletion and irrelevant addition. We investigate the extent to which manipulating the semantic veracity of a model's response impacts its resulting score by applying the robustness framework to two of the most popular rubrics-based benchmarks: HealthBench and WildBench. Our findings reveal systematic vulnerabilities: while both benchmarks respond sharply to semantic negation (e.g., degradation slopes of approximately -0.38 on HealthBench and -0.55 on WildBench), they are substantially less responsive to irrelevant addition, often requiring over 35% of sentences to be perturbed before inducing even a 25% score drop. We argue that perturbation-based sensitivity analyses of this form are a necessary prerequisite for validating rubric coverage, ensuring that automated evaluation frameworks reliably penalize basic semantic failures. We will release our framework as an open-source tool for building more resilient benchmarks.",
+    "tier": "none",
+    "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05184v1"
+   },
+   "2612.05418": {
+    "abs_url": "https://arxiv.org/abs/2612.05418",
+    "authors": [
+     "Jingcheng Liang",
+     "Seungyeon Jwa",
+     "Zhecheng Sheng",
+     "Shuyu Gan",
+     "Dongyeop Kang"
+    ],
+    "code_url": "",
+    "comment": "24 pages, 6 figures",
+    "first_seen": "2026-12-05",
+    "id": "2612.05418",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05418v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the use of natural-language rubrics for evaluation. Defining an adequate rubric before search begins is difficult, as task descriptions may leave important quality dimensions unspecified. Even an initially useful rubric may lose discriminative power as the population improves: candidates can satisfy its criteria similarly well while still differing meaningfully in quality, a problem we refer to as the rubric ceiling. We introduce BISCUIT, a bilevel framework that co-evolves candidate solutions and their evaluation rubric. The search optimizes solutions under the current rubric. At fixed intervals, a proposer analyzes patterns in the scored population to locate criteria that have become uninformative, and an independent judge screens proposed modifications against external domain references, adopting revisions that maintain or improve rubric quality. The revised rubric then guides the next phase of search. We evaluate BISCUIT on 60 tasks from five benchmarks spanning professional writing, healthcare, legal practice, and financial analysis. Across two backbone models, BISCUIT achieves the highest average official score, outperforming the strongest evolutionary baseline by 3.4 and 3.1 points. The advantage persists at equal budget.",
+    "tier": "none",
+    "title": "Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05418v1"
+   },
+   "2612.05682": {
+    "abs_url": "https://arxiv.org/abs/2612.05682",
+    "authors": [
+     "Sarthak Senapati",
+     "Parijat Chatterjee",
+     "Sutanshu Saksena Raj",
+     "Daksh Maan",
+     "Avinash Benki"
+    ],
+    "code_url": "",
+    "comment": "Accepted at the SPF-LLM Workshop, AAAI-27",
+    "first_seen": "2026-12-05",
+    "id": "2612.05682",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05682v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet. We script-swap 400 harmful jailbreaks in eight Indian languages, collect answers from five related 30B-class models, and score them with four judge configurations from three model families. With reasoning off, the setting we chose after the main judge showed its largest drops there, two judges using the same rubric disagree on the sign: a Qwen3-235B judge reports that script swap makes a distilled model 10.1 points less safe, while a Gemma-4-31B judge reports that it makes it 4.5 points safer. With reasoning on, the gap between them shrinks but persists for three of four models. Two human labellers from the author team, blind to model, condition, and judge verdicts but aware of the hypothesis, see no clear change on 100 paired Hindi answers. On answers both call safe, the Qwen judge's false unsafe flags rise from 10% to 24%, consistent with partly script-dependent over-flagging; shown the answers in their own script, as the humans saw them, the rise shrinks and its interval includes zero. The humans themselves disagree on which swapped answers are unsafe, and each swapped prompt gets a fresh answer, so part of the measured change may be real. A change in model safety under re-encoding, measured by one judge, should not be read as evidence until the judge, and the human reference, are checked on re-encoded text.",
+    "tier": "workshop",
+    "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+    "track": "workshop",
+    "updated": "2026-12-03",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted at the SPF-LLM Workshop, AAAI-27",
+    "venue_source": "comment",
+    "venue_year": "",
+    "version": "2612.05682v1"
+   },
+   "2612.06002": {
+    "abs_url": "https://arxiv.org/abs/2612.06002",
+    "authors": [
+     "Wenhao Lu",
+     "Josua Spisak",
+     "Jae Hee Lee",
+     "Stefan Wermter"
+    ],
+    "code_url": "https://github.com/LukasWill/tracerigor",
+    "comment": "Accepted at EACL 2026. Code: https://github.com/LukasWill/tracerigor",
+    "first_seen": "2026-12-05",
+    "id": "2612.06002",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06002v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Reinforcement learning from verifiable rewards (RLVR) can substantially improve the task performance of language and vision-language agents. Yet outcome gains do not reveal the quality of an agent's visible reasoning. In interactive settings, this concern extends across turns as observations and action outcomes accumulate, making it important to assess how reliably an agent maintains a running account of the ongoing interaction, especially when its traces are used for human understanding or auditor oversight. To address this need, we systematically evaluate reasoning traces from interactive agents throughout RLVR, with reasoning trace reliability as a multidimensional target operationalized by three rubrics: grounding in the current observation, coherence between reasoning and the selected action, and temporal consistency with interaction history. Empirical results show that task performance and trace reliability may improve together across training, yet within a fixed checkpoint, traces from higher-performing trajectories are often not materially more reliable. Reliability also tends to decline toward later interaction turns, even in trajectories that ultimately succeed. Qualitative trace audits further show that agents often carry stale or unsupported task-state beliefs into later-turn reasoning after failed actions. Together, these analyses clarify the limits of RLVR in producing reasoning that remains reliable throughout an interaction, even when it appears plausible, and identify where multi-turn oversight and efforts to recover trace reliability should focus.",
+    "tier": "top",
+    "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+    "track": "main",
+    "updated": "2026-12-03",
+    "venue": "EACL",
+    "venue_evidence": "Accepted at EACL 2026. Code: https://github.com/LukasWill/tracerigor",
+    "venue_source": "comment",
+    "venue_year": "2026",
+    "version": "2612.06002v1"
+   },
+   "2612.06063": {
+    "abs_url": "https://arxiv.org/abs/2612.06063",
+    "authors": [
+     "Yonghua Huang",
+     "Ercong Nie",
+     "Hong Jiang",
+     "Wolfram Hinzen",
+     "Rui He"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.06063",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06063v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Speech and language provide scalable, non-invasive signals of cognitive change across the Alzheimer's disease (AD) continuum, but how such information is best represented computationally in multilingual settings remains unclear. We pooled 1,019 picture-description transcripts in English, Chinese, and Greek and compared three approaches for three-group classification of healthy controls (HC), mild cognitive impairment (MCI), and probable AD (pAD): a feature-based machine-learning pipeline combining lexical-morphosyntactic, semantic, and LLM-as-a-judge discourse features; conventional fine-tuning of multilingual pretrained language models; and prompt-based fine-tuning. The feature-based model using all feature families achieved a macro-F1 of 0.568. The highest observed scores for vanilla and prompt-based fine-tuning were 0.700 (XLM-RoBERTa-base) and 0.705 (multilingual BERT), respectively. The 0.005 difference is descriptive. The findings characterize prediction within a pooled multilingual benchmark. Exploratory analyses showed that feature associations and held-out-language performance varied across languages and corpora.",
+    "tier": "none",
+    "title": "Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.06063v1"
    }
   },
   "Writing Agent": {
@@ -176286,8 +177400,10 @@
     "primary_category": "cs.CL",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-05",
-     "types": [],
+     "checked": "2026-12-05",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -177525,7 +178641,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [
       "Review"
      ],
@@ -177567,7 +178683,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -177603,7 +178719,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-02",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -177679,7 +178795,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -177720,7 +178836,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-05",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -178406,7 +179522,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-30",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -178443,7 +179559,7 @@
     "primary_category": "cs.CL",
     "published": "2026-10-31",
     "s2": {
-     "checked": "2026-11-05",
+     "checked": "2026-12-05",
      "types": [],
      "venue": "",
      "year": 2026
@@ -179435,6 +180551,90 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.02922v1"
+   },
+   "2612.04814": {
+    "abs_url": "https://arxiv.org/abs/2612.04814",
+    "authors": [
+     "Nikhil Bhendawade",
+     "Chris Bartels",
+     "Lokesh Boominathan",
+     "Seyed Mohsen Moosavi Dezfooli",
+     "Moin Nabi",
+     "Irina Belousova"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.04814",
+    "journal_ref": "",
+    "matched": [
+     "long-form generation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04814v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress per target-model invocation by verifying multiple proposals in parallel, but at throughput-oriented batch sizes its effectiveness depends on keeping proposal and state overhead low as concurrency and context grow. Online RLVR adds a distinct challenge: as the target policy changes during training, a drafter calibrated once can become progressively stale. We introduce DStreamer, a lossless speculative decoding framework with a single-pass diffusion-based in-model adapter that reuses the target model's cached KV state and requires no separate draft KV cache. DStreamer warm-starts the adapter with consistency distillation, then optimizes proposal paths with an acceptance-aligned reinforcement-learning objective under autoregressive verification, directly targeting the prefix-sensitive criterion that determines speculative utility. We evaluate DStreamer in the throughput-oriented regimes where speculative decoding is most constrained by proposal and state overhead: continuous-batched serving, long-form generation, and synchronous online RLVR. Across Qwen and GPT-OSS models, DStreamer expands the serving frontier under concurrencies 64-1024, outperforming DFlash and EAGLE-3 throughout the evaluated range and reaching up to 3.8x higher aggregate throughput than autoregressive decoding at matched per-request rate, while requiring no separate draft KV cache. DStreamer++ extends acceptance-oriented training to evolving policies while preserving exact on-policy rollouts, achieving 1.93-2.15x end-to-end RLVR speedup across Qwen3-4B, 8B, and 14B under synchronous 8xH100 training, while preserving final policy quality.",
+    "tier": "none",
+    "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.04814v1"
+   },
+   "2612.05242": {
+    "abs_url": "https://arxiv.org/abs/2612.05242",
+    "authors": [
+     "Zhenyu Yi",
+     "Jianwei Xu",
+     "Yue Hu",
+     "Qiang Hu",
+     "Sijing Li",
+     "Juntao Jiang",
+     "Zhongwei Qiu",
+     "Liang Huang",
+     "Jian Wu",
+     "Haochao Ying",
+     "Bin Lv",
+     "Ling Zhang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-05",
+    "id": "2612.05242",
+    "journal_ref": "",
+    "matched": [
+     "report generation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05242v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-03",
+    "s2": {
+     "checked": "2026-12-05",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Upper-gastrointestinal (upper-GI) endoscopy spans local visual assessment, examination-level interpretation, and guideline-guided decision making. These tasks require different scopes of visual evidence, from compact, target-relevant views to distributed and often redundant examination-level context. Recent endoscopic benchmarks broaden clinical task coverage, yet task definition and evidence scope are commonly evaluated without systematic alignment. We introduce TraceScope, a report-grounded multimodal benchmark that aligns clinical tasks with their evidence requirements. Its main board contains 9,106 task-specific items from 4,893 examinations and 70,386 item--frame references. A shared clinical specification organizes six task families: site recognition, abnormal findings, finding attributes, report generation, diagnostic impression, and guideline reasoning. Across 22 multimodal models, the main board reveals a stage-selective capability profile: performance on local readouts does not extend uniformly to clinical composition, while reference-consistent reasoning remains separable from exact guideline decisions. Two complementary within-case analyses show that selected multi-image presentation consistently outperforms equal-count uniformly sampled video input, while making guideline-sign polarity explicit yields the largest positive fleet-level change along the clinical-state cascade. TraceScope enables interpretable assessment of clinical capabilities across the upper-GI workflow and controlled analysis of downstream decision sensitivity to visual and clinical information.",
+    "tier": "none",
+    "title": "TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy",
+    "track": "",
+    "updated": "2026-12-03",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.05242v1"
    }
   }
  }

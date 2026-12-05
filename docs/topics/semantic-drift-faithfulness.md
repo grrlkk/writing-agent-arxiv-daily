@@ -2,15 +2,16 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-269 papers, newest first. Generated on **2026-12-03** (UTC).
+270 papers, newest first. Generated on **2026-12-05** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (157)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
+Browse by year: [2026 (158)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-03**|<details><summary>Copanion: Towards a Trustworthy Autonomous Research Agent</summary><br>Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-...</details>|-|Xiaohe Bo et al.|[2612.04936](https://arxiv.org/abs/2612.04936)|null|
 |**2026-12-01**|<details><summary>What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models</summary><br>Concept unlearning aims to erase unwanted knowledge from pretrained diffusion models while preserving their generative capabilities. While existing approaches target complete semantic concepts (e.g. art styles, objects, identities), fine-grained visual features, like facial expressions, colors, textures, and object states, pose a distinct challenge: they are shared across diverse concepts and often entangled with semantic information that must be retained. In this work, we take the first steps t...</details>|-|Arani Roy et al.|[2612.02745](https://arxiv.org/abs/2612.02745)|null|
 |**2026-12-01**|<details><summary>Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction</summary><br>The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretable team-level behavioral predictions, and what is the associated trade-off between rule adherence and unconstrained model performance? To address this question, we introduce 15 learned category-level rules as an inspectable hypot...</details>|-|Nisrine Ait Khayi|[2612.00610](https://arxiv.org/abs/2612.00610)|null|
 |**2026-11-29**|<details><summary>The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization</summary><br>Recent open large audio language models perform well on short audio but struggle with long, multi-speaker conversations. Clinical documentation is a useful setting for evaluating this ability: in doctor-patient conversations, symptoms, medical history, examination findings, clinical assessments, and treatment plans are distributed across the conversation. In this setting, end-to-end models that generate SOAP notes directly from audio often add unsupported information or omit relevant details, an...</details>|-|Jiyun Chun et al.|[2611.39970](https://arxiv.org/abs/2611.39970)|null|
