@@ -2,7 +2,7 @@
 
 > Whether a model can improve its own draft with no external signal — the baseline the TVM has to beat (RQ4).
 
-364 papers, newest first. Generated on **2026-12-05** (UTC).
+364 papers, newest first. Generated on **2026-12-06** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (234)](#2026) · [2025 (66)](#2025) · [2024 (64)](#2024)

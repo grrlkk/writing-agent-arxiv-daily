@@ -3,7 +3,7 @@
 Automatically updated arXiv tracker for **writing agent** research — the literature
 axis behind FEAK-TC (transition-level, value-guided revision control for Korean writing).
 
-> Last updated: **2026-12-05** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
+> Last updated: **2026-12-06** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
 
 Run it yourself: `pip install -r requirements.txt && python daily_arxiv.py`
 
@@ -22,39 +22,6 @@ papers using the year links under each topic; the preview shows the newest 20.
 - [Semantic Drift & Faithfulness](#semantic-drift--faithfulness) (270)
 - [Search & Control for Generation](#search--control-for-generation) (289)
 - [Korean Writing & NLP](#korean-writing--nlp) (74)
-
-## New in this update (30)
-
-- `Multilingual & Cross-Lingual Agents` [VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training](https://arxiv.org/abs/2612.05507)
-- `Multilingual & Cross-Lingual Agents` [DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools](https://arxiv.org/abs/2612.04691)
-- `Multilingual & Cross-Lingual Agents` [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://arxiv.org/abs/2612.04613)
-- `Multilingual & Cross-Lingual Agents` [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403)
-- `Writing Agent` [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](https://arxiv.org/abs/2612.04814)
-- `Writing Agent` [TraceScope: Tracing Failures from Evidence to Decision in Upper-GI Endoscopy](https://arxiv.org/abs/2612.05242)
-- `Iterative Revision & Text Editing` [Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?](https://arxiv.org/abs/2612.06081)
-- `Iterative Revision & Text Editing` [TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models](https://arxiv.org/abs/2612.04835)
-- `Self-Refine & Self-Correction` [A Neuro-Symbolic Framework for Knowledge Graph Construction from Text](https://arxiv.org/abs/2612.04731)
-- `Self-Refine & Self-Correction` [Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.04773)
-- `Reward & Value Models` [Rethinking Text Simplification Evaluation as Preference Learning](https://arxiv.org/abs/2612.06254)
-- `Reward & Value Models` [Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training](https://arxiv.org/abs/2612.05670)
-- `Reward & Value Models` [DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting](https://arxiv.org/abs/2612.05292)
-- `Reward & Value Models` [Thoughtful Prediction for Data-Efficient Pretraining](https://arxiv.org/abs/2612.05253)
-- `Reward & Value Models` [MedScope: Structured Clinical Optimization through Preference Estimation](https://arxiv.org/abs/2612.05235)
-- `Reward & Value Models` [How to Create a Benchmark: Benchmark Best Practices in the Agentic Era](https://arxiv.org/abs/2612.05127)
-- `Reward & Value Models` [EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning](https://arxiv.org/abs/2612.05065)
-- `Reward & Value Models` [LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents](https://arxiv.org/abs/2612.04831)
-- `Synthetic Preference Data` [DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting](https://arxiv.org/abs/2612.05292)
-- `Synthetic Preference Data` [RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations](https://arxiv.org/abs/2612.05184)
-- `Text Quality Evaluation` [Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models](https://arxiv.org/abs/2612.06063)
-- `Text Quality Evaluation` [RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations](https://arxiv.org/abs/2612.05184)
-- `Text Quality Evaluation` [RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably](https://arxiv.org/abs/2612.06002)
-- `Text Quality Evaluation` [Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks](https://arxiv.org/abs/2612.05682)
-- `Text Quality Evaluation` [Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks](https://arxiv.org/abs/2612.05418)
-- `Text Quality Evaluation` [How to Create a Benchmark: Benchmark Best Practices in the Agentic Era](https://arxiv.org/abs/2612.05127)
-- `Text Quality Evaluation` [MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures](https://arxiv.org/abs/2612.05121)
-- `Semantic Drift & Faithfulness` [Copanion: Towards a Trustworthy Autonomous Research Agent](https://arxiv.org/abs/2612.04936)
-- `Search & Control for Generation` [HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding](https://arxiv.org/abs/2612.06227)
-- `Search & Control for Generation` [Verifier-Guided Repair of LLM-Generated TLA+ Specifications: A Skill-Mediated Agentic Loop for NASA DDMR-26](https://arxiv.org/abs/2612.04376)
 
 ## Multilingual & Cross-Lingual Agents
 
