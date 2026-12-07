@@ -2,7 +2,7 @@
 
 > Rubric scoring, LLM-as-a-judge, automated essay scoring, feedback generation — where the FEAK diagnoser sits (Z2).
 
-720 papers, newest first. Generated on **2026-12-06** (UTC).
+720 papers, newest first. Generated on **2026-12-07** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (508)](#2026) · [2025 (113)](#2025) · [2024 (99)](#2024)
