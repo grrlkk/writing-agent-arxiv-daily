@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-07** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-08** (UTC).
 Back to the [main page](../README.md).
 
-1084 of 4084 papers carry venue evidence.
+1091 of 4129 papers carry venue evidence.
 
-## Top-tier venues (738)
+## Top-tier venues (742)
 
 ### EMNLP (227)
 
@@ -549,10 +549,14 @@ Back to the [main page](../README.md).
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
-### AAAI (70)
+### AAAI (74)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-07**|Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance|AAAI 2027|Self-Refine & Self-Correction|[2612.10336](https://arxiv.org/abs/2612.10336)|
+|**2026-12-07**|MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process|AAAI 2027|Text Quality Evaluation, Writing Agent|[2612.10703](https://arxiv.org/abs/2612.10703)|
+|**2026-12-05**|Learning Structurally Terminating Indexical Policies with LLMs|AAAI 2027|Reward & Value Models|[2612.08894](https://arxiv.org/abs/2612.08894)|
+|**2026-12-04**|Solving Undiscounted Robust MDPs with General Uncertainty Sets|AAAI 2027|Search & Control for Generation|[2612.07599](https://arxiv.org/abs/2612.07599)|
 |**2026-12-01**|RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding|AAAI 2027|Search & Control for Generation|[2612.01990](https://arxiv.org/abs/2612.01990)|
 |**2026-10-28**|Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT|AAAI 2026|Text Quality Evaluation|[2610.38975](https://arxiv.org/abs/2610.38975)|
 |**2026-10-09**|Personalized Federated Direct Preference Optimization via LoRA Adapters|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2610.12885](https://arxiv.org/abs/2610.12885)|
@@ -897,7 +901,7 @@ Back to the [main page](../README.md).
 |---|---|---|---|---|
 |**2026-11-12**|Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression|WSDM|Synthetic Preference Data|[2611.16384](https://arxiv.org/abs/2611.16384)|
 
-## Findings tracks (106)
+## Findings tracks (108)
 
 ### EMNLP (60)
 
@@ -996,10 +1000,12 @@ Back to the [main page](../README.md).
 |**2024-06-13**|Multi-Agent Collaboration via Cross-Team Orchestration|ACL 2024 (findings)|Writing Agent|[2406.08979](https://arxiv.org/abs/2406.08979)|
 |**2024-06-05**|Knowledge-Infused Legal Wisdom: Navigating LLM Consultation through the Lens of Diagnostics and Positive-Unlabeled Reinforcement Learning|ACL 2024 (findings)|Search & Control for Generation|[2406.03600](https://arxiv.org/abs/2406.03600)|
 
-### EACL (14)
+### EACL (16)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-05**|FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality|EACL 2027 (findings)|Text Quality Evaluation|[2612.08550](https://arxiv.org/abs/2612.08550)|
+|**2026-12-04**|SPEAR: Span-focused and Persona-Enhanced AI Text Detection|EACL 2027 (findings)|Writing Agent|[2612.07623](https://arxiv.org/abs/2612.07623)|
 |**2026-12-03**|Rethinking Text Simplification Evaluation as Preference Learning|EACL 2027 (findings)|Reward & Value Models|[2612.06254](https://arxiv.org/abs/2612.06254)|
 |**2026-11-30**|Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.40686](https://arxiv.org/abs/2611.40686)|
 |**2026-11-27**|Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents|EACL 2027 (findings)|Multilingual & Cross-Lingual Agents|[2611.37659](https://arxiv.org/abs/2611.37659)|
@@ -1101,7 +1107,7 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (148)
+## Workshops (149)
 
 ### NeurIPS (52)
 
@@ -1206,10 +1212,11 @@ Back to the [main page](../README.md).
 |**2024-11-12**|Entropy Controllable Direct Preference Optimization|ICML 2025 (workshop)|Reward & Value Models|[2411.07595](https://arxiv.org/abs/2411.07595)|
 |**2024-07-01**|Self-Cognition in Large Language Models: An Exploratory Study|ICML 2024 (workshop)|Writing Agent|[2407.01505](https://arxiv.org/abs/2407.01505)|
 
-### AAAI (12)
+### AAAI (13)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|
 |**2026-12-03**|Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks|AAAI (workshop)|Text Quality Evaluation|[2612.05682](https://arxiv.org/abs/2612.05682)|
 |**2026-12-02**|Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It|AAAI (workshop)|Multilingual & Cross-Lingual Agents|[2612.04613](https://arxiv.org/abs/2612.04613)|
 |**2025-12-22**|Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment|AAAI 2026 (workshop)|Text Quality Evaluation|[2601.08849](https://arxiv.org/abs/2601.08849)|
