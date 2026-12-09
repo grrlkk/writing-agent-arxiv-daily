@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-08** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-09** (UTC).
 Back to the [main page](../README.md).
 
-1091 of 4129 papers carry venue evidence.
+1095 of 4153 papers carry venue evidence.
 
-## Top-tier venues (742)
+## Top-tier venues (745)
 
 ### EMNLP (227)
 
@@ -549,14 +549,16 @@ Back to the [main page](../README.md).
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
-### AAAI (74)
+### AAAI (76)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-08**|ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching|AAAI 2027|Search & Control for Generation|[2612.12987](https://arxiv.org/abs/2612.12987)|
 |**2026-12-07**|Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance|AAAI 2027|Self-Refine & Self-Correction|[2612.10336](https://arxiv.org/abs/2612.10336)|
 |**2026-12-07**|MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process|AAAI 2027|Text Quality Evaluation, Writing Agent|[2612.10703](https://arxiv.org/abs/2612.10703)|
 |**2026-12-05**|Learning Structurally Terminating Indexical Policies with LLMs|AAAI 2027|Reward & Value Models|[2612.08894](https://arxiv.org/abs/2612.08894)|
 |**2026-12-04**|Solving Undiscounted Robust MDPs with General Uncertainty Sets|AAAI 2027|Search & Control for Generation|[2612.07599](https://arxiv.org/abs/2612.07599)|
+|**2026-12-01**|Reusable Latent Reward Interfaces for Diffusion Alignment|AAAI 2027|Reward & Value Models|[2612.02052](https://arxiv.org/abs/2612.02052)|
 |**2026-12-01**|RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding|AAAI 2027|Search & Control for Generation|[2612.01990](https://arxiv.org/abs/2612.01990)|
 |**2026-10-28**|Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT|AAAI 2026|Text Quality Evaluation|[2610.38975](https://arxiv.org/abs/2610.38975)|
 |**2026-10-09**|Personalized Federated Direct Preference Optimization via LoRA Adapters|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2610.12885](https://arxiv.org/abs/2610.12885)|
@@ -715,12 +717,13 @@ Back to the [main page](../README.md).
 |**2024-02-26**|mEdIT: Multilingual Text Editing via Instruction Tuning|NAACL 2024|Iterative Revision & Text Editing|[2402.16472](https://arxiv.org/abs/2402.16472)|
 |**2024-02-18**|KMMLU: Measuring Massive Multitask Language Understanding in Korean|NAACL 2024|Korean Writing & NLP|[2402.11548](https://arxiv.org/abs/2402.11548)|
 
-### EACL (30)
+### EACL (31)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-07**|Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions|EACL 2027|Iterative Revision & Text Editing, Text Quality Evaluation|[2612.11256](https://arxiv.org/abs/2612.11256)|
 |**2026-12-03**|MedScope: Structured Clinical Optimization through Preference Estimation|EACL 2027|Reward & Value Models|[2612.05235](https://arxiv.org/abs/2612.05235)|
-|**2026-12-03**|RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably|EACL 2026|Text Quality Evaluation|[2612.06002](https://arxiv.org/abs/2612.06002)|
+|**2026-12-03**|RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably|EACL 2027|Text Quality Evaluation|[2612.06002](https://arxiv.org/abs/2612.06002)|
 |**2026-11-28**|Towards Diagnostic Feedback for Related Work Writing: A Span-Level Benchmark|EACL 2027|Text Quality Evaluation|[2611.38499](https://arxiv.org/abs/2611.38499)|
 |**2026-11-27**|Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries|EACL 2027|Text Quality Evaluation|[2611.37292](https://arxiv.org/abs/2611.37292)|
 |**2026-11-26**|G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning|EACL 2027|Reward & Value Models, Synthetic Preference Data|[2611.36404](https://arxiv.org/abs/2611.36404)|
@@ -1107,7 +1110,7 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (149)
+## Workshops (150)
 
 ### NeurIPS (52)
 
@@ -1212,10 +1215,11 @@ Back to the [main page](../README.md).
 |**2024-11-12**|Entropy Controllable Direct Preference Optimization|ICML 2025 (workshop)|Reward & Value Models|[2411.07595](https://arxiv.org/abs/2411.07595)|
 |**2024-07-01**|Self-Cognition in Large Language Models: An Exploratory Study|ICML 2024 (workshop)|Writing Agent|[2407.01505](https://arxiv.org/abs/2407.01505)|
 
-### AAAI (13)
+### AAAI (14)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-08**|JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder|AAAI (workshop)|Writing Agent|[2612.13132](https://arxiv.org/abs/2612.13132)|
 |**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|
 |**2026-12-03**|Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks|AAAI (workshop)|Text Quality Evaluation|[2612.05682](https://arxiv.org/abs/2612.05682)|
 |**2026-12-02**|Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It|AAAI (workshop)|Multilingual & Cross-Lingual Agents|[2612.04613](https://arxiv.org/abs/2612.04613)|
