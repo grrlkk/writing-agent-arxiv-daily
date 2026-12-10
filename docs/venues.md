@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-09** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-10** (UTC).
 Back to the [main page](../README.md).
 
-1095 of 4153 papers carry venue evidence.
+1096 of 4165 papers carry venue evidence.
 
-## Top-tier venues (745)
+## Top-tier venues (746)
 
 ### EMNLP (227)
 
@@ -363,10 +363,11 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (95)
+### NeurIPS (96)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-09**|Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing|NeurIPS 2026|Text Quality Evaluation|[2612.14282](https://arxiv.org/abs/2612.14282)|
 |**2026-12-02**|PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation|NeurIPS 2026|Reward & Value Models|[2612.04051](https://arxiv.org/abs/2612.04051)|
 |**2026-12-01**|Can VLMs Reason When to Stop for Human Safety?|NeurIPS 2026|Search & Control for Generation|[2612.00917](https://arxiv.org/abs/2612.00917)|
 |**2026-12-01**|Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training|NeurIPS 2026|Synthetic Preference Data|[2612.02551](https://arxiv.org/abs/2612.02551)|

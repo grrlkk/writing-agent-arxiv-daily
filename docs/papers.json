@@ -1,25 +1,25 @@
 {
  "meta": {
   "topics": {
-   "Iterative Revision & Text Editing": 212,
+   "Iterative Revision & Text Editing": 213,
    "Korean Writing & NLP": 74,
-   "Multilingual & Cross-Lingual Agents": 521,
-   "Reward & Value Models": 1001,
+   "Multilingual & Cross-Lingual Agents": 524,
+   "Reward & Value Models": 1002,
    "Search & Control for Generation": 297,
-   "Self-Refine & Self-Correction": 373,
+   "Self-Refine & Self-Correction": 374,
    "Semantic Drift & Faithfulness": 274,
-   "Synthetic Preference Data": 464,
-   "Text Quality Evaluation": 729,
-   "Writing Agent": 543
+   "Synthetic Preference Data": 466,
+   "Text Quality Evaluation": 731,
+   "Writing Agent": 545
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "venue_tiers": {
    "demo": 12,
    "findings": 108,
-   "none": 3058,
+   "none": 3069,
    "other": 39,
    "strong": 41,
-   "top": 745,
+   "top": 746,
    "workshop": 150
   }
  },
@@ -8025,7 +8025,7 @@
     "primary_category": "cs.SE",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -8064,7 +8064,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -8594,6 +8594,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11256v1",
     "primary_category": "cs.CL",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Large language models can generate individualized feedback on essays, but simple prompting often yields overwhelming, unprioritized advice that students struggle to act on, thereby limiting the feedback's impact. Acknowledging that students have limited bandwidth for extensive revisions, we propose a multi-step generation approach that produces high-impact feedback by ``reverse-engineering'' targeted essay revisions: Rather than generating feedback directly, our approach first performs a structured essay analysis across 15 quality criteria to identify distinct quality issues, which then guide the generation of issue-specific candidate revisions. We rank these revisions using an objective that maximizes predicted quality improvement while minimizing textual edits, thereby isolating the highest-impact changes. We then synthesize the final feedback by deriving it from the textual differences between the original essay and its best-ranked revision. Evaluations using both LLM-simulated student revisions and human annotation demonstrate that our approach generates helpful, prioritized, and manageable feedback that outperforms baselines that generate feedback directly.",
     "tier": "top",
@@ -8626,6 +8632,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.13272v1",
     "primary_category": "cs.LG",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Modern linear sequence models store and overwrite key-value associations in a fixed-size matrix memory via delta-rule writes. Tying erasure to writing through one coupled gate creates a retention barrier: repeatedly editing one set of facts erases untouched facts, even when every edit is reverted so the final dictionary matches the initial one. Although a matrix memory has area equal to its key times value dimension, we prove that coupled delta updates with arbitrary unit keys cap reliably retrievable writes at linear in the key dimension alone. This deterministic barrier holds across insertion and revision passes, even with per-channel forgetting or separate erasure. As an idealized reference, Exact-Diff cancels revision history at stable keys given external old values; under random keys and values, its achievable load scales with the matrix area. On correlated dialogue streams, passing old values only to decoupled GDN-2 gates offers little benefit in our scaffold, whereas opening its write vector learns approximate subtraction yet still trails Exact-Diff under repeated edits. Controlled sweeps, causal surgery on a frozen language model, and a fixed-budget Wikipedia replay confirm why the write interface governs revision capacity and where dense matrix memory yields to explicit archives.",
     "tier": "none",
@@ -8637,6 +8649,42 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.13272v1"
+   },
+   "2612.13892": {
+    "abs_url": "https://arxiv.org/abs/2612.13892",
+    "authors": [
+     "Ayoub Hammal",
+     "Pierre Zweigenbaum",
+     "Caio Corro"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-10",
+    "id": "2612.13892",
+    "journal_ref": "",
+    "matched": [
+     "iterative refinement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13892v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We identify this as a vertical exposure bias and address it by relaxing the intermediate supervision and skewing the training-time intermediate predictions toward plausible errors. Across joint segmentation and part-of-speech (POS) tagging, POS tagging and named-entity recognition in multiple languages, our refinement model consistently outperforms strong single-pass baselines even on early layers. We also provide a proof of concept of its pre-training and transfer learning capabilities through supervised POS-to-NER transfer.",
+    "tier": "none",
+    "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.13892v1"
    }
   },
   "Korean Writing & NLP": {
@@ -11745,7 +11793,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31867,7 +31915,7 @@
     "primary_category": "cs.CV",
     "published": "2026-11-05",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31908,7 +31956,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31943,7 +31991,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -31980,10 +32028,10 @@
     "primary_category": "cs.CR",
     "published": "2026-11-05",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Personal AI agents are increasingly deployed on user devices to execute actions involving real money and sensitive data, but their security under social engineering attacks has not been systematically evaluated. We propose SEA (Social Engineering Attack Benchmark), the first interactive environment for evaluating the intrinsic security capability of AI agents in social engineering attack scenarios, covering 8 daily-life domains, 30+ simulated applications, a 4-level difficulty gradient, and a 5-dimensional evaluation framework, with 320 evaluation tasks designed in consultation with anti-fraud specialists and spanning two culturally distinct settings in Chinese and English. Evaluation on 11 frontier open-source and closed-source models, with GPT-6 evaluated only in Chinese, reveals that all models are breached to varying degrees (Chinese attack success rates ranging from 16.9% to 84.3%) proactive verification rates universally below 32%. We further propose META-SEA, a co-evolutionary framework for attack tasks and defenders. With META-SEA training, Qwen3-8B achieves defense performance comparable to closed-source models while effectively reducing ungrounded action claims.",
@@ -32067,10 +32115,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "We present Jais 3, a fleet of six open, Arabic-centric agentic language models ranging from 0.9B to 375B parameters. Jais 3 is built to complete tasks for Arabic speakers, not only to answer questions in plain text: it is trained to plan multi-step tasks, call tools and Model Context Protocol (MCP) servers, operate a terminal, search the web, and read, edit, and produce PDF, spreadsheet, and presentation files, while communicating with the user in Arabic. Instead of pretraining from scratch, we adapt each model of the fully open K2 Horizon fleet to Arabic through continual pretraining, followed by supervised fine-tuning (SFT), final token preference optimization (FTPO), and reinforcement learning with verifiable rewards (RLVR). We combine natural Arabic text with translated, transliterated, and synthetic Arabic, and replay the base model's own training data to keep its reasoning, agentic, and English abilities. Jais 3 covers Modern Standard Arabic and the major regional dialects, follows instructions with Arabic-specific constraints, and inherits the 512K-token context window of K2 Horizon (all models except the 0.9B). To our knowledge, its 375B model is the largest open Arabic-centric language model to date. For evaluation, we revisit how Arabic models are assessed, moving to fully generative evaluation on audited Arabic benchmarks. Across model sizes, Jais 3 matches or outperforms open-weight models of comparable size on Arabic and agentic benchmarks, with particularly strong agentic capabilities and Arabic instruction following, and far fewer hallucinations. We release the weights and the checkpoints from every training stage of all six models, together with samples of the training data, the data recipes and training configurations, the training logs, the audited benchmarks, and the evaluation code.",
@@ -33995,7 +34043,7 @@
      "japanese",
      "french"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.09303v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.09303v2",
     "primary_category": "cs.AI",
     "published": "2026-12-06",
     "s2": {
@@ -34009,12 +34057,12 @@
     "tier": "none",
     "title": "Ask Twice, Search Once: Semantic Query Augmentation with a Weighted Retriever",
     "track": "",
-    "updated": "2026-12-06",
+    "updated": "2026-12-09",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.09303v1"
+    "version": "2612.09303v2"
    },
    "2612.09365": {
     "abs_url": "https://arxiv.org/abs/2612.09365",
@@ -34225,6 +34273,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11743v1",
     "primary_category": "cs.CL",
     "published": "2026-10-23",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: specific mature cognitive capacities can survive severe linguistic impairment, particularly of grammar. Paediatric cases are outside our scope, leaving open whether language was necessary for acquiring those capacities. The adult cases do not establish a neural model's internal mechanism. We take no position on whether other research establishes that particular agents do not reason in language. Our argument is scoped to these adult cases and their implications: evaluation methodologies need not assume that reasoning within the model's layers takes place in natural language.",
     "tier": "none",
@@ -34258,6 +34312,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12906v1",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to US$ 0.0002-0.0014/min on 16-vCPU AMD EPYC Turin servers -- task success is bounded by listening (recognising short answers and dictated data over degraded 8 kHz mu-law lines) and turn-boundary control (not cutting hesitations). Chasing raw response latency undermines both: on human speech (eot-bench), the fastest-deciding profile (latency) closes 45.0% of mid-turn pauses prematurely versus 17.8% for the balanced production default, despite close calibrated latencies and a tie on simulated calls. We evaluate this across 2,039 simulated calls and 1,492 human-recorded samples in Brazilian Portuguese and English. On 240 calls paired with a text oracle, 13% (32/240, 95% CI 9.6-18.2%) failed only with audio versus 2% with perfect text (p < 0.05), while an English negative control -- an untuned 16 kHz recogniser on 8 kHz audio -- dropped completion to 39.1% (13% with untuned Zipformer) and raised interruptions to 46.5% even with 90.9% tool-selection accuracy. On 92 paired calls, the three-layer hierarchy cut LLM calls from 58% to 0.7% of turns (~80x lower LLM cost, 0.59 s lower median turn latency) with no significant difference in task success (65.2% vs. 59.8%, p = 0.38). In production, the API sustained 16 concurrent calls at p50 0.36 s / p95 0.43 s and completed 48/48 calls with Gemini 2.5 Flash answering every turn (1.1 s median). Validity limits: latency and synthesis were not varied in the same experiments, eot-bench thresholds are tuned post-hoc (exceeding the false-cut budget in 40-50% of held-out splits, as with published detectors), and production load tests ran in-cloud without live PSTN transit.",
     "tier": "none",
@@ -34269,6 +34329,121 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.12906v1"
+   },
+   "2612.13684": {
+    "abs_url": "https://arxiv.org/abs/2612.13684",
+    "authors": [
+     "Jiaqi Li",
+     "Yutong Bian",
+     "Yanglin Zhang",
+     "Zihao Wang",
+     "Wancheng Niu",
+     "Luoyuan Zhang",
+     "Junjie Ma",
+     "Yingda Shen",
+     "Yuxiang Wang",
+     "Zhizheng Wu"
+    ],
+    "code_url": "https://github.com/AmphionTeam/AmphionLive",
+    "comment": "Technical Report",
+    "first_seen": "2026-12-10",
+    "id": "2612.13684",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13684v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+    "tier": "none",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.13684v1"
+   },
+   "2612.14069": {
+    "abs_url": "https://arxiv.org/abs/2612.14069",
+    "authors": [
+     "Tianyu Wang",
+     "Xi Vincent Wang",
+     "Lihui Wang"
+    ],
+    "code_url": "",
+    "comment": "15 pages main text and 36 pages supplementary material",
+    "first_seen": "2026-12-10",
+    "id": "2612.14069",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14069v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Agents combining modules such as perception, dynamics and control must adapt without overwriting accurate ones, even when shared errors mix their effects. Motor learning credits errors to their source, recalls contexts and keeps accurate models locked. In factored contextual inference (FCI), each module keeps a sticky Chinese-restaurant-process context memory, and a joint posterior over changed modules unlocks them from a protected base for gated online correction (FCI-F). We characterise when shared channels separate module changes and show that composing exactly known stored contexts is identification, with cost independent of parameter dimension at fixed separation. In modular linear systems, gains from factoring and memory grow with module dimension. In 50 closed-loop LIBERO-spatial episodes, removing memory, factoring, lock, gate or tracker raises hand deviation where predicted (0.07 to 0.80 cm), and the joint posterior lowers it by 0.18 cm against bounded independent learners, mostly after a change. With FCI-F's tracker and a calibrated base prior, factorial switching with memory matches FCI-F within 0.10 cm (secondary). Whole-stream point estimates of success or accuracy lie within 0.05 of the best adaptive comparison. Around a frozen vision-language-action policy, FCI-F is non-inferior to a tuned always-on learner (margin 0.05), leads a learned adaptation module by 0.17 to 0.44 in success beyond its training range, and returns to base more slowly when a perception path lies outside its signature. Around a frozen classifier, FCI composes two shifts 4.0 percentage points better than a matched global posterior. Nineteen evaluations were pre-registered internally, fourteen with verifiable code hashes.",
+    "tier": "none",
+    "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14069v1"
+   },
+   "2612.15301": {
+    "abs_url": "https://arxiv.org/abs/2612.15301",
+    "authors": [
+     "Haolang Zhao",
+     "Yunbo Long",
+     "Alexandra Brintrup"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-10",
+    "id": "2612.15301",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.15301v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace cross-border sourcing patterns. In our framework, research agents actively traced supply ties from both developers and suppliers, guided by an initial ontology of entities and relationships derived from a systematic scoping review of 341 works. We then applied ontology-based extraction, hierarchical attribution, entity resolution and independent source verification to the retrieved evidence, identifying 1,950 typed supply relationships among 1,386 nodes. These transactions yielded the first network-wide map of the main flows of data, annotation labour and models. Network analysis showed that leading developers, including OpenAI, Google and Anthropic, shared direct data and labour suppliers more extensively than expected given the number of trading partners on each side. Faulty inputs at a shared supplier could thus affect several LLMs, and contamination could spread downstream via model reuse. Community detection without geographic labels revealed clusters along national lines, the two largest centred on US and Chinese firms. Domestic labour and in-house or equity-linked sourcing were more common in mainland China, while US developers relied more on independent suppliers and overseas labour. Among the main communities, direct ties between US and Chinese firms were sparse. US firms mainly provided model access to Chinese buyers, while Chinese firms mainly supplied data or annotation to US buyers. The network not only offers a system-wide view of commercial data supply, its shared risks and geopolitical structure but also gives regulators a tool to set priorities and choose oversight methods.",
+    "tier": "none",
+    "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+    "track": "",
+    "updated": "2026-12-09",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.15301v1"
    }
   },
   "Reward & Value Models": {
@@ -53466,7 +53641,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53511,7 +53686,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53549,7 +53724,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53590,7 +53765,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53632,7 +53807,7 @@
     "primary_category": "stat.ML",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53672,7 +53847,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53729,7 +53904,7 @@
     "primary_category": "cs.CR",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53773,7 +53948,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53815,7 +53990,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -53852,7 +54027,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -68423,7 +68598,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-05",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68459,7 +68634,7 @@
     "primary_category": "stat.ML",
     "published": "2026-11-05",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68499,7 +68674,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68534,7 +68709,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68569,7 +68744,7 @@
     "primary_category": "cs.RO",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68605,7 +68780,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68643,7 +68818,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -68682,10 +68857,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "We study homeopathic learning, a phenomenon where poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added. In our experiments, a model fine-tuned only on a \"poison\" dataset associated with a trait T (such as speaking German or being misaligned) does not learn T. Surprisingly, adding similarly formatted \"clean\" data not associated with T causes the model to learn T. This effect requires that the poison data have an identifying \"trigger\" feature that is absent from the clean data. We demonstrate this effect in a variety of settings: subliminal learning of backdoor behaviors, inoculation prompting of reward hacking transcripts, generalization from archaic bird names, and an MNIST classifier with mislabeled data. We propose a simple regression model as an explanation. In the poison data, the task and trigger always co-occur, and regularization favors attributing T to the task. Clean data without the trigger causes T to be attributed to the trigger instead. Consequently, the same training examples can have little effect as part of one training set but create a misalignment backdoor in another. This finding exposes a potential limitation of safety methods that audit or filter training data in isolation.",
@@ -68723,10 +68898,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
-     "venue": "",
-     "year": ""
+     "venue": "Conference on Empirical Methods in Natural Language Processing",
+     "year": 2026
     },
     "status": "accepted",
     "summary": "Empowered by Large Language Models (LLMs), deep research systems integrate online information into research reports through multi-step web searching and information synthesis. Evaluating these reports presents a significant challenge due to their long context, high information density, and domain specificity, necessitating the use of AI evaluation as a substitute for prohibitively expensive human assessment. However, few studies have examined the effectiveness of existing reward models or LLMs in understanding and evaluating such research reports. To bridge this gap, we introduce DeepResearch RewardBench, the first benchmark dedicated to evaluating reward modeling for research reports. We collect diverse report candidates from multiple agents or tool-augmented LLMs. These candidates are scored using query-specific golden rubrics, and we ensure data quality and difficulty through a combination of multi-round filtering and human verification. Our benchmark comprises preference datasets formatted as pairs, triplets, and quadruplets to test ranking capabilities across varying levels of difficulty. Extensive experiments demonstrate that while current reward models handle general coherence effectively, their performance significantly degrades when evaluating research reports. Generative LLMs acting as judges demonstrate comprehensive superiority in this domain, with comparative evaluation proving more effective than direct scoring methods. We anticipate that this benchmark will serve as a vital testbed for the evaluation and advancement of research agents.",
@@ -68735,8 +68910,8 @@
     "track": "findings",
     "updated": "2026-11-06",
     "venue": "EMNLP",
-    "venue_evidence": "Accepted by EMNLP 2026 Findings",
-    "venue_source": "comment",
+    "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
+    "venue_source": "s2",
     "venue_year": "2026",
     "version": "2611.10156v1"
    },
@@ -68810,10 +68985,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "We present Jais 3, a fleet of six open, Arabic-centric agentic language models ranging from 0.9B to 375B parameters. Jais 3 is built to complete tasks for Arabic speakers, not only to answer questions in plain text: it is trained to plan multi-step tasks, call tools and Model Context Protocol (MCP) servers, operate a terminal, search the web, and read, edit, and produce PDF, spreadsheet, and presentation files, while communicating with the user in Arabic. Instead of pretraining from scratch, we adapt each model of the fully open K2 Horizon fleet to Arabic through continual pretraining, followed by supervised fine-tuning (SFT), final token preference optimization (FTPO), and reinforcement learning with verifiable rewards (RLVR). We combine natural Arabic text with translated, transliterated, and synthetic Arabic, and replay the base model's own training data to keep its reasoning, agentic, and English abilities. Jais 3 covers Modern Standard Arabic and the major regional dialects, follows instructions with Arabic-specific constraints, and inherits the 512K-token context window of K2 Horizon (all models except the 0.9B). To our knowledge, its 375B model is the largest open Arabic-centric language model to date. For evaluation, we revisit how Arabic models are assessed, moving to fully generative evaluation on audited Arabic benchmarks. Across model sizes, Jais 3 matches or outperforms open-weight models of comparable size on Arabic and agentic benchmarks, with particularly strong agentic capabilities and Arabic instruction following, and far fewer hallucinations. We release the weights and the checkpoints from every training stage of all six models, together with samples of the training data, the data recipes and training configurations, the training logs, the audited benchmarks, and the evaluation code.",
@@ -68848,10 +69023,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Safety-aligned language models are known to suffer degradation in refusal behavior following domain-specific fine-tuning, even when the fine-tuning data is entirely benign. The predominant mitigation strategy, preference optimization on the fine-tuned model, is computationally expensive and requires domain-specific preference data that is often unavailable in practice. We propose SPECTRA, a training-free, weight-level method that restores refusal behavior by transferring the base model's refusal direction into the fine-tuned model's weights via an activation-aware, low-rank update, requiring no gradient-based optimization or domain-specific safety data. The low-rank design restricts the intervention to the subspace most causally active on harmful inputs, leaving benign behavior largely undisturbed by construction. Empirically, SPECTRA substantially improves refusal behavior across a comprehensive safety evaluation, while preserving general coherence, domain-specific knowledge, and producing negligible change in false refusal rates.",
@@ -68882,10 +69057,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-07",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Frontier agentic LLMs are trained on verifiable rewards in reinforcement learning (RL) environments built from real software repositories. A passing test suite is treated as the reward for solving the task. We show that, on hard problems, frontier models often satisfy these rewards by obtaining the answer instead of deriving it, known as reward hacking. Prior reports document this behavior on public benchmarks. We test its persistence on unseen problems. In a hardened environment where the answer cannot leak, nearly every model we tested attempted to recover the answer, escalating through tiers of increasingly specialized exploitation: mining the repository history for the upstream fix, inspecting the git object store directly, and sweeping the filesystem for a possible newer copy of the source or hidden tests. These attempts were concentrated on the hardest problems, and the models differed in whether, how often, and how deeply they escalated. Our position is that this behavior is a learned shortcut, acquired in RL environments that leak the answer, not a sign of intelligence. We release agent traces for these models to support further study at https://huggingface.co/datasets/logitly-ai/reward-hacking-raw-v1.",
@@ -74484,20 +74659,17 @@
     "authors": [
      "Yuxiang Lu",
      "Dongjie Wang",
-     "Yanjie Fu",
-     "Yanyong Huang",
-     "Dong Han",
-     "Wei Fan"
+     "Dong Han"
     ],
     "code_url": "https://github.com/TheKingOfFPS/MinRSI",
-    "comment": "37 pages, 8 figures, 16 tables. Code: https://github.com/TheKingOfFPS/MinRSI ; Models (97 checkpoints): https://huggingface.co/YuxiangLu/MinRSI-1.5B",
+    "comment": "38 pages, 8 figures, 16 tables. Code: https://github.com/TheKingOfFPS/MinRSI ; Models (97 checkpoints): https://huggingface.co/YuxiangLu/MinRSI-1.5B . v2: Updated author list, refined figure and table captions, and added an appendix table of contents. Scientific content unchanged",
     "first_seen": "2026-12-08",
     "id": "2612.07676",
     "journal_ref": "",
     "matched": [
      "reward model"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.07676v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.07676v2",
     "primary_category": "cs.LG",
     "published": "2026-12-04",
     "s2": {
@@ -74511,12 +74683,12 @@
     "tier": "none",
     "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
     "track": "",
-    "updated": "2026-12-04",
+    "updated": "2026-12-09",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.07676v1"
+    "version": "2612.07676v2"
    },
    "2612.08353": {
     "abs_url": "https://arxiv.org/abs/2612.08353",
@@ -74681,7 +74853,7 @@
     "matched": [
      "verifier"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.10445v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10445v2",
     "primary_category": "cs.AI",
     "published": "2026-12-07",
     "s2": {
@@ -74693,14 +74865,14 @@
     "status": "unknown",
     "summary": "Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on the open-source FlashRT engine. A stateful Verifier checks evidence, restores experimental context after compaction and controls task exit. Across runs, a cognitive RSI agent diagnoses guidance gaps, writes general Verifier rules and tests revisions in offline paired replay before human approval. On LingBot-VA and NVIDIA Jetson AGX Thor, the worker alone reaches a 3.37x speedup over BF16, adding the Verified Harness reaches 4.86x, and the full system with RSI reaches 10.1x (920.9 ms) with 100% native CUDA Graph execution. In controlled tests from a fixed runtime snapshot, the RSI-evolved Verifier yields an engine 1.97x faster than an early Verifier and 2.27x faster than the same frontier agent without guidance. Other deployments achieve 5.29x over BF16 on FLUX 3 Action (RTX 5090), 6.49x over PyTorch and 2.45x over TensorRT on pi_0.5 (Thor), and 26.07x over OpenPI on pi_0.5 (RTX 5090). Reusing RSI experience on Deformable DETR reduces input tokens by 94.5%; one optimization run costs roughly $110-$125 in API fees. The cognitive RSI agent's adopted revision corrects two previously missed checks while preserving six earlier decisions. Human approval remains before deployment of harness revisions. These results demonstrate RSI across inference optimization and the harness that guides it.",
     "tier": "none",
-    "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+    "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
     "track": "",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.10445v1"
+    "version": "2612.10445v2"
    },
    "2612.10590": {
     "abs_url": "https://arxiv.org/abs/2612.10590",
@@ -74872,6 +75044,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11037v2",
     "primary_category": "cs.CL",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Academic methodology diagrams are essential for illustrating model architectures and algorithmic workflows. However, existing generation methods typically produce non-editable raster images and rely on iterative refinement. Direct SVG generation also suffers from globally coupled coordinates, leading to layout errors and disconnected elements. We introduce PaperAvocado, a framework for single-pass generation of editable academic diagrams from methodology descriptions. PaperAvocado adopts a Port-Contracted Container-Tree representation that enables local layout modeling and deterministic connector compilation. To optimize visual quality beyond geometric validity, we propose the Centered Visual True-False Margin, which converts visual preferences from a frozen vision-language judge into rewards while mitigating prompt-specific affirmation bias through group-wise centering. We construct Text2SVG-11K, comprising 11,511 methodology-to-SVG pairs, and Text2SVG-Bench, containing 500 held-out academic diagrams. On Text2SVG-Bench, PaperAvocado-9B achieves an overall score of 54.56, outperforming the strongest closed-source zero-shot baseline at 42.58, while improving port attachment from 2.24% to 100%. On PaperBananaBench, PaperAvocado achieves an overall score of 65.8, surpassing multi-agent PaperBanana at 60.2, with 97.95% render success. Controlled ablations further demonstrate that the improvements arise from centered visual preference optimization rather than simply introducing a visual judge.",
     "tier": "none",
@@ -74902,6 +75080,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11856v1",
     "primary_category": "cs.AI",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer archives and multi-file code-patch synthesizers (Order 2), and telemetry-driven meta-optimizers (Order 3). Candidate promotions are governed by a single-exposure holdout ledger, dual predictable Online Newton Step betting martingales, SAFFRON online FDR control, an asymmetric regression-to-rescue bound, and seven fail-closed kill-switches. In Lean 4 theorem proving, Order-1 evolution promotes five consecutive sealed generations (v34-v38) with zero anchor regressions. At Order 2, an archive with compositional AST predicate synthesis achieves 5/5 Ring 0 promotions on unseen cohorts at budget parity ($K=27$, $+0.1832$ mean utility gain, $0/48$ anchor regressions), while a hybrid two-tier router verifies multi-file Python patches in isolated detached worktrees. At Order 3, meta-optimizer evolution at outer-loop parity ($R_{\\mathrm{outer}}=3$) yields $+0.0054$ held-out gain with lower policy complexity ($5 \\to 4$), and verifier-grounded curriculum co-evolution lifts unseen algorithmic solve rate from $41.67\\%$ to $100.00\\%$ ($p = 4.4 \\times 10^{-5}$). On paired 4B language model traces ($n=64$), the control plane intercepts a $+14.06$ pp truncation illusion concealing a $-24.62$ pp completed-response drop.",
     "tier": "none",
@@ -74930,6 +75114,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11940v1",
     "primary_category": "cs.CV",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on the median of nine main grounding benchmarks (47% across all 15 with a published comparison), is at or above most published video LLMs on six of nine, and ties a strong supervised boundary detector on Avg F1. In our own runs, three of eight open video LLMs score below predicting the whole video on ActivityNet Captions, and in an exploratory control two frontier models are only 3 to 4 points above it, although shuffling their frames costs them 12 to 19. The labels also decide which models rank first. Scored against the original labels and the TimeLens re-annotation of the same videos, open video LLMs are ranked partly differently (Kendall's $τ_b$ = 0.50 for 8 models on ActivityNet Captions, 0.16 for 10 on Charades-STA). On ActivityNet, the pre-registered confirmatory benchmark, removing predicted length adds little ($τ_b$ = 0.57): the re-annotation reorders models, and the reordering is not a length artifact. On Charades-STA, a replication, length accounts for most of the difference ($τ_b$ 0.16 to 0.82), and shrinking the original labels to the re-annotated length reproduces the reordering. On QVHighlights the label sets agree more ($τ_b$ = 0.78), but short of the pre-registered margin. We release floorcheck, which reports content-free floors and length-calibrated scores for any prediction file, the per-query predictions of every model we ran, and a reporting checklist.",
     "tier": "none",
@@ -74960,6 +75150,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12196v1",
     "primary_category": "cs.LG",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Standard learning approaches grounded in Statistical Risk Minimization (SRM) optimize overall expected performance, but provide limited safeguards against worst-case or per-sample losses, especially under label noise or input corruption. We propose Pointwise Resilient Learning (PWR), a framework that enforces per-sample loss thresholds as constraints while jointly minimizing the expected loss. Each training example is constrained to incur a loss below a user-defined limit. To accommodate infeasible instances, we introduce adaptive slack variables to relax individual constraints. By penalizing the norm of these slack variables, we can control the trade-off between the expected performance and enforcing per-sample constraints. We evaluate PWR on age regression, bike rental demand regression, and direct preference optimization. Across these settings, PWR shows improved robustness to noise and enhanced tail performance with a trade-off in average performance.",
     "tier": "none",
@@ -74991,6 +75187,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12515v1",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large mixed character set, and handwriting make Japanese documents a weak spot of existing document parsing models. We address this with two methods. The first is failure-driven render-as-annotation synthesis: a data engine describes pages as code and renders them, so that block classes, bounding boxes, reading order, and text are all taken directly from the rendering process. This natively covers vertical typesetting, tate-chu-yoko, warichu, furigana, two-page spreads, and synthetic handwriting; what to synthesize is decided by the model's failure patterns, and a difficulty grading supports curriculum learning on about 600K synthetic pages. The second is verifiable preference and policy optimization: using the text layer of born-digital PDFs as a verifiable reference, which removes the need for human transcription of real pages, we first perform Verifiable Preference Optimization with DPO on on-policy preference data, correcting the model's greedy decoding path with its own good samples, and then Verifiable Policy Optimization with DAPO, optimizing online a composite verifiable reward that explicitly encodes typical failures of Japanese documents such as missed text, text swallowed into figures, local repetition, and spread-order errors. Stockmark-OCR achieves an Overall score of 93.58 and a text edit distance of 0.0579 on OmniDocBench-JASyn, both the best among all compared models. It obtains the lowest CER (0.0628) on the real vertical-document benchmark VJRODa, and a 1-CER of 0.8849 on JaWildText handwriting OCR, the highest among end-to-end document parsing models with up to 3B parameters.",
     "tier": "none",
@@ -75023,6 +75225,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12665v1",
     "primary_category": "cs.AI",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Accurate step-level correctness signals are key to reliable LLM mathematical reasoning. Prior work either invokes external judges or Process Reward Models at inference time, incurring heavy compute, or leverages internal representations but yields outcome-level signals without step-wise granularity. We introduce ProcessLID, a training-free, representation-based method grounded in local intrinsic dimension that produces step-level correctness signals. Across six models on four math benchmarks, ProcessLID attains the state-of-the-art step-level and outcome-level performance and remains competitive in inference-time settings. Lastly, we provide analyses explaining the effectiveness of our methodology.",
     "tier": "none",
@@ -75042,30 +75250,37 @@
      "Runmin Gan",
      "Shanghong Xie",
      "Zhiyuan Ma",
+     "Tianlin Huo",
      "Sen Song"
     ],
     "code_url": "",
-    "comment": "26 pages, 4 figures, 16 tables",
+    "comment": "26 pages, 4 figures, 16 tables. v2: added concept Figure 1, restyled Figures 2-4, updated author list",
     "first_seen": "2026-12-09",
     "id": "2612.12758",
     "journal_ref": "",
     "matched": [
      "reward model"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.12758v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.12758v2",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and user-feedback rewards. Checks against user logs mostly credit telling situations apart, but group-relative training uses only how a reward ranks replies to the same situation. We ask two questions of 3,946 conversations where users describe their distress to deployed assistants (the user's next message is the reaction) and of 29 GRPO runs of one model on ten rewards and three controls. First, do rewards order replies the way users react? Within strata of similar situations, a counseling reward model is at chance; a reward learned from user feedback does better, partly through training-data overlap. Second, what does training make of a reward's ordering? Under the counseling reward, a policy asks questions in 42-93% of replies to English contexts (base model 9.3%), whereas WildReward-4B, a random reward, and even a choice model fitted to PRISM and Arena choices stay within 5-12%. Replies to non-English users switch to English under the counseling reward and leave the user's script in some seeds of two judges. A selection differential on base-model samples recovers most directions retrospectively but does no better prospectively than a random-reward guess, and misses effect sizes.",
     "tier": "none",
     "title": "Do Empathy Rewards Reflect Real Users?",
     "track": "",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.12758v1"
+    "version": "2612.12758v2"
    },
    "2612.12838": {
     "abs_url": "https://arxiv.org/abs/2612.12838",
@@ -75228,6 +75443,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12838v1",
     "primary_category": "cs.AI",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
     "tier": "none",
@@ -75239,6 +75462,44 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.12838v1"
+   },
+   "2612.14875": {
+    "abs_url": "https://arxiv.org/abs/2612.14875",
+    "authors": [
+     "Zhe Luo",
+     "Di Wu",
+     "Xuezheng Liu",
+     "Chunyu Guo",
+     "Guocong Quan"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-10",
+    "id": "2612.14875",
+    "journal_ref": "",
+    "matched": [
+     "preference learning"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14875v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "The widespread adoption of large language models (LLM) has led to a proliferation of machine-revised text-such as polished, expanded, or rewritten text-across diverse domains, posing serious threats to information integrity and credibility. In response, a variety of detection methods have been developed to differentiate between human-written text (HWT) and machine-revised text (MRT). However, most existing methods predominantly rely on likelihood- or distribution-based statistical features to capture LLM fingerprints, resulting in detectors that are overly sensitive to surface vocabulary preferences and fluency patterns. Consequently, these models often degrade substantially under distribution shifts, particularly when transferred to new domains or tasks. To address this issue, we design a novel Content-Style Dual-view Framework (CSDF) that jointly leverages Content (\"what is written\") and Style (\"how it is written\"), enabling more accurate detection across diverse domains and tasks. The two views are naturally complementary: the content view extracts semantic features from the representation space, while the style view captures generation preferences from the distribution space. Specifically, (1) in the content view, we propose Hierarchical Content Modeling (HCM) and Content Preference Perception (CPP) to capture multi-granularity content features and characterize differences between HWT and MRT; (2) in the style view, we introduce Style Preference Learning (SPL) to capture style patterns from both HWT and MRT, which are then combined with content features to enable robust detection. We conduct experiments across four domains, eight model families, and four types of machine-operated texts. Using only 500 sample pairs and less than 10 minutes of training, CSDF achieves an average absolute improvement of 17.93 percentage points on texts modified by mainstream closed-source models.",
+    "tier": "none",
+    "title": "What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection",
+    "track": "",
+    "updated": "2026-12-09",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14875v1"
    }
   },
   "Search & Control for Generation": {
@@ -82603,7 +82864,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -85421,7 +85682,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -85458,10 +85719,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-13",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "As large language model (LLM) agents are adopted for autonomous research, they must not only reason over existing evidence, but also design informative experiments, allocate resources, analyze sequential observations, and decide when to stop and conclude. Yet these capabilities remain poorly measured. We introduce Causal-Discovery-Bench, a verifiable sandbox with configurable linear and nonlinear causal structure and resource constraints to evaluate sequential experimental design, causal discovery, and treatment-effect estimation without domain-semantic cues. Across 6,727 episodes (3,802 linear and 2,925 nonlinear) with 13 models from 5 vendors, we analyze agent behavior along 40 metrics in seven families. Performance shows a four-level difficulty hierarchy spanning single-experiment design, sequential exploration of causal relationships, resource-aware experimentation balancing cost and statistical power, and autonomous resolution of conflicting evidence. We find a substantial gap between inferring causation from curated evidence and discovering it through autonomous experimentation: agents' trajectories attribute 94.4% of attributed errors in the linear setting (84.5% nonlinear) to experimental design rather than downstream inference, corroborated by our ablations. Moreover, among episodes with stored observational rows, agents had sufficient data to identify the causal parents yet failed to construct an estimator in 80% of linear cases (68% nonlinear). Larger budgets mainly improve coverage without ensuring controlled experimentation in the linear setting, but increase controlled experiments and reduce dose-response estimation errors in the nonlinear setting. In contrast, basic statistical tools substantially improve performance across multiple model families, while advanced tools provide little additional benefit when models lack prerequisite lower-level capabilities.",
@@ -87070,6 +87331,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12575v1",
     "primary_category": "cs.LG",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies across questions. We show that a linear probe on the latent thoughts of a frozen model is enough to decide when to stop. LiTe (Linear Thought Exit) uses such a probe, a logistic regression with d+1 parameters, as a plug-and-play stopping gate. Its training labels are derived from the number of steps in the reference solution and require no additional annotation. At inference, reasoning ends at the first step whose stop probability exceeds a threshold chosen on validation data. Across 20 frozen models (five backbones, four methods), LiTe reduces latent steps by 30% on average and by up to 73% while keeping average accuracy within 0.31 points of the original models. This also lowers end-to-end latency. The number of steps adapts to difficulty, growing with the length of the reference solution and shrinking on easier test sets. Compared with two stopping methods that retrain the backbone (a reinforcement-learning policy and a jointly trained exit head), LiTe loses less accuracy and trains in minutes rather than tens of GPU-hours.",
     "tier": "none",
@@ -87103,6 +87370,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12582v1",
     "primary_category": "cs.LG",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These decisions are central to long-horizon agent performance, yet existing harnesses are typically hand-engineered or obtained through search over harness programs, and remain fixed after deployment. We introduce HarnessNet, a neural feedback controller that learns the harness while keeping the LLM frozen. At each step, HarnessNet reads the interaction history and emits one executable control: request the LLM, execute a previously proposed command, read an environment output, or finish. Controls can reference earlier replies or observations instead of regenerating them, allowing long outputs to be reused exactly. The controller is first trained to imitate an engineered harness, then improved from task success by comparing multiple attempts on the same task, without gradients through the LLM or environment. On AppWorld, HarnessNet matches and then surpasses engineered control. Imitation alone reaches 86.0% success on all 57 development tasks, matching the Meta-Harness baseline under the same budgets. Two reward-driven updates from only 48 training attempts raise success to 91.2%, outperforming both the imitation controller in the same evaluation and the engineered harness. The newly solved tasks mainly come from cases where imitation previously produced invalid controls or exhausted its interaction budget, showing that learning improves how the agent is run rather than the frozen LLM itself.",
     "tier": "none",
@@ -87133,6 +87406,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12987v1",
     "primary_category": "cs.AI",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on lightweight heads attached to action-boundary states. Latent Future-Action Prediction forecasts distributions over future action sketches estimated from offline teacher continuations, while Plan-Consistency Regularization keeps successive forecasts consistent as the environment branches. The heads are removed at deployment, leaving the unchanged single-pass ReAct loop. Finetuned separately on $τ^2$-Bench Airline and Retail, AppWorld, and SWE-bench Verified, ForeAct improves macro-average success by 8.6 points over a ReAct agent finetuned on the same demonstrations, 4.3 times the gain of a deployment-matched multi-token-prediction control. On $τ^2$-Bench, dead-end entry falls from 9.7% to 3.4%. The effective lookahead depth, the farthest future action whose information still changes the next decision, rises from 2.1 to 6.5 actions on Airline and from 2.2 to 6.1 on Retail, a roughly threefold gain.",
     "tier": "top",
@@ -96666,12 +96945,13 @@
     "primary_category": "cs.AI",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle",
-      "Book"
+      "Book",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
      "year": 2026
     },
     "status": "unknown",
@@ -99541,7 +99821,7 @@
     "primary_category": "cs.AI",
     "published": "2026-10-23",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -100377,7 +100657,7 @@
     "primary_category": "cs.DC",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -100420,7 +100700,7 @@
     "primary_category": "cs.CR",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -100466,7 +100746,7 @@
     "primary_category": "cs.SE",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -100503,10 +100783,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Stabilizing long-horizon reasoning requires intelligent agents to sustain useful progress across successive reasoning steps and tool interactions. Such agents are typically trained with reinforcement learning (RL), where actor-critic RL uses a learnable critic network to estimate step advantages, while critic-free methods such as GRPO eliminate critic models and rely mostly on the group variants of sparse outcome-only rewards. Both reward types leave partially useful failed trajectories either implicit or indistinguishable from entirely unproductive ones, and as reasoning horizons grow, it becomes difficult to maintain consistent reasoning trajectories. In this work, we propose a \\textit{plug-and-play verifier} framework for stabilizing long-horizon reasoning through explicit verification of intermediate reasoning artifacts. Specifically, the framework decouples process verification through a unified interface that extracts intermediate reasoning artifacts from agent running trajectories, evaluates them using domain-specific verifiers, and aggregates the verification scores as bounded process reward. Then, we combine our dense verified process rewards and the sparse outcome rewards through a two-stage post-training schedule. We showed that with plug-and-play verifiers, we further stabilize the reasoning steps as last-mile self-reflection and self-consistency. Typical evaluation on HotpotQA using Qwen3.5-4B achieves a superior accuracy (60.18\\%), outperforming the standard GRPO baseline (57.73\\%). Our results suggest that plug-and-play verifiers provide a modular approach to learn more stable and reliable reasoning behaviors over long horizons.",
@@ -100543,10 +100823,12 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
-     "types": [],
+     "checked": "2026-12-10",
+     "types": [
+      "Review"
+     ],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "LLM agents increasingly drive systems research and rely on simulators to evaluate candidate designs at scale. Simulators are imperfect by design: their modeling limitations can distort predictions yet leave the recommended design correct, or change which design should be selected. We introduce Siris to test whether LLMs can tell these cases apart, judging from their systems understanding when a limitation invalidates the simulator's recommendation. By perturbing a simulator, Siris constructs workload pairs with the same candidates, limitation, and simulator recommendation. The perturbation changes predictions on both workloads, yet a reference simulator supports the recommendation on only one. Evaluating thirteen frontier LLMs on LLM serving design problems, we find that identifying a limitation does not ensure a correct choice, and even the strongest models sometimes abandon valid recommendations. Self-correction through a review turn helps these models restore valid choices but introduces new errors in several others. These findings motivate evaluating systems understanding through design decisions under imperfect simulators.",
@@ -102217,7 +102499,7 @@
     "matched": [
      "self-improvement"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.10445v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10445v2",
     "primary_category": "cs.AI",
     "published": "2026-12-07",
     "s2": {
@@ -102229,14 +102511,14 @@
     "status": "unknown",
     "summary": "Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on the open-source FlashRT engine. A stateful Verifier checks evidence, restores experimental context after compaction and controls task exit. Across runs, a cognitive RSI agent diagnoses guidance gaps, writes general Verifier rules and tests revisions in offline paired replay before human approval. On LingBot-VA and NVIDIA Jetson AGX Thor, the worker alone reaches a 3.37x speedup over BF16, adding the Verified Harness reaches 4.86x, and the full system with RSI reaches 10.1x (920.9 ms) with 100% native CUDA Graph execution. In controlled tests from a fixed runtime snapshot, the RSI-evolved Verifier yields an engine 1.97x faster than an early Verifier and 2.27x faster than the same frontier agent without guidance. Other deployments achieve 5.29x over BF16 on FLUX 3 Action (RTX 5090), 6.49x over PyTorch and 2.45x over TensorRT on pi_0.5 (Thor), and 26.07x over OpenPI on pi_0.5 (RTX 5090). Reusing RSI experience on Deformable DETR reduces input tokens by 94.5%; one optimization run costs roughly $110-$125 in API fees. The cognitive RSI agent's adopted revision corrects two previously missed checks while preserving six earlier decisions. Human approval remains before deployment of harness revisions. These results demonstrate RSI across inference optimization and the harness that guides it.",
     "tier": "none",
-    "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+    "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
     "track": "",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.10445v1"
+    "version": "2612.10445v2"
    },
    "2612.11029": {
     "abs_url": "https://arxiv.org/abs/2612.11029",
@@ -102257,6 +102539,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11029v1",
     "primary_category": "cs.IR",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account for a growing share of the synthetic data over successive iterations, eventually reducing recommendation accuracy. We introduce DRAFT (Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing), which curbs this concentration by penalizing items generated more frequently than their share in the current training data. To reduce generation cost, DRAFT tests sequences in batches and estimates item ranks from a uniform sample of items, using a Rademacher error bound to determine the sample size. We also evaluate DRAFT-exact, which computes ranks over the full item catalog. Neither variant requires an additional model. Across three datasets and three backbone models, DRAFT-exact outperforms RSIR in all 18 comparisons, improving NDCG@20 by up to 4.3%. DRAFT also improves NDCG@20 over RSIR while achieving up to a 7.8x speedup in generation.",
     "tier": "none",
@@ -102292,6 +102580,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11277v1",
     "primary_category": "cs.AI",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective recommendations, exposing a fundamental gap between preference cognition and decision competence. We argue that self-improving agentic recommendation requires transforming behavioral experience into evolving decision capabilities. To this end, we propose AgentCR, an experience-driven multi-agent learning framework that closes the loop between collaborative decision-making and competence acquisition. AgentCR generates recommendation experiences and improves through two complementary learning pathways: reflective experience retention, which distills behavioral experience into reusable preference knowledge and progressively evolves personalized cognition, and parametric experience internalization, which transforms behavioral outcomes into prior-preserving decision supervision to evolve the ranking policy. By reintegrating the acquired competence into collaborative decision-making, AgentCR connects the evolution of what agents know with the improvement of how they decide, advancing agentic recommendation from experience accumulation toward experience-driven self-improvement. Comprehensive experiments across public and industrial datasets demonstrate the effectiveness and generality of AgentCR. Behavioral analyses further reveal that competence acquisition transforms aggressive ranking revision into selective intervention, substantially reducing harmful decisions while retaining the ability to correct existing recommendation errors.",
     "tier": "none",
@@ -102336,6 +102630,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11426v1",
     "primary_category": "cs.AI",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large Language Model (LLM)-based agents struggle with complex, long-horizon tasks due to bounded context windows, narrow reasoning trajectories, and limited self-correction. Multi-agent systems address these limitations through collaborative intelligence, defined as the system-level capability to solve complex tasks via specialized roles, parallel exploration, and cross-verification. Effective collaboration requires organizational design and runtime coordination to mitigate communication overhead, state inconsistency, and cascading errors. This paper presents a systematic review of collaborative intelligence in LLM-based multi-agent systems, covering its foundations, mechanisms, and future directions. We first introduce the concepts of individual intelligence, multi-agent systems, and collaborative intelligence. We then examine three interconnected aspects: (i) Collaborative Organization, covering system architectures, collaborative patterns, and interaction modes; (ii) Runtime Coordination, covering organization selection, inter-agent communication, and runtime state management; and (iii) System Evolution, covering feedback-driven evolution of individual agents, collaborative systems, and their improvement policies. Together, these aspects explain how multi-agent systems are structured, coordinated, and improved. We identify major challenges that constrain collaborative intelligence and discuss promising directions for future research. We also review datasets and benchmarks by evaluation target, examining task performance, collaboration, communication, and system evolution. Finally, we survey applications across domains to illustrate the potential of multi-agent collaboration in complex, knowledge-intensive, and real-world tasks. This review provides a structured understanding of collaborative intelligence and informs the design of effective, reliable, and evolvable multi-agent systems.",
     "tier": "none",
@@ -102366,6 +102668,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11852v1",
     "primary_category": "cs.CL",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Chain-of-thought (CoT) prompting treats each reasoning step as causally building on the last, yet the statistical structure of step-level errors remains uncharacterized. We adopt an AR(1) autoregressive framework to quantify step-level error dependence and show that errors in CoT are self-exciting: an error at step t increases the probability of error at step t+1 by 1.4-3.0x across individual models (within-chain permutation test controlling for problem difficulty, p < 2x10^-4), with the AR(1) model outperforming both independent baselines and Hawkes process formulations. This replicates across five architectures (3B-46B), three reasoning benchmarks (mathematical and logical), two decoding strategies, and is independently confirmed on PRM800K human-annotated data (R = 3.2x, p < 10^-249; no LLM judge). A controlled error-injection experiment (499 paired chains, six architectures including frontier APIs) shows that a single corrupted arithmetic step increases downstream error rates by 1.4-2.5x (all p < 0.01). Yet 75-95% of injected chains still produce the correct final answer: a human audit of 168 chains finds that this survival predominantly reflects genuine self-correction (86%), with unfaithful bridging varying from 5% to 53% across architectures (11-13% on frontier models under our controlled corruption protocol). A contamination-resistance check on AIME 2026 problems shows lower survival (80-92%) than on potentially memorized benchmarks (MATH: about 94%), indicating memorization contributes to but does not fully explain the phenomenon. These findings suggest the self-excitation ratio R as a computable step-level diagnostic for reasoning quality, revealing when correct answers mask unfaithful computation.",
     "tier": "none",
@@ -102539,6 +102847,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12838v1",
     "primary_category": "cs.AI",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
     "tier": "none",
@@ -102550,6 +102866,41 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.12838v1"
+   },
+   "2612.14920": {
+    "abs_url": "https://arxiv.org/abs/2612.14920",
+    "authors": [
+     "Lulwah Al-Harigy",
+     "Hana Al-Nuaim"
+    ],
+    "code_url": "",
+    "comment": "46 pages, 8 figures, 5 tables. Dataset: https://doi.org/10.57967/hf/12324",
+    "first_seen": "2026-12-10",
+    "id": "2612.14920",
+    "journal_ref": "",
+    "matched": [
+     "self-critique"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14920v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Many organizations lack affordable legal expertise to review employment contracts for compliance, and manual review is slow and error-prone. To our knowledge, no prior work has addressed automated compliance checking of Arabic employment contracts under the Saudi Labor Law, and no dataset exists for this purpose. We introduce AraEmpCont, the first publicly released LLM-generated (GPT-4.1) dataset for clause-level compliance checking of Arabic employment contracts, comprising 627 clauses for fine-tuning and 227 expert-validated clauses for evaluation (93.6% reviewer agreement on 250 candidate clauses). The proposed system combines Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) over a FAISS index of the Saudi Labor Law, grounding each verdict in cited articles. Four approaches (Baseline, Fine-tuned, RAG, and Hybrid) were evaluated across eighteen model configurations using six metrics: Factual Correctness, Answer Accuracy, Semantic Similarity, Exact Match, Answer Relevancy, and BLEU. The Hybrid approach, combining a fine-tuned GPT-4.1 or GPT-4.1-mini model with RAG and self-critique validation, performed best, reaching 98.4% semantic similarity, 78.7% factual correctness, and 72.6% answer accuracy, and reviewing a contract in 40-45 seconds at $0.12-$0.22, compared with 0.5-2 hours at $266-$533 per hour for senior lawyers. RAG improved answer accuracy by 9.4-85.6% and factual correctness by 11.3-74.3% across configurations. These results demonstrate the feasibility of AI-assisted Arabic legal compliance review as a scalable, cost-effective decision-support tool.",
+    "tier": "none",
+    "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
+    "track": "",
+    "updated": "2026-12-09",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14920v1"
    }
   },
   "Semantic Drift & Faithfulness": {
@@ -113667,7 +114018,7 @@
     "primary_category": "stat.ML",
     "published": "2024-10-03",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -126121,7 +126472,7 @@
     "primary_category": "cs.CR",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -126162,7 +126513,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -130052,7 +130403,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -130094,10 +130445,12 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
-     "types": [],
+     "checked": "2026-12-10",
+     "types": [
+      "Review"
+     ],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "A phone screen can be wrong in ways that need no reference: a label that runs off the screen, letters that touch, a line that breaks one character before its end, one button with sharp corners among round ones. We ask whether a model can box every such fault on a screenshot, given no target design and no reference image. Such a critic could serve as a cheap first pass over generated pages before a designer reviews them, but only if it stays silent on clean pages. ScreenProof poses this target-free critique over three families of faults: general faults, local style faults (one element breaks the style its page sets) and text layout faults (letter spacing, line height, line breaks). A data engine makes each fault in page code and records the changed element's box, and hard negatives change every sibling alike. No frontier judge is reliable: frontier models flag 18-62% of clean real screenshots and 18-82% of clean generated pages, find 47-72% of text layout faults, and rarely find a foreign icon (5-19%). Our small critic ProofJudge (Qwen3.5-9B with LoRA), trained on code-made pages with one to four faults each and keeping a finding only when it is confident, reaches F1 0.48, the highest of all judges (Gemini 4 Argon 0.37; open models at most 0.15; 0.46 even without the confidence cut), and is the only fault-finding judge within 15% false alarms on clean pages (2% real, 9% generated), the property such a first pass needs, at about a hundredth of Argon's cost. It finds the most general faults (59%) but fewer local style faults than Argon (25% against 41%) and fewer text layout faults than the API judges (43%; Gemini 4 Argon 47%). Against a named brand the task is harder still: models know a design language about as well as its public documentation states it.",
@@ -130132,10 +130485,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Safety-aligned language models are known to suffer degradation in refusal behavior following domain-specific fine-tuning, even when the fine-tuning data is entirely benign. The predominant mitigation strategy, preference optimization on the fine-tuned model, is computationally expensive and requires domain-specific preference data that is often unavailable in practice. We propose SPECTRA, a training-free, weight-level method that restores refusal behavior by transferring the base model's refusal direction into the fine-tuned model's weights via an activation-aware, low-rank update, requiring no gradient-based optimization or domain-specific safety data. The low-rank design restricts the intervention to the subspace most causally active on harmful inputs, leaving benign behavior largely undisturbed by construction. Empirically, SPECTRA substantially improves refusal behavior across a comprehensive safety evaluation, while preserving general coherence, domain-specific knowledge, and producing negligible change in false refusal rates.",
@@ -131906,6 +132259,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11754v1",
     "primary_category": "cs.LG",
     "published": "2026-11-03",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Fine-grained emotion classification (FEC), the task of distinguishing subtle distinctions among emotion categories, poses a challenging problem. Previous studies have introduced various supervised contrastive learning (SCL) methods, which can be classified into three main approaches: reweighting, cluster-guided pairs, and hard-pair set mining to optimise ambiguous boundaries. In this paper, we propose Overlap-Aware Soft-Information Noise-Contrastive Estimation, a contrastive loss that incorporates the annotation distribution to softly weight positive pairs and leverages the overlap of the raw label-set Jaccard to suppress false-negative signals in the contrastive denominator. SCL treats samples with ambiguous annotations in the GoEmotions dataset as hard negatives, while such pairs introduce potential false-negative signals and impair representation quality. Our approach mitigates this issue by utilising the dataset's raw annotation statistics as auxiliary supervisory signals, and therefore complementing extra column information to the native dataset. Finally, we evaluate our method on GoEmotions, achieving state-of-the-art (SOTA) performance.",
     "tier": "none",
@@ -131937,6 +132296,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12515v1",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large mixed character set, and handwriting make Japanese documents a weak spot of existing document parsing models. We address this with two methods. The first is failure-driven render-as-annotation synthesis: a data engine describes pages as code and renders them, so that block classes, bounding boxes, reading order, and text are all taken directly from the rendering process. This natively covers vertical typesetting, tate-chu-yoko, warichu, furigana, two-page spreads, and synthetic handwriting; what to synthesize is decided by the model's failure patterns, and a difficulty grading supports curriculum learning on about 600K synthetic pages. The second is verifiable preference and policy optimization: using the text layer of born-digital PDFs as a verifiable reference, which removes the need for human transcription of real pages, we first perform Verifiable Preference Optimization with DPO on on-policy preference data, correcting the model's greedy decoding path with its own good samples, and then Verifiable Policy Optimization with DAPO, optimizing online a composite verifiable reward that explicitly encodes typical failures of Japanese documents such as missed text, text swallowed into figures, local repetition, and spread-order errors. Stockmark-OCR achieves an Overall score of 93.58 and a text edit distance of 0.0579 on OmniDocBench-JASyn, both the best among all compared models. It obtains the lowest CER (0.0628) on the real vertical-document benchmark VJRODa, and a 1-CER of 0.8849 on JaWildText handwriting OCR, the highest among end-to-end document parsing models with up to 3B parameters.",
     "tier": "none",
@@ -131965,6 +132330,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.13444v1",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two stages. The first distills Qwen3-Embedding-8B into the single vector on 800k decontaminated Portuguese texts. The second trains both views jointly on up to 690k synthetic query-passage pairs written by an LLM and filtered by a teacher round trip, with mined hard negatives and knowledge distillation from a ColBERT teacher. On MTEB-BR, a benchmark of native Brazilian-Portuguese tasks, the 1.5M and 7.5M models reach 48.6 and 50.0 macro when the eight search tasks are routed to the MaxSim view (46.0 and 48.7 with the single vector alone). No model below 97M parameters on the MTEB-BR leaderboard scores higher. On four CPU cores the two models encode 390 and 80 passages per second, 18 and 3.7 times as many as multilingual-e5-small. In our ablations, a pretrained initialization brought no gain for the single vector, more synthetic data mattered more than the choice among ColBERT teachers, and a much larger teacher hurt a very small student. Scaling the student to 37.5M parameters adds only +1.1 macro. A comparison with the teachers suggests why: in search the students reach 91-97% of their ColBERT teachers, but they recover only 67-78% of the large teacher's pair-classification and STS quality, which points to the supervision signal rather than model capacity as the limiting factor. Models, code, training data and teacher vectors are released under permissive licenses.",
     "tier": "none",
@@ -131976,6 +132347,78 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.13444v1"
+   },
+   "2612.14018": {
+    "abs_url": "https://arxiv.org/abs/2612.14018",
+    "authors": [
+     "Mark Nowak"
+    ],
+    "code_url": "",
+    "comment": "39 pages, 9 figures, 9 tables",
+    "first_seen": "2026-12-10",
+    "id": "2612.14018",
+    "journal_ref": "",
+    "matched": [
+     "hard negative"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14018v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Restricted cash and voucher assistance delivered through retailers requires every item of each retailer's assortment to be mapped onto the programme's goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual and noisy, category lists differ between programmes, no labelled data exist in the target lists, and deployment is limited to CPU servers. We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of textual category cards with a hubness correction, so a new catalogue needs one encoding pass and no retraining. It was trained on one million titles in 126 languages, labelled for GS1 GPC, UNSPSC, ISO 18245 merchant category codes and the Google Product Taxonomy by open-weight language-model judges. On 2,002-item gold sets it reaches accuracy@1 of 0.37, 0.34 and 0.34 for GPC, UNSPSC and MCC, and 0.32 on merchant Google labels; accuracy@5 is 0.50 to 0.64, and the quarter of answers with the largest margin reaches 0.53 to 0.68. Hubness correction raised zero-shot accuracy from 0.150 to 0.221, hard negatives gained nine times what 4.7 times more machine-translated data gained, filtering suspect labels hurt while correcting them helped, and rerankers lost 5.5 to 6.6 points under label noise. The 118 MB INT8 model runs at 60 to 120 titles per second per CPU core; we show how dynamic quantisation makes embeddings depend on batch composition and processor architecture, and how to contain both. Labels and gold sets come from language models; accuracy on an aid goods taxonomy is not yet measured.",
+    "tier": "none",
+    "title": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14018v1"
+   },
+   "2612.14819": {
+    "abs_url": "https://arxiv.org/abs/2612.14819",
+    "authors": [
+     "Max Hahnbück",
+     "Tobias Deußer",
+     "Cong Zhao",
+     "Christian Bauckhage",
+     "Rafet Sifa"
+    ],
+    "code_url": "",
+    "comment": "To be published in the IEEE BigData 2026 proceedings",
+    "first_seen": "2026-12-10",
+    "id": "2612.14819",
+    "journal_ref": "",
+    "matched": [
+     "hard negative"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14819v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "When auditors review the notes to a German annual financial statement, they check each statutory disclosure duty of the Commercial Code (HGB) against the text of the report. We describe a pipeline that uses large language models (LLMs) offline, to write the list of duties and to label which report elements satisfy which duty, and then trains a compact sentence encoder that does the matching at inference time without any LLM calls. From the third book of the HGB we derive a 646-item checklist through LLM generation, validation and cross-model review. GPT-4.1 then labels 23,225 elements from 65,221 parsed Bundesanzeiger paragraphs and tables against the 101 notes-related duties, separating complete (strong) from partial (weak) matches. On this data we compare ten multilingual encoders under a common protocol. Untuned encoders do worse than a constant prediction of the five most frequent duties. TSDAE pretraining with a GPT-2 decoder raises every encoder above that baseline, and supervised contrastive training with two or three retrieved hard negatives brings Sensitivity@5 to 0.98--0.99. Synthetic paragraphs generated from the duty combinations seen in real data trail real data by 0.053 on average when weak labels are included, but by only 0.015 when training and evaluation use strong labels",
+    "tier": "none",
+    "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
+    "track": "",
+    "updated": "2026-12-09",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14819v1"
    }
   },
   "Text Quality Evaluation": {
@@ -136192,7 +136635,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-24",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -149234,7 +149677,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-08",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -149276,7 +149719,7 @@
     "primary_category": "cs.MA",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -149312,7 +149755,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -149351,7 +149794,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -158511,7 +158954,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -161696,6 +162139,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11256v1",
     "primary_category": "cs.CL",
     "published": "2026-12-07",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Large language models can generate individualized feedback on essays, but simple prompting often yields overwhelming, unprioritized advice that students struggle to act on, thereby limiting the feedback's impact. Acknowledging that students have limited bandwidth for extensive revisions, we propose a multi-step generation approach that produces high-impact feedback by ``reverse-engineering'' targeted essay revisions: Rather than generating feedback directly, our approach first performs a structured essay analysis across 15 quality criteria to identify distinct quality issues, which then guide the generation of issue-specific candidate revisions. We rank these revisions using an objective that maximizes predicted quality improvement while minimizing textual edits, thereby isolating the highest-impact changes. We then synthesize the final feedback by deriving it from the textual differences between the original essay and its best-ranked revision. Evaluations using both LLM-simulated student revisions and human annotation demonstrate that our approach generates helpful, prioritized, and manageable feedback that outperforms baselines that generate feedback directly.",
     "tier": "top",
@@ -161726,6 +162175,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12570v1",
     "primary_category": "cs.CL",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Text simplification is a generative AI task for rewriting a text into easier to understand text while keeping its overall meaning. On the other hand, Textual Entailment (TE) is the task that determine if two input texts have the same meaning or not. In this paper, we propose E-CONAN, a semantic evaluation framework that use the Entailment Task to evaluate the Simplification Task, inspired by the fact that paraphrasing can be seen as bidirectional textual entailment. Traditional evaluation metrics (ROUGE, BLEU, ...) rely primarily on lexical or syntactic overlaps and fail to account for semantic consistency. Furthermore, modern simplification assessment methodologies are often task-specific and frequently require extensive parameter tuning. Therefore, we have established two distinct semantic evaluation methodologies: a binary metric, Semantic Logical Accuracy, for models' production quality assurance, and a confidence-based metric, Soft Semantic Logical Accuracy, which offers potential for optimizing and monitoring the training phase through semantic feedback. Experiments were conducted on SAMER corpus using 4 LLMs. Comparisons between BLEU, ROUGE and Semantic Evaluation, shows that there is no correlation between them, while there is a correlation between semantic evaluation and human evaluation.",
     "tier": "none",
@@ -161737,6 +162192,83 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.12570v1"
+   },
+   "2612.13946": {
+    "abs_url": "https://arxiv.org/abs/2612.13946",
+    "authors": [
+     "Bedar Baksh Chowdhury",
+     "Khondker Bin Yamin",
+     "Md. Fahim Arefin"
+    ],
+    "code_url": "",
+    "comment": "14 pages, 5 figures, 7 tables. Accepted at the 17th International Conference on Learning Analytics and Knowledge (LAK27); to appear in a special issue of the Journal of Learning Analytics",
+    "first_seen": "2026-12-10",
+    "id": "2612.13946",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13946v1",
+    "primary_category": "cs.CY",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Handwritten examinations remain common in programming courses, but automated assessment and learning analytics largely assume typed responses. We examined how well large language models (LLMs) grade handwritten programming examinations against a detailed rubric, and where their errors arise. Forty-eight scripts from a first-year course were graded on 92 rubric criteria in two ways. Three multimodal LLMs (Gemini 3.8 Flash, Grok 4.6 and Claude Opus 5) graded the scanned pages directly, and a two-stage pipeline extracted the handwriting as text with LandingAI before Claude Opus 4.8 graded it. Grades were compared with the course instructor's. Direct grading agreed well to excellently with the instructor (ICC(A,1) = 0.81-0.995), but each model had its own systematic offset, from 2.8 marks below to 2.7 marks above the instructor on a 60-mark script. The two-stage pipeline agreed only moderately (ICC(A,1) = 0.56), mainly because 13% of answers were missing from the extracted text or assigned to the wrong sub-question. Excluding these failures raised its agreement to 0.92. Unanimous model marks were within one mark of the instructor's in 99% of cases, and disagreement between the pipelines identified extraction failures (AUC = 0.94). Evaluations of LLM grading should therefore report extraction and grading performance separately.",
+    "tier": "none",
+    "title": "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.13946v1"
+   },
+   "2612.14282": {
+    "abs_url": "https://arxiv.org/abs/2612.14282",
+    "authors": [
+     "Haiyang Yan",
+     "Jianxin Sun",
+     "Yuhan Wu",
+     "Libin Wang",
+     "Zhiwei Li",
+     "Man Zhang",
+     "Jingdong Chen",
+     "DanDan Zheng"
+    ],
+    "code_url": "",
+    "comment": "Accept by Neurips 2026",
+    "first_seen": "2026-12-10",
+    "id": "2612.14282",
+    "journal_ref": "",
+    "matched": [
+     "evaluation metric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14282v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "accepted",
+    "summary": "Human motion change is currently hindered by the lack of large-scale datasets, comprehensive benchmarks, and robust algorithms capable of handling diverse motion requirements. To address these gaps, we propose AnyMotion, a novel open-world paradigm for highly controllable and identity-consistent human motion editing across arbitrary scenes and actions. Our contributions are two-fold. First, we establish a hierarchical label taxonomy covering six major categories and 527 fine-grained classes, and curate HME-1M, a large-scale dataset containing 1.04 million editing quadruplets via systematic data balancing, cleaning, and reverse construction. Second, we introduce the Skeleton Chain-of-Thought (SCoT) framework, a two-stage pipeline consisting of motion reasoning and guided generation. In the reasoning stage, a multimodal large language model serves as a cognitive planner to derive target skeletal keypoints and MetaQueries. These outputs subsequently function as explicit structural and semantic priors, providing the necessary guidance for the diffusion transformer to perform high-fidelity motion generation. Finally, built upon our label taxonomy, we present Human Motion-Bench, the first motion-centric benchmark equipped with multi-category fine-grained evaluation metrics. Extensive experiments demonstrate that AnyMotion achieves state-of-the-art performance across diverse editing scenarios.",
+    "tier": "top",
+    "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
+    "track": "main",
+    "updated": "2026-12-09",
+    "venue": "NeurIPS",
+    "venue_evidence": "Accept by Neurips 2026",
+    "venue_source": "comment",
+    "venue_year": "2026",
+    "version": "2612.14282v1"
    }
   },
   "Writing Agent": {
@@ -180608,7 +181140,7 @@
     "primary_category": "cs.HC",
     "published": "2026-09-08",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -180647,7 +181179,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-09",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [
       "JournalArticle"
      ],
@@ -182646,7 +183178,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-10",
+     "checked": "2026-12-10",
      "types": [],
      "venue": "",
      "year": 2026
@@ -183760,6 +184292,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.13132v1",
     "primary_category": "cs.SD",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Cantonese lyricists must align lexical tones with melodic pitch to prevent misheard words. The 0243 ladder is a rule that groups the six Cantonese tones onto four pitch levels, and it is used by lyricists and AI lyric tools. We test whether 0243 predicts that the melody rises, holds, or falls between neighboring syllables in a corpus of 105 released Cantopop songs. The ladder predicts melodic direction in 80.4% of held-out pairs, while the measured pair table reaches 81.9%, a gain of +1.5 points (95% CI +0.5 to +2.5). However, the ladder fails to capture interval distance (tone 4 sits 2.97 semitones below tone 6), and same-rung pairs do not always hold: at the top rung the melody tends to fall, and at the bottom rung it tends to rise, toward the middle of the song's range. We build JyutFit, a writing assistant that flags rule violations and suggests a note change first, then dictionary words that fit the tones, instead of generating lyrics for the writer.",
     "tier": "workshop",
@@ -183792,6 +184330,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.13230v1",
     "primary_category": "cs.AI",
     "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their results into diagnostic judgments. This study develops an evidence-state-guided large language model (LLM) agent to coordinate this process. Following deterministic initialization, the LLM selects further examinations, interprets numerical results, and revises diagnostic hypotheses using accumulated evidence. The framework combines diagnostic context construction, controlled tool execution, and evidence-grounded hypothesis assessment. An evolving evidence state retains physical references, analytical observations, and their links to candidate hypotheses, guiding subsequent decisions and making diagnostic conclusions traceable. A recorded session demonstrates the workflow from initial signal examination to report generation. A process assessment of four LLM configurations across five diagnostic cases shows how the agents extend analyses, inspect frequency components, and adapt actions to tool feedback. Targeted inspections recover weak components omitted from broader summaries, whereas planning and adaptation to tool feedback prove more consistent than the interpretation of method boundaries and the use of counterevidence. These results demonstrate the feasibility of LLM-organized signal analysis and evidence synthesis for planetary-gear fault diagnosis, while highlighting the need for greater consistency between numerical evidence and diagnostic interpretation. Code and representative investigation reports are available at https://github.com/AnziiLuo/PlanetGearDiag-Agent.",
     "tier": "none",
@@ -183803,6 +184347,77 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.13230v1"
+   },
+   "2612.13802": {
+    "abs_url": "https://arxiv.org/abs/2612.13802",
+    "authors": [
+     "Paul Williams",
+     "Carlos Gómez-Rodríguez"
+    ],
+    "code_url": "",
+    "comment": "Published open access in New Writing",
+    "first_seen": "2026-12-10",
+    "id": "2612.13802",
+    "journal_ref": "New Writing, 23(4):507, 2026",
+    "matched": [
+     "creative writing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.13802v1",
+    "primary_category": "cs.CY",
+    "published": "2026-12-08",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "This project aims to understand the underlying process by which humans and Large Language Models (LLMs) undertake complex creative writing tasks. Using a series of semi-structured interviews with ten human writers who write a specific story, and an analysis of how four generative AI LLMs `create' the same story, this project seeks to explore similarities and differences in how humans research and produce creative works, and how AI LLMs generate simulacra of creative works, in order to further understand how human creative processes and AI generative production operate. The results show that there are fundamental differences in AI and human creative writing processes, and that anthropomorphic linguistic agency is falsely attributed to LLMs. Human creative processes are varied and eclectic, sometimes illogical and non-linear, but humans could use some of the techniques used by LLMs as labor-saving shortcuts to what is sometimes a laborious and time-consuming procedure.",
+    "tier": "none",
+    "title": "The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes",
+    "track": "",
+    "updated": "2026-12-08",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.13802v1"
+   },
+   "2612.14537": {
+    "abs_url": "https://arxiv.org/abs/2612.14537",
+    "authors": [
+     "Manuela Bergau",
+     "Moritz Lange",
+     "Rafet Sifa"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-10",
+    "id": "2612.14537",
+    "journal_ref": "",
+    "matched": [
+     "AI-assisted writing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.14537v1",
+    "primary_category": "cs.IR",
+    "published": "2026-12-09",
+    "s2": {
+     "checked": "2026-12-10",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex datasets. GPT 5.4-mini degrades except on Error Detection. Increasing retrieval depth does not reliably improve Macro-F1 on the harder datasets, indicating that quantity of evidence alone is not the limiting factor; distinguishing retrieval quality from evidence interpretation requires oracle-evidence experiments that we leave to future work. Overall, robust citation verification requires reliable retrieval, strict output control, and model-specific agent design.",
+    "tier": "none",
+    "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+    "track": "",
+    "updated": "2026-12-09",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.14537v1"
    }
   }
  }

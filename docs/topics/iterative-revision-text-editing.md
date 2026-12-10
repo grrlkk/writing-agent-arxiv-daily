@@ -2,15 +2,16 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-212 papers, newest first. Generated on **2026-12-09** (UTC).
+213 papers, newest first. Generated on **2026-12-10** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (129)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
+Browse by year: [2026 (130)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-08**|<details><summary>Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</summary><br>We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We identify this as a vertical exposure bias and addres...</details>|-|Ayoub Hammal et al.|[2612.13892](https://arxiv.org/abs/2612.13892)|null|
 |**2026-12-08**|<details><summary>Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory</summary><br>Modern linear sequence models store and overwrite key-value associations in a fixed-size matrix memory via delta-rule writes. Tying erasure to writing through one coupled gate creates a retention barrier: repeatedly editing one set of facts erases untouched facts, even when every edit is reverted so the final dictionary matches the initial one. Although a matrix memory has area equal to its key times value dimension, we prove that coupled delta updates with arbitrary unit keys cap reliably retri...</details>|-|Zhecheng Hu et al.|[2612.13272](https://arxiv.org/abs/2612.13272)|null|
 |**2026-12-07**|<details><summary>Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions</summary><br>Large language models can generate individualized feedback on essays, but simple prompting often yields overwhelming, unprioritized advice that students struggle to act on, thereby limiting the feedback's impact. Acknowledging that students have limited bandwidth for extensive revisions, we propose a multi-step generation approach that produces high-impact feedback by ``reverse-engineering'' targeted essay revisions: Rather than generating feedback directly, our approach first performs a structu...</details>|EACL 2027|Maja Stahl et al.|[2612.11256](https://arxiv.org/abs/2612.11256)|null|
 |**2026-12-03**|<details><summary>Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?</summary><br>Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-q...</details>|-|Joonhyuk Cho et al.|[2612.06081](https://arxiv.org/abs/2612.06081)|null|
