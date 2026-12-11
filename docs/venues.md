@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-10** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-11** (UTC).
 Back to the [main page](../README.md).
 
-1096 of 4165 papers carry venue evidence.
+1100 of 4183 papers carry venue evidence.
 
-## Top-tier venues (746)
+## Top-tier venues (750)
 
 ### EMNLP (227)
 
@@ -550,10 +550,14 @@ Back to the [main page](../README.md).
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
-### AAAI (76)
+### AAAI (80)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
+|**2026-12-10**|When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models|AAAI 2027|Reward & Value Models, Synthetic Preference Data|[2612.16238](https://arxiv.org/abs/2612.16238)|
+|**2026-12-09**|What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection|AAAI 2027|Reward & Value Models|[2612.14875](https://arxiv.org/abs/2612.14875)|
+|**2026-12-09**|The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery|AAAI|Synthetic Preference Data|[2612.15742](https://arxiv.org/abs/2612.15742)|
 |**2026-12-08**|ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching|AAAI 2027|Search & Control for Generation|[2612.12987](https://arxiv.org/abs/2612.12987)|
 |**2026-12-07**|Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance|AAAI 2027|Self-Refine & Self-Correction|[2612.10336](https://arxiv.org/abs/2612.10336)|
 |**2026-12-07**|MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process|AAAI 2027|Text Quality Evaluation, Writing Agent|[2612.10703](https://arxiv.org/abs/2612.10703)|

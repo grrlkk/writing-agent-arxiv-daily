@@ -2,15 +2,16 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-274 papers, newest first. Generated on **2026-12-10** (UTC).
+275 papers, newest first. Generated on **2026-12-11** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (162)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
+Browse by year: [2026 (163)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-09**|<details><summary>DecisionScore: Exploring Decision Models for Summarization Evaluation</summary><br>Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-trained for decision-making. They directly return answer probabilities without autoregressive genera...</details>|-|Haohan Yuan et al.|[2612.15773](https://arxiv.org/abs/2612.15773)|null|
 |**2026-12-07**|<details><summary>Towards Multidimensional Span-Level Summarization Evaluation</summary><br>Automatic summarization metrics typically return a single holistic score, which reveals little about where errors occur, what type they are, and how severe they are. We introduce AutoSumMQM, an LLM-based metric that adapts the Multidimensional Quality Metrics (MQM) framework to summarization: given a source document and a summary, it identifies error spans and assigns each of them attributes such as type and severity. These annotations are then aggregated into faithfulness and overall quality sc...</details>|-|Boxuan Lyu et al.|[2612.10210](https://arxiv.org/abs/2612.10210)|null|
 |**2026-12-05**|<details><summary>Long-Form Knowledge Graph-to-Text Generation</summary><br>Knowledge graph (KG)-to-text generation is commonly evaluated on sentence-level benchmarks, where large language models (LLMs) obtain strong reference-based scores. However, such evaluations provide limited evidence that long-form outputs remain faithful to larger input graphs. This work introduces LAGRANGE-Doc and WikiDocKG, two document-level KG-to-text benchmarks for evaluating grounded long-form generation. We compare prompting, fact-by-fact verbalization, factuality-guided reranking, and fi...</details>|-|Elena Chistova et al.|[2612.09093](https://arxiv.org/abs/2612.09093)|null|
 |**2026-12-05**|<details><summary>Reading and Writing: Testing Natural Language as a Causal Channel for Refusal</summary><br>Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injecting their difference, and testing refusal against matched controls. On Qwen2.5-7B-Instruct, two human-authored sentences move refusal at layer 20 (median $ρ= +0.612$) and layer 21 ($+0.412$, zero deg...</details>|-|Ruqiya Bin Safi|[2612.08720](https://arxiv.org/abs/2612.08720)|null|

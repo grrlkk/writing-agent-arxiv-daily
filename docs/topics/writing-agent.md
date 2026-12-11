@@ -2,15 +2,16 @@
 
 > The primary axis: LLM agents that write and revise across multiple turns rather than generating once. Z1 in the FEAK-TC introduction.
 
-545 papers, newest first. Generated on **2026-12-10** (UTC).
+546 papers, newest first. Generated on **2026-12-11** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (261)](#2026) · [2025 (150)](#2025) · [2024 (134)](#2024)
+Browse by year: [2026 (262)](#2026) · [2025 (150)](#2025) · [2024 (134)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-10**|<details><summary>Stepwise Semantic Uncertainty in Long-Form Language Generation</summary><br>Semantic uncertainty of large language models (LLMs), i.e., their lack of confidence in the meaning of the generated output, is a well-established indicator of the reliability of short responses. However, in long-form generation, a single response-level estimate cannot distinguish reliable from unreliable units of meaning. Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by the next-token distribution at each step during generation, without additional p...</details>|-|Laetitia S. Frost et al.|[2612.16743](https://arxiv.org/abs/2612.16743)|null|
 |**2026-12-09**|<details><summary>Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification</summary><br>As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scienti...</details>|-|Manuela Bergau et al.|[2612.14537](https://arxiv.org/abs/2612.14537)|null|
 |**2026-12-08**|<details><summary>The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes</summary><br>This project aims to understand the underlying process by which humans and Large Language Models (LLMs) undertake complex creative writing tasks. Using a series of semi-structured interviews with ten human writers who write a specific story, and an analysis of how four generative AI LLMs `create' the same story, this project seeks to explore similarities and differences in how humans research and produce creative works, and how AI LLMs generate simulacra of creative works, in order to further un...</details>|-|Paul Williams et al.|[2612.13802](https://arxiv.org/abs/2612.13802)|null|
 |**2026-12-08**|<details><summary>Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis</summary><br>Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their results into diagnostic judgments. This study develops an evidence-state-guided large language model (LLM) agent to coordinate this process. Following deterministic initialization, the LLM selects further examinations, interprets nume...</details>|-|Shunan Luo et al.|[2612.13230](https://arxiv.org/abs/2612.13230)|**[link](https://github.com/AnziiLuo/PlanetGearDiag-Agent)**|

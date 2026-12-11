@@ -2,15 +2,16 @@
 
 > Tree search, verifier-guided decoding, backtracking, stopping criteria — the control layer around accept / reject / rollback / stop (B3/W4).
 
-297 papers, newest first. Generated on **2026-12-10** (UTC).
+298 papers, newest first. Generated on **2026-12-11** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (199)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
+Browse by year: [2026 (200)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-09**|<details><summary>Can Weight-Space Programming Misalign LLMs?</summary><br>Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the "programmer" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a s...</details>|-|Gandharv Mahajan|[2612.15908](https://arxiv.org/abs/2612.15908)|null|
 |**2026-12-08**|<details><summary>ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching</summary><br>Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on tasks that demand lookahead. Diffusion language models owe part of their planning advantage to jointly predicting future tokens, and ForeAct brings this joint prediction into agent training at action granularity, without test-time search. Two objectives act on l...</details>|AAAI 2027|Taoran Fu et al.|[2612.12987](https://arxiv.org/abs/2612.12987)|null|
 |**2026-12-08**|<details><summary>HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control</summary><br>An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These decisions are central to long-horizon agent performance, yet existing harnesses are typically hand-engineered or obtained through search over harness programs, and remain fixed after deployment. We introduce HarnessNet, a neural feedback controller that l...</details>|-|ZiYi Dong et al.|[2612.12582](https://arxiv.org/abs/2612.12582)|null|
 |**2026-12-08**|<details><summary>LiTe: A Linear Probe Is Enough to Stop Latent Reasoning</summary><br>Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies across questions. We show that a linear probe on the latent thoughts of a frozen model is enough to decide when to stop. LiTe (Linear Thought Exit) uses such a probe, a logistic regression with d+1 parameters, as a plug-and-play stopping gate. Its training labels are derived fro...</details>|-|Jinho Ju et al.|[2612.12575](https://arxiv.org/abs/2612.12575)|null|
