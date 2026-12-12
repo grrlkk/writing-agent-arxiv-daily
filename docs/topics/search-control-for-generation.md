@@ -2,7 +2,7 @@
 
 > Tree search, verifier-guided decoding, backtracking, stopping criteria — the control layer around accept / reject / rollback / stop (B3/W4).
 
-298 papers, newest first. Generated on **2026-12-11** (UTC).
+298 papers, newest first. Generated on **2026-12-12** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (200)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)

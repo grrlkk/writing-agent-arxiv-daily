@@ -9,7 +9,7 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-11** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-12** (UTC).
 Back to the [main page](../README.md).
 
 1100 of 4183 papers carry venue evidence.
@@ -554,8 +554,8 @@ Back to the [main page](../README.md).
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
-|**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
 |**2026-12-10**|When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models|AAAI 2027|Reward & Value Models, Synthetic Preference Data|[2612.16238](https://arxiv.org/abs/2612.16238)|
+|**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
 |**2026-12-09**|What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection|AAAI 2027|Reward & Value Models|[2612.14875](https://arxiv.org/abs/2612.14875)|
 |**2026-12-09**|The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery|AAAI|Synthetic Preference Data|[2612.15742](https://arxiv.org/abs/2612.15742)|
 |**2026-12-08**|ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching|AAAI 2027|Search & Control for Generation|[2612.12987](https://arxiv.org/abs/2612.12987)|

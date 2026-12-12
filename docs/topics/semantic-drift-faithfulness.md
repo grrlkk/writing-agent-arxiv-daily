@@ -2,7 +2,7 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-275 papers, newest first. Generated on **2026-12-11** (UTC).
+275 papers, newest first. Generated on **2026-12-12** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (163)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)

@@ -3,7 +3,7 @@
 Automatically updated arXiv tracker for **writing agent** research — the literature
 axis behind FEAK-TC (transition-level, value-guided revision control for Korean writing).
 
-> Last updated: **2026-12-11** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
+> Last updated: **2026-12-12** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
 
 Run it yourself: `pip install -r requirements.txt && python daily_arxiv.py`
 
@@ -22,28 +22,6 @@ papers using the year links under each topic; the preview shows the newest 20.
 - [Semantic Drift & Faithfulness](#semantic-drift--faithfulness) (275)
 - [Search & Control for Generation](#search--control-for-generation) (298)
 - [Korean Writing & NLP](#korean-writing--nlp) (74)
-
-## New in this update (19)
-
-- `Multilingual & Cross-Lingual Agents` [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](https://arxiv.org/abs/2612.17122)
-- `Multilingual & Cross-Lingual Agents` [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](https://arxiv.org/abs/2612.16826)
-- `Multilingual & Cross-Lingual Agents` [M-Claw: Synthesizing High-Quality Multilingual Instruction Data through Expert-Guided Multi-Agent Collaboration](https://arxiv.org/abs/2612.16525)
-- `Multilingual & Cross-Lingual Agents` [Who explains the explanations? Correctness, Memory, Shape and Streams](https://arxiv.org/abs/2612.15941)
-- `Writing Agent` [Stepwise Semantic Uncertainty in Long-Form Language Generation](https://arxiv.org/abs/2612.16743)
-- `Self-Refine & Self-Correction` [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](https://arxiv.org/abs/2612.16674)
-- `Self-Refine & Self-Correction` [HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing](https://arxiv.org/abs/2612.16328)
-- `Reward & Value Models` [HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering](https://arxiv.org/abs/2612.16573)
-- `Reward & Value Models` [Flow Model Post-Training as Representation Distribution Matching](https://arxiv.org/abs/2612.16508)
-- `Reward & Value Models` [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238)
-- `Reward & Value Models` [Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training](https://arxiv.org/abs/2612.15723)
-- `Synthetic Preference Data` [When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models](https://arxiv.org/abs/2612.16238)
-- `Synthetic Preference Data` [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742)
-- `Synthetic Preference Data` [Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation](https://arxiv.org/abs/2612.16386)
-- `Text Quality Evaluation` [LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11](https://arxiv.org/abs/2612.17029)
-- `Text Quality Evaluation` [When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation](https://arxiv.org/abs/2612.16742)
-- `Text Quality Evaluation` [Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring](https://arxiv.org/abs/2612.16506)
-- `Semantic Drift & Faithfulness` [DecisionScore: Exploring Decision Models for Summarization Evaluation](https://arxiv.org/abs/2612.15773)
-- `Search & Control for Generation` [Can Weight-Space Programming Misalign LLMs?](https://arxiv.org/abs/2612.15908)
 
 ## Multilingual & Cross-Lingual Agents
 
