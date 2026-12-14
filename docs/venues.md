@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-13** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-14** (UTC).
 Back to the [main page](../README.md).
 
-1100 of 4183 papers carry venue evidence.
+1102 of 4194 papers carry venue evidence.
 
-## Top-tier venues (750)
+## Top-tier venues (751)
 
 ### EMNLP (227)
 
@@ -464,6 +464,92 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
+### AAAI (81)
+
+|Publish Date|Title|Venue|Topics|PDF|
+|---|---|---|---|---|
+|**2026-12-11**|RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning|AAAI 2027|Reward & Value Models, Search & Control for Generation|[2612.17986](https://arxiv.org/abs/2612.17986)|
+|**2026-12-10**|When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models|AAAI 2027|Reward & Value Models, Synthetic Preference Data|[2612.16238](https://arxiv.org/abs/2612.16238)|
+|**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
+|**2026-12-09**|What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection|AAAI 2027|Reward & Value Models|[2612.14875](https://arxiv.org/abs/2612.14875)|
+|**2026-12-09**|The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery|AAAI|Synthetic Preference Data|[2612.15742](https://arxiv.org/abs/2612.15742)|
+|**2026-12-08**|ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching|AAAI 2027|Search & Control for Generation|[2612.12987](https://arxiv.org/abs/2612.12987)|
+|**2026-12-07**|Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance|AAAI 2027|Self-Refine & Self-Correction|[2612.10336](https://arxiv.org/abs/2612.10336)|
+|**2026-12-07**|MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process|AAAI 2027|Text Quality Evaluation, Writing Agent|[2612.10703](https://arxiv.org/abs/2612.10703)|
+|**2026-12-05**|Learning Structurally Terminating Indexical Policies with LLMs|AAAI 2027|Reward & Value Models|[2612.08894](https://arxiv.org/abs/2612.08894)|
+|**2026-12-04**|Solving Undiscounted Robust MDPs with General Uncertainty Sets|AAAI 2027|Search & Control for Generation|[2612.07599](https://arxiv.org/abs/2612.07599)|
+|**2026-12-01**|Reusable Latent Reward Interfaces for Diffusion Alignment|AAAI 2027|Reward & Value Models|[2612.02052](https://arxiv.org/abs/2612.02052)|
+|**2026-12-01**|RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding|AAAI 2027|Search & Control for Generation|[2612.01990](https://arxiv.org/abs/2612.01990)|
+|**2026-10-28**|Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT|AAAI 2026|Text Quality Evaluation|[2610.38975](https://arxiv.org/abs/2610.38975)|
+|**2026-10-09**|Personalized Federated Direct Preference Optimization via LoRA Adapters|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2610.12885](https://arxiv.org/abs/2610.12885)|
+|**2026-08-23**|"I want to be pushed, I want to grow": Enabling social workers to design evaluations of LLM augmentation in their work|AAAI 2026|Text Quality Evaluation|[2608.22459](https://arxiv.org/abs/2608.22459)|
+|**2026-07-18**|A Method for Learning Value Systems in Generative AI|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2607.16903](https://arxiv.org/abs/2607.16903)|
+|**2026-04-06**|Metaphors We Compute By: A Computational Audit of Cultural Translation vs. Thinking in LLMs|AAAI 2026|Writing Agent|[2604.04732](https://arxiv.org/abs/2604.04732)|
+|**2026-04-06**|Lighting Up or Dimming Down? Exploring Dark Patterns of LLMs in Co-Creativity|AAAI 2026|Writing Agent|[2604.04735](https://arxiv.org/abs/2604.04735)|
+|**2026-03-13**|Long-form RewardBench: Evaluating Reward Models for Long-form Generation|AAAI 2026|Writing Agent|[2603.12963](https://arxiv.org/abs/2603.12963)|
+|**2025-12-29**|SPIRAL: Symbolic LLM Planning via Grounded and Reflective Search|AAAI 2025|Self-Refine & Self-Correction|[2512.23167](https://arxiv.org/abs/2512.23167)|
+|**2025-12-26**|AutoPP: Towards Automated Product Poster Generation and Optimization|AAAI 2025|Reward & Value Models|[2512.21921](https://arxiv.org/abs/2512.21921)|
+|**2025-12-22**|Activations as Features: Probing LLMs for Generalizable Essay Scoring Representations|AAAI 2025|Text Quality Evaluation|[2512.19456](https://arxiv.org/abs/2512.19456)|
+|**2025-12-21**|How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts|AAAI 2025|Semantic Drift & Faithfulness|[2512.19765](https://arxiv.org/abs/2512.19765)|
+|**2025-12-16**|AgroAskAI: A Multi-Agentic AI Framework for Supporting Smallholder Farmers' Enquiries Globally|AAAI 2025|Multilingual & Cross-Lingual Agents|[2512.14910](https://arxiv.org/abs/2512.14910)|
+|**2025-12-10**|Targeting Misalignment: A Conflict-Aware Framework for Reward-Model-based LLM Alignment|AAAI 2025|Reward & Value Models|[2512.09212](https://arxiv.org/abs/2512.09212)|
+|**2025-12-03**|From Hypothesis to Premises: LLM-based Backward Logical Reasoning with Selective Symbolic Translation|AAAI 2025|Semantic Drift & Faithfulness|[2512.03360](https://arxiv.org/abs/2512.03360)|
+|**2025-11-30**|When Human Preferences Flip: An Instance-Dependent Robust Loss for RLHF|AAAI 2025|Reward & Value Models|[2512.00709](https://arxiv.org/abs/2512.00709)|
+|**2025-11-28**|Does Self-Evaluation Enable Wireheading in Language Models?|AAAI 2026|Self-Refine & Self-Correction|[2511.23092](https://arxiv.org/abs/2511.23092)|
+|**2025-11-25**|RPM-MCTS: Knowledge-Retrieval as Process Reward Model with Monte Carlo Tree Search for Code Generation|AAAI 2025|Reward & Value Models|[2511.19895](https://arxiv.org/abs/2511.19895)|
+|**2025-11-25**|DRAFT-RL: Multi-Agent Chain-of-Draft Reasoning for Reinforcement Learning-Enhanced LLMs|AAAI 2025|Reward & Value Models|[2511.20468](https://arxiv.org/abs/2511.20468)|
+|**2025-11-23**|Building Domain-Specific Small Language Models via Guided Data Generation|AAAI 2025|Reward & Value Models|[2511.21748](https://arxiv.org/abs/2511.21748)|
+|**2025-11-21**|ToC: Tree-of-Claims Search with Multi-Agent Language Models|AAAI 2025|Search & Control for Generation|[2511.16972](https://arxiv.org/abs/2511.16972)|
+|**2025-11-21**|The Finer the Better: Towards Granular-aware Open-set Domain Generalization|AAAI 2025|Synthetic Preference Data|[2511.16979](https://arxiv.org/abs/2511.16979)|
+|**2025-11-20**|GazeInterpreter: Parsing Eye Gaze to Generate Eye-Body-Coordinated Narrations|AAAI 2025|Self-Refine & Self-Correction|[2511.16245](https://arxiv.org/abs/2511.16245)|
+|**2025-11-20**|Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement|AAAI 2025|Text Quality Evaluation|[2511.16331](https://arxiv.org/abs/2511.16331)|
+|**2025-11-18**|FineRef: Fine-Grained Error Reflection and Correction for Long-Form Generation with Citations|AAAI 2025|Writing Agent|[2602.18437](https://arxiv.org/abs/2602.18437)|
+|**2025-11-17**|TripleFDS: Triple Feature Disentanglement and Synthesis for Scene Text Editing|AAAI 2025|Iterative Revision & Text Editing|[2511.13399](https://arxiv.org/abs/2511.13399)|
+|**2025-11-17**|Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.13410](https://arxiv.org/abs/2511.13410)|
+|**2025-11-17**|Bootstrapping LLMs via Preference-Based Policy Optimization|AAAI 2025|Synthetic Preference Data|[2511.12867](https://arxiv.org/abs/2511.12867)|
+|**2025-11-17**|GEM: Generative Entropy-Guided Preference Modeling for Few-shot Alignment of LLMs|AAAI 2025|Synthetic Preference Data|[2511.13007](https://arxiv.org/abs/2511.13007)|
+|**2025-11-17**|Region-Point Joint Representation for Effective Trajectory Similarity Learning|AAAI 2025|Synthetic Preference Data|[2511.13125](https://arxiv.org/abs/2511.13125)|
+|**2025-11-15**|AI-Salesman: Towards Reliable Large Language Model Driven Telemarketing|AAAI 2025|Text Quality Evaluation|[2511.12133](https://arxiv.org/abs/2511.12133)|
+|**2025-11-14**|W2S-AlignTree: Weak-to-Strong Inference-Time Alignment for Large Language Models via Monte Carlo Tree Search|AAAI 2025|Search & Control for Generation|[2511.11518](https://arxiv.org/abs/2511.11518)|
+|**2025-11-14**|iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference|AAAI 2025|Self-Refine & Self-Correction|[2511.11306](https://arxiv.org/abs/2511.11306)|
+|**2025-11-13**|SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.09993](https://arxiv.org/abs/2511.09993)|
+|**2025-11-13**|Towards Multiple Missing Values-resistant Unsupervised Graph Anomaly Detection|AAAI 2025|Synthetic Preference Data|[2511.09917](https://arxiv.org/abs/2511.09917)|
+|**2025-11-13**|LexInstructEval: Lexical Instruction Following Evaluation for Large Language Models|AAAI 2025|Text Quality Evaluation|[2511.17561](https://arxiv.org/abs/2511.17561)|
+|**2025-11-12**|Assessing the Capabilities of LLMs in Humor:A Multi-dimensional Analysis of Oogiri Generation and Evaluation|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.09133](https://arxiv.org/abs/2511.09133)|
+|**2025-11-11**|Self-Correction Distillation for Structured Data Question Answering|AAAI 2025|Self-Refine & Self-Correction|[2511.07998](https://arxiv.org/abs/2511.07998)|
+|**2025-11-11**|BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives|AAAI 2025|Synthetic Preference Data|[2511.08029](https://arxiv.org/abs/2511.08029)|
+|**2025-11-10**|SAFENLIDB: A Privacy-Preserving Safety Alignment Framework for LLM-based Natural Language Database Interfaces|AAAI 2025|Synthetic Preference Data|[2511.06778](https://arxiv.org/abs/2511.06778)|
+|**2025-11-10**|Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models|AAAI 2025|Synthetic Preference Data|[2511.07295](https://arxiv.org/abs/2511.07295)|
+|**2025-11-08**|Lethe: Layer- and Time-Adaptive KV Cache Pruning for Reasoning-Intensive LLM Serving|AAAI 2025|Writing Agent|[2511.06029](https://arxiv.org/abs/2511.06029)|
+|**2025-10-15**|UniME-V2: MLLM-as-a-Judge for Universal Multimodal Embedding Learning|AAAI 2025|Synthetic Preference Data|[2510.13515](https://arxiv.org/abs/2510.13515)|
+|**2025-10-13**|StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models|AAAI 2026|Writing Agent|[2510.11618](https://arxiv.org/abs/2510.11618)|
+|**2025-09-04**|Continuous Monitoring of Large-Scale Generative AI via Deterministic Knowledge Graph Structures|AAAI 2025|Semantic Drift & Faithfulness|[2509.03857](https://arxiv.org/abs/2509.03857)|
+|**2025-08-26**|RLMR: Reinforcement Learning with Mixed Rewards for Creative Writing|AAAI 2025|Writing Agent|[2508.18642](https://arxiv.org/abs/2508.18642)|
+|**2025-08-18**|Documenting Deployment with Fabric: A Repository of Real-World AI Governance|AAAI 2025|Writing Agent|[2508.14119](https://arxiv.org/abs/2508.14119)|
+|**2025-07-07**|Response Attack: Exploiting Contextual Priming to Jailbreak Large Language Models|AAAI 2026|Semantic Drift & Faithfulness|[2507.05248](https://arxiv.org/abs/2507.05248)|
+|**2025-02-07**|WikiReddit: Tracing Information and Attention Flows Between Online Platforms|AAAI 2025|Iterative Revision & Text Editing|[2502.04942](https://arxiv.org/abs/2502.04942)|
+|**2024-12-30**|Frequency-Masked Embedding Inference: A Non-Contrastive Approach for Time Series Representation Learning|AAAI 2024|Synthetic Preference Data|[2412.20790](https://arxiv.org/abs/2412.20790)|
+|**2024-12-23**|Retention Score: Quantifying Jailbreak Risks for Vision Language Models|AAAI 2025|Synthetic Preference Data|[2412.17544](https://arxiv.org/abs/2412.17544)|
+|**2024-12-20**|JailPO: A Novel Black-box Jailbreak Framework via Preference Optimization against Aligned LLMs|AAAI 2024|Reward & Value Models|[2412.15623](https://arxiv.org/abs/2412.15623)|
+|**2024-12-20**|Beyond Human Data: Aligning Multimodal Large Language Models by Iterative Self-Evolution|AAAI 2024|Reward & Value Models, Synthetic Preference Data|[2412.15650](https://arxiv.org/abs/2412.15650)|
+|**2024-12-20**|What Are Step-Level Reward Models Rewarding? Counterintuitive Findings from MCTS-Boosted Mathematical Reasoning|AAAI 2024|Reward & Value Models|[2412.15904](https://arxiv.org/abs/2412.15904)|
+|**2024-12-18**|Multi-OphthaLingua: A Multilingual Benchmark for Assessing and Debiasing LLM Ophthalmological QA in LMICs|AAAI 2024|Multilingual & Cross-Lingual Agents|[2412.14304](https://arxiv.org/abs/2412.14304)|
+|**2024-12-17**|Preference-Oriented Supervised Fine-Tuning: Favoring Target Model Over Aligned Large Language Models|AAAI 2024|Reward & Value Models|[2412.12865](https://arxiv.org/abs/2412.12865)|
+|**2024-12-14**|WEPO: Web Element Preference Optimization for LLM-based Web Navigation|AAAI 2024|Reward & Value Models|[2412.10742](https://arxiv.org/abs/2412.10742)|
+|**2024-12-12**|In-Dataset Trajectory Return Regularization for Offline Preference-based Reinforcement Learning|AAAI 2025|Reward & Value Models|[2412.09104](https://arxiv.org/abs/2412.09104)|
+|**2024-12-12**|MOS: Model Surgery for Pre-Trained Model-Based Class-Incremental Learning|AAAI 2024|Self-Refine & Self-Correction|[2412.09441](https://arxiv.org/abs/2412.09441)|
+|**2024-12-11**|Imitate Before Detect: Aligning Machine Stylistic Preference for Machine-Revised Text Detection|AAAI 2024|Iterative Revision & Text Editing, Reward & Value Models|[2412.10432](https://arxiv.org/abs/2412.10432)|
+|**2024-12-10**|MAPLE: A Framework for Active Preference Learning Guided by Large Language Models|AAAI 2024|Reward & Value Models|[2412.07207](https://arxiv.org/abs/2412.07207)|
+|**2024-11-20**|NumCoKE: Ordinal-Aware Numerical Reasoning over Knowledge Graphs with Mixture-of-Experts and Contrastive Learning|AAAI 2024|Synthetic Preference Data|[2411.12950](https://arxiv.org/abs/2411.12950)|
+|**2024-11-14**|Approximated Variational Bayesian Inverse Reinforcement Learning for Large Language Model Alignment|AAAI 2024|Reward & Value Models|[2411.09341](https://arxiv.org/abs/2411.09341)|
+|**2024-09-03**|S^3cMath: Spontaneous Step-level Self-correction Makes Large Language Models Better Mathematical Reasoners|AAAI 2024|Self-Refine & Self-Correction|[2409.01524](https://arxiv.org/abs/2409.01524)|
+|**2024-08-22**|MDD-5k: A New Diagnostic Conversation Dataset for Mental Disorders Synthesized via Neuro-Symbolic LLM Agents|AAAI 2024|Multilingual & Cross-Lingual Agents|[2408.12142](https://arxiv.org/abs/2408.12142)|
+|**2024-08-16**|Evaluating the Evaluator: Measuring LLMs' Adherence to Task Evaluation Instructions|AAAI 2024|Text Quality Evaluation|[2408.08781](https://arxiv.org/abs/2408.08781)|
+|**2024-06-22**|SS-GEN: A Social Story Generation Framework with Large Language Models|AAAI 2024|Writing Agent|[2406.15695](https://arxiv.org/abs/2406.15695)|
+|**2024-06-18**|SafeInfer: Context Adaptive Decoding Time Safety Alignment for Large Language Models|AAAI 2024|Search & Control for Generation|[2406.12274](https://arxiv.org/abs/2406.12274)|
+|**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
+|**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
+
 ### ICLR (81)
 
 |Publish Date|Title|Venue|Topics|PDF|
@@ -549,91 +635,6 @@ Back to the [main page](../README.md).
 |**2024-06-28**|MetaDesigner: Advancing Artistic Typography Through AI-Driven, User-Centric, and Multilingual WordArt Synthesis|ICLR 2024|Multilingual & Cross-Lingual Agents|[2406.19859](https://arxiv.org/abs/2406.19859)|
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
-
-### AAAI (80)
-
-|Publish Date|Title|Venue|Topics|PDF|
-|---|---|---|---|---|
-|**2026-12-10**|When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models|AAAI 2027|Reward & Value Models, Synthetic Preference Data|[2612.16238](https://arxiv.org/abs/2612.16238)|
-|**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
-|**2026-12-09**|What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection|AAAI 2027|Reward & Value Models|[2612.14875](https://arxiv.org/abs/2612.14875)|
-|**2026-12-09**|The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery|AAAI|Synthetic Preference Data|[2612.15742](https://arxiv.org/abs/2612.15742)|
-|**2026-12-08**|ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching|AAAI 2027|Search & Control for Generation|[2612.12987](https://arxiv.org/abs/2612.12987)|
-|**2026-12-07**|Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance|AAAI 2027|Self-Refine & Self-Correction|[2612.10336](https://arxiv.org/abs/2612.10336)|
-|**2026-12-07**|MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process|AAAI 2027|Text Quality Evaluation, Writing Agent|[2612.10703](https://arxiv.org/abs/2612.10703)|
-|**2026-12-05**|Learning Structurally Terminating Indexical Policies with LLMs|AAAI 2027|Reward & Value Models|[2612.08894](https://arxiv.org/abs/2612.08894)|
-|**2026-12-04**|Solving Undiscounted Robust MDPs with General Uncertainty Sets|AAAI 2027|Search & Control for Generation|[2612.07599](https://arxiv.org/abs/2612.07599)|
-|**2026-12-01**|Reusable Latent Reward Interfaces for Diffusion Alignment|AAAI 2027|Reward & Value Models|[2612.02052](https://arxiv.org/abs/2612.02052)|
-|**2026-12-01**|RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding|AAAI 2027|Search & Control for Generation|[2612.01990](https://arxiv.org/abs/2612.01990)|
-|**2026-10-28**|Dungeons & Dragons Encounter Analysis with Semi-Random Simulation in Foundry VTT|AAAI 2026|Text Quality Evaluation|[2610.38975](https://arxiv.org/abs/2610.38975)|
-|**2026-10-09**|Personalized Federated Direct Preference Optimization via LoRA Adapters|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2610.12885](https://arxiv.org/abs/2610.12885)|
-|**2026-08-23**|"I want to be pushed, I want to grow": Enabling social workers to design evaluations of LLM augmentation in their work|AAAI 2026|Text Quality Evaluation|[2608.22459](https://arxiv.org/abs/2608.22459)|
-|**2026-07-18**|A Method for Learning Value Systems in Generative AI|AAAI 2026|Reward & Value Models, Synthetic Preference Data|[2607.16903](https://arxiv.org/abs/2607.16903)|
-|**2026-04-06**|Metaphors We Compute By: A Computational Audit of Cultural Translation vs. Thinking in LLMs|AAAI 2026|Writing Agent|[2604.04732](https://arxiv.org/abs/2604.04732)|
-|**2026-04-06**|Lighting Up or Dimming Down? Exploring Dark Patterns of LLMs in Co-Creativity|AAAI 2026|Writing Agent|[2604.04735](https://arxiv.org/abs/2604.04735)|
-|**2026-03-13**|Long-form RewardBench: Evaluating Reward Models for Long-form Generation|AAAI 2026|Writing Agent|[2603.12963](https://arxiv.org/abs/2603.12963)|
-|**2025-12-29**|SPIRAL: Symbolic LLM Planning via Grounded and Reflective Search|AAAI 2025|Self-Refine & Self-Correction|[2512.23167](https://arxiv.org/abs/2512.23167)|
-|**2025-12-26**|AutoPP: Towards Automated Product Poster Generation and Optimization|AAAI 2025|Reward & Value Models|[2512.21921](https://arxiv.org/abs/2512.21921)|
-|**2025-12-22**|Activations as Features: Probing LLMs for Generalizable Essay Scoring Representations|AAAI 2025|Text Quality Evaluation|[2512.19456](https://arxiv.org/abs/2512.19456)|
-|**2025-12-21**|How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts|AAAI 2025|Semantic Drift & Faithfulness|[2512.19765](https://arxiv.org/abs/2512.19765)|
-|**2025-12-16**|AgroAskAI: A Multi-Agentic AI Framework for Supporting Smallholder Farmers' Enquiries Globally|AAAI 2025|Multilingual & Cross-Lingual Agents|[2512.14910](https://arxiv.org/abs/2512.14910)|
-|**2025-12-10**|Targeting Misalignment: A Conflict-Aware Framework for Reward-Model-based LLM Alignment|AAAI 2025|Reward & Value Models|[2512.09212](https://arxiv.org/abs/2512.09212)|
-|**2025-12-03**|From Hypothesis to Premises: LLM-based Backward Logical Reasoning with Selective Symbolic Translation|AAAI 2025|Semantic Drift & Faithfulness|[2512.03360](https://arxiv.org/abs/2512.03360)|
-|**2025-11-30**|When Human Preferences Flip: An Instance-Dependent Robust Loss for RLHF|AAAI 2025|Reward & Value Models|[2512.00709](https://arxiv.org/abs/2512.00709)|
-|**2025-11-28**|Does Self-Evaluation Enable Wireheading in Language Models?|AAAI 2026|Self-Refine & Self-Correction|[2511.23092](https://arxiv.org/abs/2511.23092)|
-|**2025-11-25**|RPM-MCTS: Knowledge-Retrieval as Process Reward Model with Monte Carlo Tree Search for Code Generation|AAAI 2025|Reward & Value Models|[2511.19895](https://arxiv.org/abs/2511.19895)|
-|**2025-11-25**|DRAFT-RL: Multi-Agent Chain-of-Draft Reasoning for Reinforcement Learning-Enhanced LLMs|AAAI 2025|Reward & Value Models|[2511.20468](https://arxiv.org/abs/2511.20468)|
-|**2025-11-23**|Building Domain-Specific Small Language Models via Guided Data Generation|AAAI 2025|Reward & Value Models|[2511.21748](https://arxiv.org/abs/2511.21748)|
-|**2025-11-21**|ToC: Tree-of-Claims Search with Multi-Agent Language Models|AAAI 2025|Search & Control for Generation|[2511.16972](https://arxiv.org/abs/2511.16972)|
-|**2025-11-21**|The Finer the Better: Towards Granular-aware Open-set Domain Generalization|AAAI 2025|Synthetic Preference Data|[2511.16979](https://arxiv.org/abs/2511.16979)|
-|**2025-11-20**|GazeInterpreter: Parsing Eye Gaze to Generate Eye-Body-Coordinated Narrations|AAAI 2025|Self-Refine & Self-Correction|[2511.16245](https://arxiv.org/abs/2511.16245)|
-|**2025-11-20**|Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement|AAAI 2025|Text Quality Evaluation|[2511.16331](https://arxiv.org/abs/2511.16331)|
-|**2025-11-18**|FineRef: Fine-Grained Error Reflection and Correction for Long-Form Generation with Citations|AAAI 2025|Writing Agent|[2602.18437](https://arxiv.org/abs/2602.18437)|
-|**2025-11-17**|TripleFDS: Triple Feature Disentanglement and Synthesis for Scene Text Editing|AAAI 2025|Iterative Revision & Text Editing|[2511.13399](https://arxiv.org/abs/2511.13399)|
-|**2025-11-17**|Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.13410](https://arxiv.org/abs/2511.13410)|
-|**2025-11-17**|Bootstrapping LLMs via Preference-Based Policy Optimization|AAAI 2025|Synthetic Preference Data|[2511.12867](https://arxiv.org/abs/2511.12867)|
-|**2025-11-17**|GEM: Generative Entropy-Guided Preference Modeling for Few-shot Alignment of LLMs|AAAI 2025|Synthetic Preference Data|[2511.13007](https://arxiv.org/abs/2511.13007)|
-|**2025-11-17**|Region-Point Joint Representation for Effective Trajectory Similarity Learning|AAAI 2025|Synthetic Preference Data|[2511.13125](https://arxiv.org/abs/2511.13125)|
-|**2025-11-15**|AI-Salesman: Towards Reliable Large Language Model Driven Telemarketing|AAAI 2025|Text Quality Evaluation|[2511.12133](https://arxiv.org/abs/2511.12133)|
-|**2025-11-14**|W2S-AlignTree: Weak-to-Strong Inference-Time Alignment for Large Language Models via Monte Carlo Tree Search|AAAI 2025|Search & Control for Generation|[2511.11518](https://arxiv.org/abs/2511.11518)|
-|**2025-11-14**|iMAD: Intelligent Multi-Agent Debate for Efficient and Accurate LLM Inference|AAAI 2025|Self-Refine & Self-Correction|[2511.11306](https://arxiv.org/abs/2511.11306)|
-|**2025-11-13**|SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.09993](https://arxiv.org/abs/2511.09993)|
-|**2025-11-13**|Towards Multiple Missing Values-resistant Unsupervised Graph Anomaly Detection|AAAI 2025|Synthetic Preference Data|[2511.09917](https://arxiv.org/abs/2511.09917)|
-|**2025-11-13**|LexInstructEval: Lexical Instruction Following Evaluation for Large Language Models|AAAI 2025|Text Quality Evaluation|[2511.17561](https://arxiv.org/abs/2511.17561)|
-|**2025-11-12**|Assessing the Capabilities of LLMs in Humor:A Multi-dimensional Analysis of Oogiri Generation and Evaluation|AAAI 2025|Multilingual & Cross-Lingual Agents|[2511.09133](https://arxiv.org/abs/2511.09133)|
-|**2025-11-11**|Self-Correction Distillation for Structured Data Question Answering|AAAI 2025|Self-Refine & Self-Correction|[2511.07998](https://arxiv.org/abs/2511.07998)|
-|**2025-11-11**|BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives|AAAI 2025|Synthetic Preference Data|[2511.08029](https://arxiv.org/abs/2511.08029)|
-|**2025-11-10**|SAFENLIDB: A Privacy-Preserving Safety Alignment Framework for LLM-based Natural Language Database Interfaces|AAAI 2025|Synthetic Preference Data|[2511.06778](https://arxiv.org/abs/2511.06778)|
-|**2025-11-10**|Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models|AAAI 2025|Synthetic Preference Data|[2511.07295](https://arxiv.org/abs/2511.07295)|
-|**2025-11-08**|Lethe: Layer- and Time-Adaptive KV Cache Pruning for Reasoning-Intensive LLM Serving|AAAI 2025|Writing Agent|[2511.06029](https://arxiv.org/abs/2511.06029)|
-|**2025-10-15**|UniME-V2: MLLM-as-a-Judge for Universal Multimodal Embedding Learning|AAAI 2025|Synthetic Preference Data|[2510.13515](https://arxiv.org/abs/2510.13515)|
-|**2025-10-13**|StoryBox: Collaborative Multi-Agent Simulation for Hybrid Bottom-Up Long-Form Story Generation Using Large Language Models|AAAI 2026|Writing Agent|[2510.11618](https://arxiv.org/abs/2510.11618)|
-|**2025-09-04**|Continuous Monitoring of Large-Scale Generative AI via Deterministic Knowledge Graph Structures|AAAI 2025|Semantic Drift & Faithfulness|[2509.03857](https://arxiv.org/abs/2509.03857)|
-|**2025-08-26**|RLMR: Reinforcement Learning with Mixed Rewards for Creative Writing|AAAI 2025|Writing Agent|[2508.18642](https://arxiv.org/abs/2508.18642)|
-|**2025-08-18**|Documenting Deployment with Fabric: A Repository of Real-World AI Governance|AAAI 2025|Writing Agent|[2508.14119](https://arxiv.org/abs/2508.14119)|
-|**2025-07-07**|Response Attack: Exploiting Contextual Priming to Jailbreak Large Language Models|AAAI 2026|Semantic Drift & Faithfulness|[2507.05248](https://arxiv.org/abs/2507.05248)|
-|**2025-02-07**|WikiReddit: Tracing Information and Attention Flows Between Online Platforms|AAAI 2025|Iterative Revision & Text Editing|[2502.04942](https://arxiv.org/abs/2502.04942)|
-|**2024-12-30**|Frequency-Masked Embedding Inference: A Non-Contrastive Approach for Time Series Representation Learning|AAAI 2024|Synthetic Preference Data|[2412.20790](https://arxiv.org/abs/2412.20790)|
-|**2024-12-23**|Retention Score: Quantifying Jailbreak Risks for Vision Language Models|AAAI 2025|Synthetic Preference Data|[2412.17544](https://arxiv.org/abs/2412.17544)|
-|**2024-12-20**|JailPO: A Novel Black-box Jailbreak Framework via Preference Optimization against Aligned LLMs|AAAI 2024|Reward & Value Models|[2412.15623](https://arxiv.org/abs/2412.15623)|
-|**2024-12-20**|Beyond Human Data: Aligning Multimodal Large Language Models by Iterative Self-Evolution|AAAI 2024|Reward & Value Models, Synthetic Preference Data|[2412.15650](https://arxiv.org/abs/2412.15650)|
-|**2024-12-20**|What Are Step-Level Reward Models Rewarding? Counterintuitive Findings from MCTS-Boosted Mathematical Reasoning|AAAI 2024|Reward & Value Models|[2412.15904](https://arxiv.org/abs/2412.15904)|
-|**2024-12-18**|Multi-OphthaLingua: A Multilingual Benchmark for Assessing and Debiasing LLM Ophthalmological QA in LMICs|AAAI 2024|Multilingual & Cross-Lingual Agents|[2412.14304](https://arxiv.org/abs/2412.14304)|
-|**2024-12-17**|Preference-Oriented Supervised Fine-Tuning: Favoring Target Model Over Aligned Large Language Models|AAAI 2024|Reward & Value Models|[2412.12865](https://arxiv.org/abs/2412.12865)|
-|**2024-12-14**|WEPO: Web Element Preference Optimization for LLM-based Web Navigation|AAAI 2024|Reward & Value Models|[2412.10742](https://arxiv.org/abs/2412.10742)|
-|**2024-12-12**|In-Dataset Trajectory Return Regularization for Offline Preference-based Reinforcement Learning|AAAI 2025|Reward & Value Models|[2412.09104](https://arxiv.org/abs/2412.09104)|
-|**2024-12-12**|MOS: Model Surgery for Pre-Trained Model-Based Class-Incremental Learning|AAAI 2024|Self-Refine & Self-Correction|[2412.09441](https://arxiv.org/abs/2412.09441)|
-|**2024-12-11**|Imitate Before Detect: Aligning Machine Stylistic Preference for Machine-Revised Text Detection|AAAI 2024|Iterative Revision & Text Editing, Reward & Value Models|[2412.10432](https://arxiv.org/abs/2412.10432)|
-|**2024-12-10**|MAPLE: A Framework for Active Preference Learning Guided by Large Language Models|AAAI 2024|Reward & Value Models|[2412.07207](https://arxiv.org/abs/2412.07207)|
-|**2024-11-20**|NumCoKE: Ordinal-Aware Numerical Reasoning over Knowledge Graphs with Mixture-of-Experts and Contrastive Learning|AAAI 2024|Synthetic Preference Data|[2411.12950](https://arxiv.org/abs/2411.12950)|
-|**2024-11-14**|Approximated Variational Bayesian Inverse Reinforcement Learning for Large Language Model Alignment|AAAI 2024|Reward & Value Models|[2411.09341](https://arxiv.org/abs/2411.09341)|
-|**2024-09-03**|S^3cMath: Spontaneous Step-level Self-correction Makes Large Language Models Better Mathematical Reasoners|AAAI 2024|Self-Refine & Self-Correction|[2409.01524](https://arxiv.org/abs/2409.01524)|
-|**2024-08-22**|MDD-5k: A New Diagnostic Conversation Dataset for Mental Disorders Synthesized via Neuro-Symbolic LLM Agents|AAAI 2024|Multilingual & Cross-Lingual Agents|[2408.12142](https://arxiv.org/abs/2408.12142)|
-|**2024-08-16**|Evaluating the Evaluator: Measuring LLMs' Adherence to Task Evaluation Instructions|AAAI 2024|Text Quality Evaluation|[2408.08781](https://arxiv.org/abs/2408.08781)|
-|**2024-06-22**|SS-GEN: A Social Story Generation Framework with Large Language Models|AAAI 2024|Writing Agent|[2406.15695](https://arxiv.org/abs/2406.15695)|
-|**2024-06-18**|SafeInfer: Context Adaptive Decoding Time Safety Alignment for Large Language Models|AAAI 2024|Search & Control for Generation|[2406.12274](https://arxiv.org/abs/2406.12274)|
-|**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
-|**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
 
 ### ICML (43)
 
@@ -1115,12 +1116,13 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (150)
+## Workshops (151)
 
-### NeurIPS (52)
+### NeurIPS (53)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-11**|Active Preference Learning Under Deployment Shift and Ties|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.18466](https://arxiv.org/abs/2612.18466)|
 |**2026-12-03**|TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models|NeurIPS 2026 (workshop)|Iterative Revision & Text Editing|[2612.04835](https://arxiv.org/abs/2612.04835)|
 |**2026-12-01**|From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.00941](https://arxiv.org/abs/2612.00941)|
 |**2026-12-01**|Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.02844](https://arxiv.org/abs/2612.02844)|

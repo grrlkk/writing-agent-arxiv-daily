@@ -2,15 +2,16 @@
 
 > Preference pairs without human labels — corruption, perturbation, contrastive negatives, RLAIF. Closest prior art to FEAK-guided corruption (W3).
 
-469 papers, newest first. Generated on **2026-12-13** (UTC).
+470 papers, newest first. Generated on **2026-12-14** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (281)](#2026) · [2025 (95)](#2025) · [2024 (93)](#2024)
+Browse by year: [2026 (282)](#2026) · [2025 (95)](#2025) · [2024 (93)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-10**|<details><summary>Poisoning Preference Learning through Indirect Behavioral Comparisons</summary><br>Preference data for post-training language models increasingly come from crowdsourced datasets. A malicious actor who wants future models to refuse less could contribute comparisons in which users prefer unsafe answers over refusals, but such an attack is easy to detect and filter. We show that the attacker does not necessarily need to poison these comparisons. Building on recent work that connects post-training with social choice theory, we view preference data as a behavioral tournament, in wh...</details>|-|Robin Sieber et al.|[2612.17720](https://arxiv.org/abs/2612.17720)|null|
 |**2026-12-10**|<details><summary>Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation</summary><br>Existing image-to-SVG benchmarks typically focus on individual task settings, limiting systematic evaluation across diverse input conditions. For evaluation, generic visual similarity metrics do not fully align with human preferences for photo-to-SVG abstraction, and generic aesthetic scorers face domain shift and category-dependent biases on SVGs. To address these limitations, we introduce SVG-Scope, a 3,497-sample benchmark covering clean reconstruction, restoration under 12 types of composabl...</details>|-|Rui Zhang et al.|[2612.16386](https://arxiv.org/abs/2612.16386)|null|
 |**2026-12-10**|<details><summary>When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models</summary><br>Scalar reward models (RMs) compress cues, such as correctness and style, into a single score. When these cues conflict, style can override correctness, causing an incorrect but polished response to outrank a correct one. Existing post-hoc corrections often require identifying and suppressing bias-related signals, potentially disrupting useful preference information. We instead use verifiable correctness supervision to strengthen correctness without explicitly targeting individual bias features....</details>|AAAI 2027|Changhee Cho et al.|[2612.16238](https://arxiv.org/abs/2612.16238)|null|
 |**2026-12-09**|<details><summary>The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery</summary><br>On-the-fly category discovery (OCD) aims to recognize known categories and discover novel ones from an unlabeled data stream, using only labeled known-class data for training. Existing methods typically rely on compact hash codes as online category identities. We systematically diagnose this design through two dedicated measures, intra-class inconsistency and per-dimension discriminative information, revealing that hash codes are unstable within categories and insufficiently discriminative acros...</details>|AAAI|Yilun Ai et al.|[2612.15742](https://arxiv.org/abs/2612.15742)|**[link](https://github.com/qiancunayllen/CRAFT)**|

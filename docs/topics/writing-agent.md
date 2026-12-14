@@ -2,15 +2,16 @@
 
 > The primary axis: LLM agents that write and revise across multiple turns rather than generating once. Z1 in the FEAK-TC introduction.
 
-546 papers, newest first. Generated on **2026-12-13** (UTC).
+547 papers, newest first. Generated on **2026-12-14** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (262)](#2026) · [2025 (150)](#2025) · [2024 (134)](#2024)
+Browse by year: [2026 (263)](#2026) · [2025 (150)](#2025) · [2024 (134)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-11**|<details><summary>No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines</summary><br>A chest CT report documents the examination and guides patient care, so it must state accurately which abnormalities are present, where they lie, and how large they are. Yet 3D CT report generation benchmarks mostly score findings alone and rarely include reference points showing how strong a model really is. We address both gaps by scoring location and size alongside findings and comparing every model with a floor and a bar. A wrong-patient report sets the floor, showing what a report scores wi...</details>|-|Maulik Chevli et al.|[2612.18892](https://arxiv.org/abs/2612.18892)|**[link](https://github.com/maulikchevli/rrg-metrics-baseline)**|
 |**2026-12-10**|<details><summary>Stepwise Semantic Uncertainty in Long-Form Language Generation</summary><br>Semantic uncertainty of large language models (LLMs), i.e., their lack of confidence in the meaning of the generated output, is a well-established indicator of the reliability of short responses. However, in long-form generation, a single response-level estimate cannot distinguish reliable from unreliable units of meaning. Thus, we propose to represent and quantify the semantic uncertainty stepwise, i.e., induced by the next-token distribution at each step during generation, without additional p...</details>|-|Laetitia S. Frost et al.|[2612.16743](https://arxiv.org/abs/2612.16743)|null|
 |**2026-12-09**|<details><summary>Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification</summary><br>As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scienti...</details>|-|Manuela Bergau et al.|[2612.14537](https://arxiv.org/abs/2612.14537)|null|
 |**2026-12-08**|<details><summary>The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes</summary><br>This project aims to understand the underlying process by which humans and Large Language Models (LLMs) undertake complex creative writing tasks. Using a series of semi-structured interviews with ten human writers who write a specific story, and an analysis of how four generative AI LLMs `create' the same story, this project seeks to explore similarities and differences in how humans research and produce creative works, and how AI LLMs generate simulacra of creative works, in order to further un...</details>|-|Paul Williams et al.|[2612.13802](https://arxiv.org/abs/2612.13802)|null|

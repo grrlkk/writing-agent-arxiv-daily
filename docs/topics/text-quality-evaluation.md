@@ -2,15 +2,16 @@
 
 > Rubric scoring, LLM-as-a-judge, automated essay scoring, feedback generation — where the FEAK diagnoser sits (Z2).
 
-734 papers, newest first. Generated on **2026-12-13** (UTC).
+735 papers, newest first. Generated on **2026-12-14** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (522)](#2026) · [2025 (113)](#2025) · [2024 (99)](#2024)
+Browse by year: [2026 (523)](#2026) · [2025 (113)](#2025) · [2024 (99)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-10**|<details><summary>Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals</summary><br>Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of proposed architectures and conditioning strategies...</details>|-|Francesco Ardan Dal Rí et al.|[2612.17671](https://arxiv.org/abs/2612.17671)|null|
 |**2026-12-10**|<details><summary>LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11</summary><br>Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK). A systematic search of published and unpublished studies from January 202...</details>|-|Hongli Li et al.|[2612.17029](https://arxiv.org/abs/2612.17029)|null|
 |**2026-12-10**|<details><summary>When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation</summary><br>In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production multi-document audit agent and its post-training stack, where initial conclusions reversed once the evaluation instrument was audited. (1) Scoring-criterion artifacts: relaxing strictness from L0 to L3 on 213 tool-calling items raises base-model hits from 127 to 168 (+32.3%), aga...</details>|-|Jiawei Xin et al.|[2612.16742](https://arxiv.org/abs/2612.16742)|null|
 |**2026-12-10**|<details><summary>Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring</summary><br>Interpretability is of paramount importance when it comes to models deployed for free-text scoring in educational contexts. Previous research has used LLMs as feature extractors to generate rubric-based feature representations that are later used for training more transparent models. This approach, however, lacks the connection between the LLM-generated feature and the student text, and heavily relies on how the evaluation rubric is constructed. We address both issues by making two major contrib...</details>|-|Daniel Mora et al.|[2612.16506](https://arxiv.org/abs/2612.16506)|null|
