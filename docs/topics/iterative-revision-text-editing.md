@@ -2,15 +2,16 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-213 papers, newest first. Generated on **2026-12-14** (UTC).
+214 papers, newest first. Generated on **2026-12-15** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (130)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
+Browse by year: [2026 (131)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-14**|<details><summary>RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding</summary><br>Background and Objectives. Clinical coding workflows can repeatedly omit procedures or lose diagnostic evidence. RSI-ICD traces these errors and automatically revises the multi-agent program that assigns International Classification of Diseases (ICD) codes. Methods. A review agent checks disputed codes against the clinical record and ICD catalog. A teacher revises prompts and program logic. A verifier compares each frozen revision with its parent on the same records and logs when to reuse an edi...</details>|-|Aonan Su et al.|[2612.21618](https://arxiv.org/abs/2612.21618)|null|
 |**2026-12-08**|<details><summary>Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</summary><br>We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We identify this as a vertical exposure bias and addres...</details>|-|Ayoub Hammal et al.|[2612.13892](https://arxiv.org/abs/2612.13892)|null|
 |**2026-12-08**|<details><summary>Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory</summary><br>Modern linear sequence models store and overwrite key-value associations in a fixed-size matrix memory via delta-rule writes. Tying erasure to writing through one coupled gate creates a retention barrier: repeatedly editing one set of facts erases untouched facts, even when every edit is reverted so the final dictionary matches the initial one. Although a matrix memory has area equal to its key times value dimension, we prove that coupled delta updates with arbitrary unit keys cap reliably retri...</details>|-|Zhecheng Hu et al.|[2612.13272](https://arxiv.org/abs/2612.13272)|null|
 |**2026-12-07**|<details><summary>Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions</summary><br>Large language models can generate individualized feedback on essays, but simple prompting often yields overwhelming, unprioritized advice that students struggle to act on, thereby limiting the feedback's impact. Acknowledging that students have limited bandwidth for extensive revisions, we propose a multi-step generation approach that produces high-impact feedback by ``reverse-engineering'' targeted essay revisions: Rather than generating feedback directly, our approach first performs a structu...</details>|EACL 2027|Maja Stahl et al.|[2612.11256](https://arxiv.org/abs/2612.11256)|null|

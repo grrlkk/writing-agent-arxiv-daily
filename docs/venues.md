@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-14** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-15** (UTC).
 Back to the [main page](../README.md).
 
-1102 of 4194 papers carry venue evidence.
+1107 of 4238 papers carry venue evidence.
 
-## Top-tier venues (751)
+## Top-tier venues (755)
 
 ### EMNLP (227)
 
@@ -464,11 +464,15 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### AAAI (81)
+### AAAI (85)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-13**|JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures|AAAI 2027|Reward & Value Models|[2612.21055](https://arxiv.org/abs/2612.21055)|
+|**2026-12-12**|Understanding Complementarity Among Process Reward Models|AAAI 2027|Reward & Value Models|[2612.19505](https://arxiv.org/abs/2612.19505)|
+|**2026-12-12**|From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials|AAAI 2027|Reward & Value Models, Text Quality Evaluation|[2612.20010](https://arxiv.org/abs/2612.20010)|
 |**2026-12-11**|RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning|AAAI 2027|Reward & Value Models, Search & Control for Generation|[2612.17986](https://arxiv.org/abs/2612.17986)|
+|**2026-12-11**|When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization|AAAI 2027|Reward & Value Models|[2612.19334](https://arxiv.org/abs/2612.19334)|
 |**2026-12-10**|When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models|AAAI 2027|Reward & Value Models, Synthetic Preference Data|[2612.16238](https://arxiv.org/abs/2612.16238)|
 |**2026-12-10**|HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering|AAAI 2027|Reward & Value Models|[2612.16573](https://arxiv.org/abs/2612.16573)|
 |**2026-12-09**|What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection|AAAI 2027|Reward & Value Models|[2612.14875](https://arxiv.org/abs/2612.14875)|
@@ -1116,13 +1120,14 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (151)
+## Workshops (152)
 
-### NeurIPS (53)
+### NeurIPS (54)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
 |**2026-12-11**|Active Preference Learning Under Deployment Shift and Ties|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.18466](https://arxiv.org/abs/2612.18466)|
+|**2026-12-11**|Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures|NeurIPS 2026 (workshop)|Self-Refine & Self-Correction|[2612.19200](https://arxiv.org/abs/2612.19200)|
 |**2026-12-03**|TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models|NeurIPS 2026 (workshop)|Iterative Revision & Text Editing|[2612.04835](https://arxiv.org/abs/2612.04835)|
 |**2026-12-01**|From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.00941](https://arxiv.org/abs/2612.00941)|
 |**2026-12-01**|Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.02844](https://arxiv.org/abs/2612.02844)|
