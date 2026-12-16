@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-15** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-16** (UTC).
 Back to the [main page](../README.md).
 
-1107 of 4238 papers carry venue evidence.
+1111 of 4260 papers carry venue evidence.
 
-## Top-tier venues (755)
+## Top-tier venues (758)
 
 ### EMNLP (227)
 
@@ -363,10 +363,12 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (96)
+### NeurIPS (98)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-15**|From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation|NeurIPS 2026|Reward & Value Models|[2612.24442](https://arxiv.org/abs/2612.24442)|
+|**2026-12-14**|PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents|NeurIPS 2026|Reward & Value Models|[2612.23406](https://arxiv.org/abs/2612.23406)|
 |**2026-12-09**|Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing|NeurIPS 2026|Text Quality Evaluation|[2612.14282](https://arxiv.org/abs/2612.14282)|
 |**2026-12-02**|PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation|NeurIPS 2026|Reward & Value Models|[2612.04051](https://arxiv.org/abs/2612.04051)|
 |**2026-12-01**|Can VLMs Reason When to Stop for Human Safety?|NeurIPS 2026|Search & Control for Generation|[2612.00917](https://arxiv.org/abs/2612.00917)|
@@ -464,10 +466,11 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### AAAI (85)
+### AAAI (86)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-14**|Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling|AAAI|Semantic Drift & Faithfulness|[2612.23275](https://arxiv.org/abs/2612.23275)|
 |**2026-12-13**|JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures|AAAI 2027|Reward & Value Models|[2612.21055](https://arxiv.org/abs/2612.21055)|
 |**2026-12-12**|Understanding Complementarity Among Process Reward Models|AAAI 2027|Reward & Value Models|[2612.19505](https://arxiv.org/abs/2612.19505)|
 |**2026-12-12**|From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials|AAAI 2027|Reward & Value Models, Text Quality Evaluation|[2612.20010](https://arxiv.org/abs/2612.20010)|
@@ -1120,7 +1123,7 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (152)
+## Workshops (153)
 
 ### NeurIPS (54)
 
@@ -1227,10 +1230,11 @@ Back to the [main page](../README.md).
 |**2024-11-12**|Entropy Controllable Direct Preference Optimization|ICML 2025 (workshop)|Reward & Value Models|[2411.07595](https://arxiv.org/abs/2411.07595)|
 |**2024-07-01**|Self-Cognition in Large Language Models: An Exploratory Study|ICML 2024 (workshop)|Writing Agent|[2407.01505](https://arxiv.org/abs/2407.01505)|
 
-### AAAI (14)
+### AAAI (15)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-15**|Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move|AAAI (workshop)|Semantic Drift & Faithfulness|[2612.23682](https://arxiv.org/abs/2612.23682)|
 |**2026-12-08**|JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder|AAAI (workshop)|Writing Agent|[2612.13132](https://arxiv.org/abs/2612.13132)|
 |**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|
 |**2026-12-03**|Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks|AAAI (workshop)|Text Quality Evaluation|[2612.05682](https://arxiv.org/abs/2612.05682)|

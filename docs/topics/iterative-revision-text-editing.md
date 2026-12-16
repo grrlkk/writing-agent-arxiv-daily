@@ -2,15 +2,16 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-214 papers, newest first. Generated on **2026-12-15** (UTC).
+215 papers, newest first. Generated on **2026-12-16** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (131)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
+Browse by year: [2026 (132)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-15**|<details><summary>On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation</summary><br>Background: Translating medical lecture slides requires preserving meaning and layout. Cloud services raise concerns about external data transfer. We evaluated an on-premises pipeline for producing editable English drafts. Methods: Six Japanese medical lecture decks (298 slides) were translated using DeepL and a local pipeline combining a large language model, a course-specific glossary and rule-based layout repair. Human translations were available for five decks. Gemini and GPT were evaluated...</details>|-|Feng Han et al.|[2612.23587](https://arxiv.org/abs/2612.23587)|null|
 |**2026-12-14**|<details><summary>RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding</summary><br>Background and Objectives. Clinical coding workflows can repeatedly omit procedures or lose diagnostic evidence. RSI-ICD traces these errors and automatically revises the multi-agent program that assigns International Classification of Diseases (ICD) codes. Methods. A review agent checks disputed codes against the clinical record and ICD catalog. A teacher revises prompts and program logic. A verifier compares each frozen revision with its parent on the same records and logs when to reuse an edi...</details>|-|Aonan Su et al.|[2612.21618](https://arxiv.org/abs/2612.21618)|null|
 |**2026-12-08**|<details><summary>Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</summary><br>We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We identify this as a vertical exposure bias and addres...</details>|-|Ayoub Hammal et al.|[2612.13892](https://arxiv.org/abs/2612.13892)|null|
 |**2026-12-08**|<details><summary>Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory</summary><br>Modern linear sequence models store and overwrite key-value associations in a fixed-size matrix memory via delta-rule writes. Tying erasure to writing through one coupled gate creates a retention barrier: repeatedly editing one set of facts erases untouched facts, even when every edit is reverted so the final dictionary matches the initial one. Although a matrix memory has area equal to its key times value dimension, we prove that coupled delta updates with arbitrary unit keys cap reliably retri...</details>|-|Zhecheng Hu et al.|[2612.13272](https://arxiv.org/abs/2612.13272)|null|
