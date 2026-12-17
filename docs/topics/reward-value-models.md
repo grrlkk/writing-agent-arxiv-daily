@@ -2,7 +2,7 @@
 
 > Preference learning, Bradley-Terry reward models, process/step-level supervision, reward hacking — the family the TVM belongs to (B2).
 
-1039 papers, newest first. Generated on **2026-12-16** (UTC).
+1039 papers, newest first. Generated on **2026-12-17** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (796)](#2026) · [2025 (115)](#2025) · [2024 (128)](#2024)

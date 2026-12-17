@@ -2,7 +2,7 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-215 papers, newest first. Generated on **2026-12-16** (UTC).
+215 papers, newest first. Generated on **2026-12-17** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (132)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
