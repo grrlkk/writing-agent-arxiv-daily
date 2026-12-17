@@ -2,15 +2,16 @@
 
 > Detecting that a revision path has wandered off the original intent — the global drift / rollback signal (B3).
 
-279 papers, newest first. Generated on **2026-12-17** (UTC).
+280 papers, newest first. Generated on **2026-12-17** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (167)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
+Browse by year: [2026 (168)](#2026) · [2025 (78)](#2025) · [2024 (34)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-16**|<details><summary>From Macro to Micro: Intent-Aware Micro-Assessment Generation</summary><br>Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable dimensions: intent preservation, conceptual coverage, atomicity, redundancy, and semantic drift. These signals gov...</details>|-|Aashish Pandey et al.|[2612.26970](https://arxiv.org/abs/2612.26970)|null|
 |**2026-12-15**|<details><summary>Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move</summary><br>Hundreds of millions of people type their own languages in Latin script, mixing in English as they go. We ask what this does to retrieval-augmented generation, and find a failure that the faithfulness half of the standard monitoring stack barely registers on the answers it checks. On a 421-query testbed in Tamil, Telugu and Hindi whose romanized forms are fully human-validated, romanizing a query costs more than asking it in a different language altogether: against the strongest retriever tested...</details>|AAAI (workshop)|Srinivasa Sai Chava|[2612.23682](https://arxiv.org/abs/2612.23682)|null|
 |**2026-12-14**|<details><summary>Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling</summary><br>For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LLM judge scores better often lose more meaning. Va...</details>|AAAI|Eric Rudolph et al.|[2612.23275](https://arxiv.org/abs/2612.23275)|**[link](https://github.com/th-nuernberg/meaning-first-simplification)**|
 |**2026-12-12**|<details><summary>On Measuring Alignment and Pluralism in Large Language Models</summary><br>Large language models (LLMs) often produce similar responses to the same prompt. However, this similarity may reflect shared understanding, or it may result from repeated memorized patterns. We study this distinction through pluralistic alignment: the ability of models to provide different but equally appropriate responses that preserve the intent of a prompt. We introduce three complementary metrics: Purity, which measures semantic agreement across models; Discoverable Memorization Score (DMS),...</details>|-|Uma Gayatri Kothuri et al.|[2612.20197](https://arxiv.org/abs/2612.20197)|null|

@@ -12,9 +12,9 @@ Workshop, Findings, and demo tracks are listed apart from main-track papers, and
 "submitted to X" is never counted as X. Generated on **2026-12-17** (UTC).
 Back to the [main page](../README.md).
 
-1111 of 4260 papers carry venue evidence.
+1113 of 4273 papers carry venue evidence.
 
-## Top-tier venues (758)
+## Top-tier venues (760)
 
 ### EMNLP (227)
 
@@ -466,10 +466,12 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### AAAI (86)
+### AAAI (88)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-16**|TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models|AAAI 2027|Iterative Revision & Text Editing|[2612.26137](https://arxiv.org/abs/2612.26137)|
+|**2026-12-16**|Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL|AAAI 2027|Reward & Value Models|[2612.26113](https://arxiv.org/abs/2612.26113)|
 |**2026-12-14**|Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling|AAAI|Semantic Drift & Faithfulness|[2612.23275](https://arxiv.org/abs/2612.23275)|
 |**2026-12-13**|JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures|AAAI 2027|Reward & Value Models|[2612.21055](https://arxiv.org/abs/2612.21055)|
 |**2026-12-12**|Understanding Complementarity Among Process Reward Models|AAAI 2027|Reward & Value Models|[2612.19505](https://arxiv.org/abs/2612.19505)|

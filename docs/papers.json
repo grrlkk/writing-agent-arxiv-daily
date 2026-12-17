@@ -1,25 +1,25 @@
 {
  "meta": {
   "topics": {
-   "Iterative Revision & Text Editing": 215,
+   "Iterative Revision & Text Editing": 219,
    "Korean Writing & NLP": 74,
-   "Multilingual & Cross-Lingual Agents": 537,
-   "Reward & Value Models": 1039,
+   "Multilingual & Cross-Lingual Agents": 538,
+   "Reward & Value Models": 1042,
    "Search & Control for Generation": 305,
-   "Self-Refine & Self-Correction": 385,
-   "Semantic Drift & Faithfulness": 279,
+   "Self-Refine & Self-Correction": 387,
+   "Semantic Drift & Faithfulness": 280,
    "Synthetic Preference Data": 476,
-   "Text Quality Evaluation": 748,
+   "Text Quality Evaluation": 750,
    "Writing Agent": 547
   },
   "updated": "2026-12-17",
   "venue_tiers": {
    "demo": 12,
    "findings": 108,
-   "none": 3149,
+   "none": 3160,
    "other": 39,
    "strong": 41,
-   "top": 758,
+   "top": 760,
    "workshop": 153
   }
  },
@@ -8787,6 +8787,154 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.23587v1"
+   },
+   "2612.25654": {
+    "abs_url": "https://arxiv.org/abs/2612.25654",
+    "authors": [
+     "Qunbo Zhou"
+    ],
+    "code_url": "https://github.com/bobzhou-source/vizsla-rna",
+    "comment": "22 pages, 6 figures, 5 tables. Code and pretrained weights: https://github.com/bobzhou-source/vizsla-rna",
+    "first_seen": "2026-12-17",
+    "id": "2612.25654",
+    "journal_ref": "",
+    "matched": [
+     "iterative refinement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.25654v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "RNA foundation models predict secondary structure accurately within familiar families but often generalize poorly to new ones. Here, we show that a decoder can recover transferable folding patterns from these models without updating their weights. Our method, Vizsla, combines intermediate layers of frozen RNA foundation models with thermodynamic pairing probabilities to predict a two-dimensional map of base pairs. Vizsla encodes the sequence once, then revises the map by preserving confident stems and reconsidering competing pairs. Training on incomplete reference structures teaches the decoder to add missing pairs but gives it no examples of incorrect pairs to remove. We therefore train it for one additional epoch on its own partial predictions, with three teachers providing feedback on each candidate pair. On 18,718 RNAs from held-out families in CHANRG, increasing refinement from one to eight rounds lowers F1 under supervised training alone but raises it after on-policy distillation in all three variants. On RNAs of at least 280 nucleotides, replacing the baseline decoder on frozen RiboLoop with Vizsla reduces the false positive rate for pseudoknots by a factor of 28. Combining three open-weight encoders with 1.66 million trainable parameters, Vizsla-Open improves equal-stratum F1 by 17.2 points over RiNALMo-651M and 7.4 over structRFM. In leave-one-family-out tests on ArchiveII, Vizsla outperforms Loop-148M on all nine matched families without distillation, gaining 13.3 macro F1 points.",
+    "tier": "none",
+    "title": "Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.25654v1"
+   },
+   "2612.26137": {
+    "abs_url": "https://arxiv.org/abs/2612.26137",
+    "authors": [
+     "Dongjin Lee",
+     "Che Hyun Lee",
+     "Sungroh Yoon"
+    ],
+    "code_url": "",
+    "comment": "Accepted at AAAI 2027. Extended version with appendices. 16 pages, 10 figures",
+    "first_seen": "2026-12-17",
+    "id": "2612.26137",
+    "journal_ref": "",
+    "matched": [
+     "iterative editing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26137v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
+    "tier": "top",
+    "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+    "track": "main",
+    "updated": "2026-12-16",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted at AAAI 2027. Extended version with appendices. 16 pages, 10 figures",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.26137v1"
+   },
+   "2612.26389": {
+    "abs_url": "https://arxiv.org/abs/2612.26389",
+    "authors": [
+     "Zhiwei Dong",
+     "Hengji Li",
+     "Liangyu Chen",
+     "Qirui Wang",
+     "Yuanqi Li",
+     "Xiang Li",
+     "Jie Guo",
+     "Wenping Wang",
+     "Yanwen Guo"
+    ],
+    "code_url": "",
+    "comment": "Includes supplementary material",
+    "first_seen": "2026-12-17",
+    "id": "2612.26389",
+    "journal_ref": "",
+    "matched": [
+     "iterative refinement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26389v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Reconstructing geometrically accurate and topologically consistent boundary representations (B-reps) from meshes remains a key challenge in CAD reverse engineering. Local geometric cues alone are often insufficient to reliably distinguish smoothly connected surface instances, leading to erroneous merging or over-segmentation. Moreover, prior segment-and-fit pipelines lack a feedback-based error correction mechanism, allowing early partitioning errors to propagate through the reconstruction pipeline and compromise reconstruction quality. To address these challenges, we propose BrepRevise, an agentic mesh-to-B-rep reconstruction framework that directly refines surface instance assignments on native meshes. A multimodal agent integrates geometric information with multiview visual observations to autonomously generate point prompts and invoke a segmentation tool for iterative refinement. To assess the global impact of local refinements, we introduce a novel 3D execution feedback mechanism that compares the complete current and candidate 3D partitions, guiding the agent's partition update and termination decisions. Furthermore, we construct a dataset of multi-round tool-interaction trajectories for supervised fine-tuning (SFT) and subsequently optimize the agent's point-prompting policy via group relative policy optimization (GRPO) with 3D execution rewards. Extensive experiments demonstrate that BrepRevise outperforms state-of-the-art methods in both surface instance segmentation accuracy and B-rep reconstruction quality.",
+    "tier": "none",
+    "title": "BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26389v1"
+   },
+   "2612.27116": {
+    "abs_url": "https://arxiv.org/abs/2612.27116",
+    "authors": [
+     "Yupeng Qiu",
+     "Han Fang",
+     "Ee-Chien Chang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-17",
+    "id": "2612.27116",
+    "journal_ref": "",
+    "matched": [
+     "text editing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27116v1",
+    "primary_category": "cs.CR",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To address these challenges, we propose PathMark, a multi-bit watermarking framework that combines structured encoding with two-stage list decoding. During encoding, it maps overlapping groups of message bits to successive transitions along a finite-state path, enabling cross-bit signal sharing. During decoding, PathMark first exploits this structure to efficiently shortlist complete candidate messages from noisy aggregated observations, avoiding exhaustive search. It then reranks each candidate using a pair-level objective that measures how reliably adjacent token pairs support it, limiting the influence of editing noise. Theoretically, we prove that PathMark preserves the original LLM sequence distribution. Empirically, it improves the complete message recovery rate after paraphrasing by 37.20 percentage points over the strongest of 16 baselines.",
+    "tier": "none",
+    "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.27116v1"
    }
   },
   "Korean Writing & NLP": {
@@ -33931,7 +34079,7 @@
     "matched": [
      "multilingual"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.04613v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04613v2",
     "primary_category": "cs.SE",
     "published": "2026-12-02",
     "s2": {
@@ -33945,12 +34093,12 @@
     "tier": "workshop",
     "title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
     "track": "workshop",
-    "updated": "2026-12-02",
+    "updated": "2026-12-16",
     "venue": "AAAI",
     "venue_evidence": "Accepted at the AAAI-27 Workshop on Agentic Software Engineering (AgenticSE). OpenReview: https://openreview.net/forum?id=uNKSiXRkfO. 13 pages, 1 figure, 17 tab",
     "venue_source": "comment",
     "venue_year": "",
-    "version": "2612.04613v1"
+    "version": "2612.04613v2"
    },
    "2612.04691": {
     "abs_url": "https://arxiv.org/abs/2612.04691",
@@ -35051,7 +35199,7 @@
     "abs_url": "https://arxiv.org/abs/2612.23859",
     "authors": [
      "Chenghao Sun",
-     "Cheng Fu",
+     "Yingcheng Shi",
      "Yongbin Li",
      "Xinmin Liu",
      "Yihong Dong",
@@ -35070,7 +35218,7 @@
     "matched": [
      "multilingual"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.23859v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23859v2",
     "primary_category": "cs.AI",
     "published": "2026-12-15",
     "s2": {
@@ -35084,12 +35232,55 @@
     "tier": "none",
     "title": "Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries",
     "track": "",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.23859v1"
+    "version": "2612.23859v2"
+   },
+   "2612.26010": {
+    "abs_url": "https://arxiv.org/abs/2612.26010",
+    "authors": [
+     "Ruichao Mao",
+     "Teng Guo",
+     "Zhihao Liao",
+     "Hanxiu Chen",
+     "Zhou Fang",
+     "Hao Wang",
+     "Binghui Dong",
+     "Kui Liu",
+     "Zhubin Gu",
+     "Xingmin Zhu"
+    ],
+    "code_url": "",
+    "comment": "18 pages (8 pages main text, 10 pages references and appendices), 5 figures, 15 tables",
+    "first_seen": "2026-12-17",
+    "id": "2612.26010",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26010v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $κ=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.",
+    "tier": "none",
+    "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26010v1"
    }
   },
   "Reward & Value Models": {
@@ -77695,6 +77886,119 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.24607v1"
+   },
+   "2612.25436": {
+    "abs_url": "https://arxiv.org/abs/2612.25436",
+    "authors": [
+     "Woogyeol Jin",
+     "Juyong Lee",
+     "Zhiyuan He",
+     "Yuqing Yang",
+     "Kimin Lee"
+    ],
+    "code_url": "",
+    "comment": "25 pages, 10 figures, 16 tables",
+    "first_seen": "2026-12-17",
+    "id": "2612.25436",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "process reward model",
+     "step-level reward"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.25436v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). In this work, we show that process rewards are more effective for RL when labeled in hindsight by observing the full trajectory, including how it unfolds after the current step. However, prior PRM approaches observe only part of the trajectory or read it in the reverse direction, creating a mismatch between how the trajectory is observed when assigning labels and how the PRM reads it, which makes it hard to leverage such labels effectively. To address this, we propose the Hindsight Process Reward Model (HPRM), which resolves this mismatch efficiently by letting the scoring token at each step read the entire trajectory as the labeler does within a single forward pass via a modified attention mask. Across various agentic domains and model backbones, HPRM improves label prediction over other PRM approaches, provides a more effective reward signal for RL, and is more robust to reward overoptimization.",
+    "tier": "none",
+    "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+    "track": "",
+    "updated": "2026-12-15",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.25436v1"
+   },
+   "2612.26113": {
+    "abs_url": "https://arxiv.org/abs/2612.26113",
+    "authors": [
+     "Lirong Zhou",
+     "Qin-Wen Luo",
+     "Yi-Chen Chen",
+     "Sheng-Jun Huang"
+    ],
+    "code_url": "",
+    "comment": "Accepted to AAAI 2027",
+    "first_seen": "2026-12-17",
+    "id": "2612.26113",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26113v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Offline preference-based reinforcement learning (PbRL) learns reward functions from offline datasets and limited preference annotations, avoiding manual reward design and additional environment interaction. Existing offline PbRL methods typically decouple preference querying from policy optimization, focusing on reward modeling and offline policy learning given a fixed preference dataset. However, the coverage of the preference set fundamentally constrains the attainable policy performance, while a static set may fail to match the evolving supervision needs of the learned policy. To address these two challenges, we introduce an active learning perspective that formulates offline PbRL as a closed-loop learning process and propose Training-Aware Active Preference Querying (APQ). APQ distributes a fixed query budget across multiple rounds, allowing preference querying to adapt to the changing needs of policy training. At each round, APQ selects preference comparisons by jointly considering Preference Coverage and Behavior-Support Mismatch. Preference Coverage promotes representative supervision in undercovered regions of the offline dataset, whereas Behavior-Support Mismatch provides informative comparisons for regions where actions favored by the current policy receive insufficient support from the behavior data. A controlled GridWorld study demonstrates the complementary effects of the two criteria. Experiments on D4RL and Meta-World show that APQ improves query efficiency and downstream policy performance over existing offline PbRL methods.",
+    "tier": "top",
+    "title": "Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL",
+    "track": "main",
+    "updated": "2026-12-16",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted to AAAI 2027",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.26113v1"
+   },
+   "2612.26688": {
+    "abs_url": "https://arxiv.org/abs/2612.26688",
+    "authors": [
+     "Juseong Lee",
+     "Woongvi Park",
+     "Hwaran Lee"
+    ],
+    "code_url": "",
+    "comment": "42 pages, 20 figures",
+    "first_seen": "2026-12-17",
+    "id": "2612.26688",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26688v1",
+    "primary_category": "cs.SD",
+    "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Existing audio-text evaluation metrics tend to emphasize what sounds occur, while insufficiently assessing how they sound and how they relate over time. We introduce Audio-Compass, a 30B reference-free audio judge that produces overall and component-wise scores for sound events, sources, acoustic attributes, and temporal relations, along with structured rationales of matched, missing, and incorrect information. To train Audio-Compass, we construct Compass-105k with 105k fine-grained caption evaluations over 17.5k audio clips. Our perception-reasoning cascade consolidates descriptions from selected audio-language models into high-quality synthetic references, against which GPT-5-mini evaluates candidate captions to generate scores and explanations as training targets. Fine-tuned on this supervision, Audio-Compass evaluates audio-text alignment directly without references at inference time. We evaluate Audio-Compass across BRACE, RELATE, PAM, and our newly introduced Compass-Hallucination benchmark for component-wise error detection. Audio-Compass achieves the highest pairwise accuracies for acoustic attributes (81.25%), temporal relations (79.93%), and macro-average accuracy (87.27%) on Compass-Hallucination among the reference-free evaluation methods. Experiments with continuous scoring heads demonstrate that our supervision supports competitive component-wise evaluation without autoregressive decoding, providing a promising foundation for fine-grained reward modeling. By making previously overlooked semantic errors both identifiable and consequential, Audio-Compass enables more comprehensive and interpretable audio-text evaluation.",
+    "tier": "none",
+    "title": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
+    "track": "",
+    "updated": "2026-12-15",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26688v1"
    }
   },
   "Search & Control for Generation": {
@@ -80160,7 +80464,7 @@
     "comment": "Accepted to Transactions of the ACL (TACL), 2025. 15 pages, 6 figures, 3 tables",
     "first_seen": "2026-09-22",
     "id": "2510.11372",
-    "journal_ref": "",
+    "journal_ref": "Transactions of the Association for Computational Linguistics 13 (2025) 1459-1473",
     "matched": [
      "stopping criterion"
     ],
@@ -80182,8 +80486,8 @@
     "track": "main",
     "updated": "2025-10-13",
     "venue": "TACL",
-    "venue_evidence": "Accepted to Transactions of the ACL (TACL), 2025. 15 pages, 6 figures, 3 tables",
-    "venue_source": "comment",
+    "venue_evidence": "Transactions of the Association for Computational Linguistics 13 (2025) 1459-1473",
+    "venue_source": "journal_ref",
     "venue_year": "2025",
     "version": "2510.11372v1"
    },
@@ -89882,7 +90186,7 @@
     "matched": [
      "inference-time scaling"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.21644v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.21644v3",
     "primary_category": "cs.CL",
     "published": "2026-12-14",
     "s2": {
@@ -89894,16 +90198,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "Early work on looped Transformers explored how to reduce model size without sacrificing computational depth. These models apply the same block of layers repeatedly, with the output of one pass serving as the input to the next. Because the number of passes can vary after training, this design also offers a way to scale computation at inference time. Yet a model that matches the performance of a larger network at one depth may gain little from additional passes. This paper reviews how the design and training of looped Transformers influence their ability to benefit from greater depth. Across language, vision, multimodal reasoning, and embodied control, we examine two complementary uses of recurrent computation. Successive passes can extend a chain of dependent operations or refine a provisional solution. We discuss how to establish whether either capability generalizes beyond the depths encountered in training and how to assess the benefits of additional computation over a complete task. We conclude with open questions about learning reusable operations and allocating computation between training and inference.",
+    "summary": "Looped Transformers decouple computational depth from parameter count by repeatedly applying the same block of layers. Early work on machine translation used this flexibility to reduce model size and allocate computation adaptively across tokens. Recent studies of inference-time scaling have explored whether additional passes enable a trained model to solve more complex problems. This paper examines how architecture and training shape the use of intermediate results in language modeling, computer vision, multimodal reasoning, and embodied control. When a model composes a sequence of operations, an intermediate result may be essential to the next step yet reveal little about the final answer. During iterative refinement, by contrast, each pass updates an estimate of the final output. This distinction helps explain why supervising intermediate predictions can aid refinement but hinder generalization to longer chains of operations. When a task involves both processes, gains in accuracy from additional passes may reflect refinement alone. A key challenge in evaluating inference-time scaling is to determine whether the model can also execute longer sequences of operations than those seen during training.",
     "tier": "none",
     "title": "Looped Transformers: From Parameter Efficiency to Inference-Time Scaling",
     "track": "",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.21644v2"
+    "version": "2612.21644v3"
    },
    "2612.23323": {
     "abs_url": "https://arxiv.org/abs/2612.23323",
@@ -103735,7 +104039,7 @@
     "primary_category": "cs.NI",
     "published": "2026-11-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
      "year": 2026
@@ -103775,10 +104079,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "accepted",
     "summary": "LLM critics increasingly steer iterative search in agentic AutoML, prompt optimization, and self-refinement--evaluated for whether they help, but rarely for whether they can hurt. We isolate the critic's marginal effect through a four-arm audit and characterize the loop's tolerance through controlled fault injection. We show a naive 8B critic drives search below the no-critic random-search floor on 7 of 8 tabular datasets, losing up to 0.245 AUC in the worst case; the magnitude varies strongly with dataset, frontier, and budget. When: stronger critics attenuate the loss on the evaluated suite, without establishing a universal capability threshold. Why: controlled fault injection shows that non-directional errors are nearly costless under best-so-far search, whereas directional errors consume finite search opportunities; an idealized effective-sample calculation yields a necessary condition, $q(m-1) > β$, not a deployment certificate. How: a simple observable validation gate and a learned detector can reduce realized loss, but neither is guaranteed to preserve the full-budget no-critic baseline. We will release CRITFAULT, to our knowledge the first benchmark for detecting harmful critic feedback in AutoML. A critic is not a free addition: audit before trusting, and gate when capability or verification is insufficient.",
@@ -103813,10 +104117,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Large language models have made substantial progress in mathematical reasoning, yet in complex multi-step reasoning, an error at any step may propagate along an incorrect path, and the resulting solution may omit necessary branches. Existing natural-language reflection methods often struggle to locate critical errors precisely, while outcome verification typically checks only whether the available candidate answers satisfy the problem conditions and can therefore overlook necessary branches. To address these limitations, we propose Agent-Guided Process Verification (AGPV) for mathematical self-correction. AGPV decomposes the current solution into an ordered sequence of key claims, verifies them individually while invoking a shared mathematical toolbox when needed, and stops upon detecting the first error. A summarization agent converts the failure evidence into a diagnosis that guides a correction agent to re-derive the subsequent solution from that point; AGPV then adapts the next verification iteration to the revised solution. AGPV also verifies solution completeness. We further prove that AGPV guarantees solution correctness and completeness when key claims provide sufficient coverage and local verification is reliable, provided that all key claims pass verification. The implementation compresses long working contexts and reuses successful tool results within each problem. We evaluate AGPV on five challenging mathematical reasoning datasets with four models from DeepSeek, Qwen, and GPT. AGPV achieves an average accuracy of 63.8%, outperforming the strongest among the representative baselines evaluated (50.3%) by 13.5 percentage points, with higher repair coverage than the programmatic-verification baselines.",
@@ -103854,10 +104158,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "accepted",
     "summary": "Masked diffusion models (MDMs) have emerged as a promising paradigm for language modeling, enabling parallel token generation with competitive performance. Yet standard MDMs suffer from two fundamental limitations: (1) inability to revise tokens, and (2) sparse training signal. We revisit hollow transformers, which address both limitations by predicting each token from its surrounding context, independently of the input at that position. We introduce the Leave-One-Out Transformer (LOOT), a more efficient and expressive architecture that advances hollow transformers through two complementary advances. First, we redesign the merging mechanism to enable frequent interaction between left and right contexts, substantially improving predictive performance over prior hollow transformers. Second, we derive a lower-variance estimator of the MDM NELBO that supervises all tokens and improves validation perplexity. Together, these advances yield a competitive standalone diffusion language model capable of effective self-correction during inference. On LM1B, LOOT matches the strongest dense-supervision MDM baseline in validation perplexity. On OpenWebText, LOOT achieves higher MAUVE and better generation quality-diversity tradeoffs than prior remasking methods, using $8\\times$ fewer forward evaluations and $3.5\\times$ fewer inference FLOPs.",
@@ -105581,6 +105885,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.19200v1",
     "primary_category": "cs.AI",
     "published": "2026-12-11",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstract generalizes the resulting causal chain into a transferable conditional avoidance rule by replacing task-specific identifiers with structural type variables, so that a single failure can inform structurally similar tasks in other domains. Integrate continually maintains the resulting rule set through importance weighting, accumulating each rule's measured contribution to failure prevention over its application history and pruning low-value rules to guard against both rule bloat and degradation of previously successful strategies. RAI requires no parameter updates: self-improvement from environment feedback happens entirely in-context, through rule injection at planning time rather than weight updates. We position RAI against reflect-only methods such as Reflexion and Self-Refine, experience-accumulation methods such as ExpeL and EvolveR, and training-based methods such as ETO, and argue from the structure of the architecture and from gaps in the failure-analysis literature that step-level causal grounding combined with importance-weighted integration addresses weaknesses that instance-specific reflection and untargeted experience accumulation do not. This paper presents RAI as a proposed architecture and a mechanistic argument for its design. We have not executed a controlled empirical evaluation, and we describe, as future work, the evaluation methodology such a test would require.",
     "tier": "workshop",
@@ -105647,6 +105957,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.21402v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "LLMs4OL@ISWC",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "This paper presents team LaboroAI's participation in the LLMs4OL 2026 Challenge, covering the Flagship task (end-to-end ontology learning from text) and the Reuse task (extending a given seed ontology). Both systems share one deliberately simple design: a single LLM call per document, grounded by few-shot exemplars retrieved from the training pool, followed by deterministic symbolic post-processing. We evaluated a range of more complex alternatives, including decomposing the task into specialist passes, LLM self-critique, and ensembling over model and prompt variants, and none outperformed the simple system on held-out data. Our best submissions achieved test exact graph similarity of 0.6440 on the Flagship task and 0.6989 on the Reuse task. We additionally perform a systematic ablation study across both tasks and analyze the remaining error modes.",
     "tier": "none",
@@ -105721,6 +106039,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.21771v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Agents based on large language models (LLMs) have achieved strong results on long-horizon tasks, and recursive self-improvement goes further: agents refine not only their skills and experience but also the very mechanism that produces these improvements. Existing benchmarks, however, evaluate this ability in fixed environments, leaving a key question open: when the environment changes silently, does recursive self-improvement still move the agent in the right direction? We propose RSI-Drift, a unified framework and benchmark of 165 multi-round tasks across e-commerce, software deployment, and ML pipelines, in which an agent operates a simulated Web platform through its HTTP-style API while maintaining its own skills, notes, and improvement procedure. Every change is adapted from the real change history or documented API behavior of platforms such as Saleor, GitHub, and MLflow and verified to be solvable and discoverable. Running the same agent from a shared checkpoint in a world with the change and in one without it isolates the effect of the change, and a modular design lets environments, changes, and self-improvement strategies be extended independently. Experiments with eight proprietary and open-weight models show that agents are reliable while the environment holds still, but after a silent change, accuracy on the same work falls from 91-100% to 41-60% for proprietary models. The drop stems from not noticing the change rather than from inability: agents keep running their old skills and report more than 83% of their wrong results as done. Letting agents rewrite their own improvement procedure helps only some models, and none regains its accuracy in the unchanged environment. Code, dataset, and tutorial are available at: https://github.com/SAIL-Research-Lab/RSI-Drift",
     "tier": "none",
@@ -105751,6 +106077,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22689v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated demonstrations, while RRSI cut it by 22.7% on ALFWorld by shortening checker responses. Call counts changed little in both cases. On HotpotQA, initial AFlow revisions missed the quality threshold in both runs. Subsequent revisions met it and cut token use further. The benefit of inheritance over direct edits at equal cost remains open.",
     "tier": "none",
@@ -105785,6 +106117,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24235v1",
     "primary_category": "cs.RO",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and decides whether to execute it unchanged or revise it. To guide rehearsal, we organize natural-language instructions into a stage-structured skill tree that shares physical stage modules across tasks, specifying what to check, how to revise proposed motions, and when each stage is complete. ARISE automatically builds and evolves this tree from logged rollouts via offline recursive self-improvement (RSI), attributing failures to their causal stages, consolidating recurring corrections into shared modules, and selectively validating revisions before retaining them. After three RSI rounds, ARISE improves frozen $π_{0.5}$ on RoboTwin 2.0 Hard to 94.2% (+17.4 pp) and InternW0-$Δ$ on RoboDojo to 58.1% (+34.1 pp), while maintaining a skill tree with only 42% of the words in equivalent flat per-task prompts. The evolved skill tree also transfers zero-shot to unseen action sources, lifting LingBot-VLA2 to 96.0% on RoboTwin and even a frontier VLM (GPT-6.2) from 3/10 under direct control to 10/10 when rehearsing its own action proposals on a physical Franka FR3.",
     "tier": "none",
@@ -105814,6 +106152,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24291v1",
     "primary_category": "cs.AI",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Low-bit quantization can cause reasoning models to overthink. A model computes the right answer internally yet exhausts its generation budget before emitting the thinking delimiter and delivering a final response. We propose ConciseQuant, a post-training quantization (PTQ) framework that suppresses redundant reflection entirely offline, leaving the inference graph, bit allocation, and decoding policy unchanged. Penalizing all reconsideration risks suppressing legitimate self-correction. ConciseQuant therefore uses the full-precision model at matched prefixes as a local reference and penalizes only excess positive shift along a reflection direction in the residual stream. We integrate this one-sided signal into two standard PTQ stages, (1) redundancy-suppressing orthogonal rotation learning and (2) rank-one residual target correction prior to GPTQ weight quantization. Evaluated on Qwen3.5-9B (W4A4) on MATH-500 under a 10,000-token budget, ConciseQuant improves strict final-answer accuracy from 48.2% to 56.4% (+8.2 percentage points), raises permissive accuracy from 64.8% to 69.6% (+4.8 points), reduces mean output length by 407 tokens (5.4%), and cuts total tokens per solved problem by 19.1%, with consistent gains across all five difficulty levels. Paired analysis confirms that 78% of the net strict gains come from converting truncated, unfinished traces into completed correct answers.",
     "tier": "none",
@@ -105825,6 +106169,86 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.24291v1"
+   },
+   "2612.25282": {
+    "abs_url": "https://arxiv.org/abs/2612.25282",
+    "authors": [
+     "Hui Liu",
+     "Ziwei Wu",
+     "Ziwei Dong",
+     "Yan Han",
+     "Juanhui Li",
+     "Xing Wu",
+     "Hongye Sun",
+     "Rui Mao",
+     "Zhiji Liu",
+     "Qi He"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-17",
+    "id": "2612.25282",
+    "journal_ref": "",
+    "matched": [
+     "self-improvement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.25282v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
+    "tier": "none",
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "track": "",
+    "updated": "2026-12-15",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.25282v1"
+   },
+   "2612.26721": {
+    "abs_url": "https://arxiv.org/abs/2612.26721",
+    "authors": [
+     "Tal Oved",
+     "Lior Wolf"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-17",
+    "id": "2612.26721",
+    "journal_ref": "",
+    "matched": [
+     "self-improvement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26721v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Code repair can edit suspicious lines or rewrite the whole function. We introduce Remask to Repair (RtR), a test-gated cascade over repair operators: it edits the most suspicious lines first and rewrites only when no edit passes the visible tests. An exact decomposition shows when this beats rewriting: when accepted edits are more often right than the rewrite on the same bugs. The policy is native to masked diffusion language models (DLMs), where locating, editing and writing code are one masked-prediction operation. We locate suspicious lines by the DLM's own masked reconstruction and fill them with a length-free filler learned from bugs in its own correct programs, a self-improvement step that needs no human repairs. On HumanEvalFix (hidden tests), RtR repairs 69.7% of bugs at 9.9 sequential forwards with a LLaDA code model (mean of three filler seeds), against 58.5% at 22.2 for test-gated rewriting, and is the best DLM repair method on average over four benchmarks and three backbones. RtR runs on top of any model that can edit and rewrite: with Qwen2.5-Coder-7B fill-in-the-middle edits and up to five Qwen2.5-Coder-7B-Instruct rewrites, it repairs 93.9% of HumanEvalFix in 5.7 seconds per bug, against 93.3% in 14.9 seconds for rewriting alone.",
+    "tier": "none",
+    "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26721v1"
    }
   },
   "Semantic Drift & Faithfulness": {
@@ -113900,7 +114324,7 @@
     "primary_category": "cs.CV",
     "published": "2026-09-03",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -113939,7 +114363,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-11",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -113977,7 +114401,7 @@
     "primary_category": "cs.SD",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -114017,7 +114441,7 @@
     "primary_category": "cs.SD",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -114094,7 +114518,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-16",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -115012,8 +115436,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-15",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -115094,8 +115520,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-15",
     "s2": {
-     "checked": "2026-11-15",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -115942,10 +116370,12 @@
     "primary_category": "cs.AI",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Grant proposal writing remains a manual, labor-intensive bottleneck: proposals must satisfy rigid, agency-specific templates, and the same intellectual content must be repeatedly re-encoded into incompatible formats across funding organizations. We introduce FundingClaw, a multi-agent framework built on template-driven skill selection, where a Template Parser ingests any agency's specification and selects the appropriate writing skills for each stage, so that one research brief can produce compliant proposals for NSFC, NSF, KAKENHI, or ERC without modifying generation logic. A blueprint-skeleton strategy drafts a structured outline before any prose is written, mitigating the semantic drift that plagues long-form generation. Three sequential stages produce the rationale, research content, and research foundation sections, with multi-source verification of the PI's record and optional PDF-grounded extraction of representative works. Optional human feedback checkpoints and a closed-loop self-review complete the pipeline. Evaluated on ten research topics with an eight-dimension rubric, FundingClaw outperforms the baseline, narrowing the gap with human level for laborious funding proposal. The code will be released upon acceptance.",
@@ -116757,6 +117187,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.19732v1",
     "primary_category": "cs.AI",
     "published": "2026-12-12",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Autonomous LLM agents working over hours or days in open environments remain prone to goal drift and false completion. Inspired by how humans keep complex work anchored to active goals, we introduce Yimao, a goal-centered agent framework that separates persistent goal control from local execution. Yimao pairs an external dynamic goal tree with a two-way Goal-Action loop: Action isolates noisy tool execution and returns structured environment feedback, while Goal keeps the root goal unchanged, fixes failed paths, and handles side tasks with clear return points to automatically resume paused tasks. To prevent early stopping, finishing a subgoal requires verified tool receipts and a Goal-level review, while finishing the root goal runs an extra read-only check on the live environment. Across five interactive benchmarks -- AppWorld, Terminal-Bench 2.0, BALROG, Vending-Bench, and MUD -- Yimao consistently outperforms strong single-context and multi-agent baselines, lifting strict AppWorld scenario completion to 85.6%, reaching 56.2% on Terminal-Bench 2.0, and sustaining 88.9 net active hours in MUD with zero human rescues. Controlled ablations confirm that the Goal layer drives these gains across horizons. Our code is publicly available at https://github.com/vnet-swarmlab/yimao.",
     "tier": "none",
@@ -116788,6 +117226,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.20197v1",
     "primary_category": "cs.CL",
     "published": "2026-12-12",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large language models (LLMs) often produce similar responses to the same prompt. However, this similarity may reflect shared understanding, or it may result from repeated memorized patterns. We study this distinction through pluralistic alignment: the ability of models to provide different but equally appropriate responses that preserve the intent of a prompt. We introduce three complementary metrics: Purity, which measures semantic agreement across models; Discoverable Memorization Score (DMS), which measures how much of a response is reproduced when its prefix is provided; and ParaScore, which measures meaning preservation under paraphrase. We evaluate several LLM families on the IMHI and ValuePrism (PRISM) datasets. Our analysis reveals distinct patterns of response agreement, reference proximity, and continuation overlap across models and prompting conditions. These diagnostics may inform future model-selection studies, although their usefulness for ensembling remains to be validated.",
     "tier": "none",
@@ -116818,6 +117262,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.23275v1",
     "primary_category": "cs.CL",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LLM judge scores better often lose more meaning. Validate: against 1,465 human ratings, a pairwise LLM judge prompted with the domain's plain-language rules reaches the correlation of trained raters and is robust to position bias and self-preference. Diagnose: a critic-refine loop (the loop) built from this judge wins its duels. But the criterion favours simplicity over meaning preservation, and in counselling an omission may remain invisible to the reader. When we score meaning first, the verdict flips in the duels that meaning decides: the loop silently drops or dilutes twice as many of the source's core messages as a larger zero-shot model. A blind human study confirms the reversal. Distill: a 3B on-premise student model reaches meaning parity with its $\\sim 40\\times$ larger teacher when distilled from the meaning-preserving zero-shot outputs rather than from the loop. The teacher's remaining advantage (65:35) lies entirely in simplicity.",
     "tier": "top",
@@ -116846,6 +117296,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.23682v1",
     "primary_category": "cs.CL",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Hundreds of millions of people type their own languages in Latin script, mixing in English as they go. We ask what this does to retrieval-augmented generation, and find a failure that the faithfulness half of the standard monitoring stack barely registers on the answers it checks. On a 421-query testbed in Tamil, Telugu and Hindi whose romanized forms are fully human-validated, romanizing a query costs more than asking it in a different language altogether: against the strongest retriever tested, English queries beat romanized ones by +0.1426 nDCG@10 ($p = 4.4\\times 10^{-17}$), and the pattern holds in all 9 language-by-encoder cells. The damage reaches the answer -- correctness falls 21.6 pp -- but the metrics a production system watches barely move. Lexical groundedness does not change at all (-1.0 pp, $p = 8.2\\times 10^{-1}$); under two entailment models faithfulness falls 4.2 and 6.6 pp, making it 5.2x and 3.3x less sensitive than correctness to the same intervention -- though with wide intervals ([2.8, 17.9] and [1.7, 15.1]), so it is the direction that is robust and not the magnitude. We trace this to a specific blindness: among answers actually produced, correctness collapses from 68.5% to 2.3% depending on whether the answer is present in the retrieved context at all, while groundedness moves only from 79.9% to 71.3%. Finally we show the gap is partly repairable -- rank fusion over a query, its rule-based transliteration and an LLM rewrite closes 34.4% of it -- and chart how far native-script retrieval tolerates character noise.",
     "tier": "workshop",
@@ -116857,6 +117313,42 @@
     "venue_source": "comment",
     "venue_year": "",
     "version": "2612.23682v1"
+   },
+   "2612.26970": {
+    "abs_url": "https://arxiv.org/abs/2612.26970",
+    "authors": [
+     "Aashish Pandey",
+     "Ram Dantu"
+    ],
+    "code_url": "",
+    "comment": "The 8th IEEE International Conference on Cognitive Machine Intelligence",
+    "first_seen": "2026-12-17",
+    "id": "2612.26970",
+    "journal_ref": "",
+    "matched": [
+     "semantic drift",
+     "intent preservation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26970v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem. The framework evaluates generated sets across five interpretable dimensions: intent preservation, conceptual coverage, atomicity, redundancy, and semantic drift. These signals govern targeted refinement, adaptive stopping, and best-set selection without requiring gold-standard decompositions or additional model training. Experiments on 400 university assessment questions generate 1,200 micro-assessments using Llama-3.1-70B-Instruct and embedding-based semantic evaluation. The framework accepts 79.25% of initial sets without refinement, requiring an average of 1.30 generator invocations and 9.60 documented total LLM invocations per source question. Among flagged sets, atomicity improves from 0.62 to 0.81, while semantic drift decreases from 0.46 to 0.32. Compared with matched no-feedback resampling, feedback-guided selection yields higher descriptive atomicity and lower redundancy, although the composite difference is not statistically significant (p = 0.061). Method-blind human evaluation yields an overall quality score of 4.2 out of 5, while post hoc Bloom taxonomy and proficiency annotations achieve 92% and 89% agreement with human labels, respectively. External validation on the BREAK dataset provides evidence of structural transferability. The proposed framework establishes an interpretable quality-control architecture for constrained language generation and selective decomposition refinement under weak supervision.",
+    "tier": "none",
+    "title": "From Macro to Micro: Intent-Aware Micro-Assessment Generation",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26970v1"
    }
   },
   "Synthetic Preference Data": {
@@ -129845,7 +130337,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-15",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -132178,8 +132670,10 @@
     "primary_category": "cs.CV",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-15",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -134030,10 +134524,10 @@
     "primary_category": "cs.CV",
     "published": "2026-11-06",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Fine-tuning on hard negatives is a popular way to improve the compositional reasoning of vision-language models, but when accuracy goes up it is rarely clear what the model actually learned. We ask this question for multimodal large language models. We use CompHall, 2,860 forced-choice questions (spatial, attribute, counting and part-whole) with two graded hard negatives each, three model families (LLaVA-1.5, LLaVA-NeXT and Idefics2), and controls that such studies often lack: gray-image evaluation, three seeds, option-order tests, control arms trained on different question types, and independent benchmarks. We find four things. First, CompHall is not a pure test of vision: part-whole questions can be answered from the text alone (66-95% without the image), and per-image accuracy is unrelated to an object-hallucination probe (r = -0.05), so we see no evidence that compositional failures drive hallucination. Second, the original fine-tuning method scored mostly image-placeholder tokens and hurt both LLaVA models. With a corrected loss, fine-tuning raises accuracy on the spatial-relation questions of CV-Bench in all three families, by +3.2, +23.1 and +6.0 points (averaged over both option orders). Control arms show that the gain needs spatial training questions, and for LLaVA-NeXT about two-thirds of it appears even on relation words that were only wrong options in training. Third, the gain is not general: on CompHall itself it is significant only for LLaVA-NeXT (+6.9 points) and not detectable for Idefics2, it reaches about 3 points at most on true/false statements, and LLaVA-1.5 fine-tuned on other question types learns to answer \"true\" too often. Fourth, both losses raise the yes-bias of LLaVA-1.5 on POPE.",
@@ -135741,6 +136235,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.20088v1",
     "primary_category": "cs.CL",
     "published": "2026-12-12",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "LLM assistants retrieve a few lines from a growing conversation history for each reply, but the memory a request needs is often relevant through an implication rather than through shared content, so retrievers that rank by similarity miss it. On the data side, current benchmarks insert LLM-written cues into human chat, so a cue can be found by its style without reading the request. On the method side, retrievers that encode the request and each memory apart miss links that appear only when both are read together, while rerankers run a full LLM pass per memory. We build ImpliMem, 9.4K synthetic requests whose memories share one style and whose hard negatives are facts of the same kind, so the needed memory can only be found through the request. We also propose ImpliRead, which writes each memory once as the per-layer KV states of a frozen LLM and lets the request read them twice: a list read screens many memories in one pass, and a joint read asks whether each surviving candidate should change the reply, so joint reading is paid only for screened candidates. On 927 implicit test cases from LoCoMo-Plus and InMind, the reader answers 70.66% correctly with ImpliRead, against 44.34% with the strongest off-the-shelf model and 68.39% with Qwen3-Reranker-8B fine-tuned on ImpliMem, at 0.36x that reranker's latency and 0.10x its FLOPs, and ImpliRead is slightly more accurate on LoCoMo QA (70.58% vs. 70.25%).",
     "tier": "none",
@@ -135771,6 +136271,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22030v1",
     "primary_category": "cs.CR",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Living-off-the-land (LOTL) attacks abuse native utilities (e.g., powershell.exe, bitsadmin.exe), making them lexically similar to routine administration. Detectors evaluated on public replay captures using randomized splits and pooled ROC-AUC often appear accurate while failing under deployment constraints. We present an empirical audit across an 82,243-event Windows Sysmon/Security replay corpus (213 matched pairs, 81,817 background events) and an independent DARPA OpTC host-attribution benchmark ($n=820$ deduplicated process-creation events across three campaigns). Our experiments isolate four evaluation failure modes. First, heuristic labeling reproduces 213/213 positives with zero negative matches; a blinded two-annotator 100-event audit ($κ=0.634$ three-class; $κ=0.968$ binary-decided) contradicts legacy labels on 29/76 unanimous items, judging 60.0% (24/40) of legacy positives benign and 13.9% (5/36) of legacy negatives malicious. Second, matching split sizes exactly across five seeds still yields $0.989 \\pm 0.004$ ROC-AUC vs. $0.769$ under host-grouped evaluation, showing host/source leakage--not sample size--drives inflated scores. Third, background events dilute lookalike errors: at a 1% validation budget, TF-IDF flags 50.5% (49/97) of paired hard negatives vs. 0.55% of background events, and payload-only grouped recall collapses to zero because the validation threshold ($0.931$) exceeds the max test score ($0.923$). Fourth, 1,404 SigmaHQ rules (pySigma) achieve a 0.036% negative flag rate and 19.8% legacy recall, excelling on obfuscated scripts (72.7%-100%) while missing process-lineage (2.0%) and access-mask (13.3%) attacks. On DARPA OpTC, frozen Qwen3-Embedding-0.6B ($0.841$ macro-mean AUC) and TF-IDF ($0.816$) outperform BGE-small ($0.781$) and SecBERT ($0.652$), yet SecBERT drops to chance ($0.500$) against same-host pre-attack controls.",
     "tier": "none",
@@ -135805,6 +136311,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22649v1",
     "primary_category": "cs.CV",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Composed Image Retrieval (CIR) searches a large image collection using a reference image and a natural-language modification, but practical systems face an asymmetric deployment constraint: documents can be encoded offline, while queries must be served online under tight latency. We propose ALiCE (Asymmetric Locked-image Composed Embeddings), a framework that decouples expensive offline indexing from latency-sensitive online query encoding. ALiCE fixes a strong pretrained vision encoder to define the document embedding space and learns a multimodal query encoder that maps a reference image and modification instruction into this space. Crucially, the query and document vision backbones need not match: the document index can be built once with a large encoder, while online queries are served by a substantially smaller encoder. To preserve fine-grained compositional cues in a single retrieval vector, we introduce Document-informed Attention Sliced Wasserstein Pooling (ASWP+), which combines global and distributional summaries and is initialized from precomputed document embeddings. Against BGE-VL-B/L baselines retrained with the same MegaPairs data, frozen document encoders, and training protocol, ALiCE improves CIRCO mAP@5 by 7.2 points at both scales. More importantly, with the PE-Core-G document index fixed, replacing the Giant query encoder with a Tiny encoder reduces query FLOPs by more than 10x while changing CIRCO mAP@5 by only 0.34 points. The same trend holds on PinPoint, including its explicit hard negatives. These results show that a strong offline document space can retain retrieval quality while the online query path remains lightweight.",
     "tier": "none",
@@ -135834,6 +136346,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.23123v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, but the transfer typically requires more than 10k unique rows of data. We ask whether this data cost is paid separately for each trait or is shared across traits and can be paid in advance. We study this with \\emph{subliminal priming}: a model is first finetuned on pooled number data from 50 teachers, each prompted to prefer a different item, none of which is the target trait, and then on data from a teacher that prefers the target. On Llama-3.1-8B and Qwen2.5-7B, priming with animal-preferring teachers lowers the number of unique rows needed for transfer by $\\gtrsim 10$ times. Priming with teachers that prefer generic nouns from unrelated categories lowers it by $\\gtrsim 3$ times, while priming with unbiased teachers raises it. A single primed model lowers the thresholds for several target traits, so most of the data cost is shared, and a generic preference in the teachers is sufficient. In activation space, the shift vectors of all biased teachers align with a shared preference direction; priming slowly builds a component along it, which the installing stage then grows quickly. How susceptible a model is to subliminal transfer therefore depends on its finetuning history, not only on subliminal data associated with the trait.",
     "tier": "none",
@@ -135868,6 +136386,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.23488v1",
     "primary_category": "cs.CL",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these tasks, although embedding models built on large language models have since moved the field forward. We introduce SPECTER3, a family of embedding models for scientific papers and patents at 270M (small), 0.6B (base/late) and 4B (large) parameters, and SPECTER-Bench, with 11 training tasks, 28 development and 54 test sets sourced from Asta research-assistant usage logs, the Semantic Scholar paper and patent citation graphs, and public datasets. We add BM25 candidates to the mined hard negatives and remove likely false negatives with a learned cross-encoder (training sets) or relabeling with GPT-6.1 (evaluation sets). A recipe ladder including cross-encoder distillation, and ablations on the development sets measure what each training decision contributes. SPECTER3-base gains .065 nDCG@10 over its base model on the trained tasks and .033 on held-out tasks, and is .107 ahead of SPECTER2 overall. Our smaller models are on par with or better than larger general embedders: SPECTER3-base (.828) against Octen-Embedding-4B (.822), and SPECTER3-small (.802) against harrier-0.6B (.792). SPECTER3-large matches its teacher on the trained tasks (.843 vs .839) but lags on held-out tasks (.901 vs .934). In whole-corpus retrieval, SPECTER3-large (recall@100 .838) leads every embedder, and with Matryoshka training and quantization, SPECTER3-base's 1,024-bit binary codes (128 bytes per paper, .802) outperform the float embeddings of the model that serves Semantic Scholar's snippet search API (.774, 4 KB per paper). SPECTER3-late, a multi-vector model trained on the same data, rises from .771 to .824 nDCG@10, level with SPECTER3-base (.828). We release the models, the data, and the associated code.",
     "tier": "none",
@@ -153294,7 +153820,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153333,7 +153859,7 @@
     "primary_category": "cs.HC",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153512,7 +154038,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-11",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153551,7 +154077,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-11",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153593,7 +154119,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-12",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153630,7 +154156,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-12",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153668,7 +154194,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-12",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153708,7 +154234,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-12",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153746,7 +154272,7 @@
     "primary_category": "cs.CY",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153784,7 +154310,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153832,7 +154358,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle",
       "Review"
@@ -153870,7 +154396,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -153950,7 +154476,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle",
       "Review"
@@ -153988,7 +154514,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-10",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154030,7 +154556,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-15",
     "s2": {
-     "checked": "2026-11-15",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154067,7 +154593,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-15",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154107,7 +154633,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-15",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154223,7 +154749,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-16",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154262,7 +154788,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-16",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -154343,7 +154869,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-16",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -159069,8 +159595,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-13",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159105,8 +159633,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-13",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159140,8 +159670,10 @@
     "primary_category": "cs.CY",
     "published": "2026-10-13",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159180,8 +159712,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159224,8 +159758,9 @@
     "primary_category": "cs.AI",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -159269,8 +159804,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159303,8 +159840,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -159346,8 +159885,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-15",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -162977,7 +163518,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
      "year": 2026
@@ -163021,7 +163562,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
      "year": 2026
@@ -163062,7 +163603,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle",
       "Review"
@@ -163103,10 +163644,12 @@
     "primary_category": "cs.AI",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Grant proposal writing remains a manual, labor-intensive bottleneck: proposals must satisfy rigid, agency-specific templates, and the same intellectual content must be repeatedly re-encoded into incompatible formats across funding organizations. We introduce FundingClaw, a multi-agent framework built on template-driven skill selection, where a Template Parser ingests any agency's specification and selects the appropriate writing skills for each stage, so that one research brief can produce compliant proposals for NSFC, NSF, KAKENHI, or ERC without modifying generation logic. A blueprint-skeleton strategy drafts a structured outline before any prose is written, mitigating the semantic drift that plagues long-form generation. Three sequential stages produce the rationale, research content, and research foundation sections, with multi-source verification of the PI's record and optional PDF-grounded extraction of representative works. Optional human feedback checkpoints and a closed-loop self-review complete the pipeline. Evaluated on ten research topics with an eight-dimension rubric, FundingClaw outperforms the baseline, narrowing the gap with human level for laborious funding proposal. The code will be released upon acceptance.",
@@ -165976,6 +166519,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.20152v1",
     "primary_category": "cs.NI",
     "published": "2026-12-12",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "The usual question about artificial intelligence (AI) in research is whether it can write a publishable paper. This article asks a different one: once AI systems both write and review papers, what must humans still do to keep research responsible? We answer from inside an experiment. The 22nd International Conference on Network and Service Management (CNSM 2026) ran an experimental track in which large language model (LLM) agents generated complete papers under human \"Research Directors\", three LLMs reviewed them under a common rubric, and a human-led inverted panel discussed the selected work. Across 21 submissions and 63 reviews, the LLM reviewers agreed on the order but not on the scale, rule violations were caught by one reviewer only, and a silent pipeline error was found by a human audit. A peculiar verbatim prompt of one submission shows how both its strengths and its flaws follow from the human design of that prompt. Our thesis is that the manuscript has become the easy part - evidence, provenance, and accountable human judgment are the new bottleneck. We propose concrete practices for authors and venues, including review pipelines in which humans demonstrably check.",
     "tier": "none",
@@ -166014,6 +166565,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.20907v1",
     "primary_category": "cs.AI",
     "published": "2026-12-13",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "As AI agents increasingly support users in everyday tasks with legal implications, such as tax filing and estate planning, there is a growing need to capture legal requirements that apply to users' specific circumstances. Existing work on legal requirements engineering has focused primarily on statutory law, such as the GDPR. Case law remains comparatively underexplored, in part because judicial decisions are difficult to operationalize as requirements. Yet case law is where general legal principles are applied to specific factual contexts, and it can therefore inform which requirements apply to a particular user and situation. To address this gap, we propose SORCERER, a systematic methodology for deriving contextual legal requirements from case law in common-law jurisdictions. SORCERER combines precedent-aware case selection, expert annotation grounded in case-briefing practice, and LLM-assisted extraction of legal issues, rules, and the material facts to which courts applied them. It produces expert-validated reference data and a larger, automatically extracted knowledge base. We instantiated SORCERER for Ontario estate-planning case law. In this instantiation, expert validation of extractions from 22 decisions yielded ground truth of 295 rules and 452 facts, and the refined extraction process built a knowledge base from 220 decisions. Used as the knowledge layer of a retrieval-augmented legal assistant, the extracted requirements led an LLM-as-a-judge to prefer the assistant's answers for legal accuracy over those of the same model without retrieval in 73.5% and 91.1% of decisive comparisons for questions about indexed decisions, and in 68.2% and 70.5% for questions about held-out decisions (Gemma 4 E4B and Claude Sonnet 4.6, respectively).",
     "tier": "none",
@@ -166042,6 +166599,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.20992v1",
     "primary_category": "eess.AS",
     "published": "2026-12-13",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Rationale-generating scorers promise spoken language assessment (SLA) that explains itself, and their rationales are judged by agreement with a teacher or with the evidence they cite. We show that correct citation can coexist with explanations that miss what the score responds to. Rebuilding a rationale-distillation pipeline on an omni-modal 7B scorer for a high-stakes picture-description test, with evidence in the input so that citations can be checked, we find that the rationales cite their evidence with 97-99% accuracy, yet executed interventions reveal a split: swapping the feature table rewrites the Delivery rationale but not the score, whereas removing pauses from the audio raises the score but leaves the rationale untouched. Motivated by this citation-intervention gap, we target behavioral fidelity and propose intervention-supervised counterfactual self-explanation (ISCE), which trains the scorer to state how its own score would react to rubric-referenced, placebo-controlled audio edits, using labels measured on the scorer itself while preserving its scores. On three unseen test forms, the statements predict the scorer's own reaction (AUROC 0.68-0.77 for pause removal, 0.76-0.84 for truncation), update after editing, generalize to an untrained truncation dose, preserve scoring, and, on Form D, exceed a classifier trained on the evidence features; on the Speak & Improve corpus the gap reproduces under the length edit, the length and intonation statements stay verified under edit combinations never seen in training, and the length statement is also verified on a second backbone. Free-form rationales from the same scorer, read on the same scale, are near chance. To our knowledge, this is the first SLA model trained to state, and verified on, its own reaction to executed audio interventions.",
     "tier": "none",
@@ -166076,6 +166639,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.21360v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Postmortems are the artifacts through which teams learn from failures, yet no framework exists for assessing their quality. On a decade of incident records at Microsoft, we find that the learning content migrates across postmortem fields, and a completed field merely indicates that text was entered, not that the analysis is sound, so any proxy keyed to fields tracks authoring convention rather than analysis quality. We propose PostScore, a quality assessment framework for incident postmortem data. PostScore applies a thirteen-dimension anchored rubric under the FACT pillars (Facts, Analysis, Clarity, Transfer), scoring each dimension in an independent judge call under a three-valued sufficiency gate, and reduces the per-dimension scores to a quality composite. Across three LLM judge families, the PostScore composite is stable (Pearson $r \\geq 0.85$) and 7 of 13 dimensions reach good agreement. PostScore cites evidence consistent with a human-curated dataset and resists the order and length biases that affect LLM judges. Within the same team, a one-step rise in the PostScore composite at quarter $q$ is associated with a 34% lower incident rate at quarter $q+1$, while proxies return null estimates on the same data. Finally, on 300 public postmortems from 60 organizations, PostScore detects inconsistencies such as conflicting durations or root causes.",
     "tier": "none",
@@ -166109,6 +166678,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.21374v1",
     "primary_category": "cs.CL",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Project ECHO (Extension for Community Healthcare Outcomes) connects specialists with community clinicians through case-based tele-education. During a live session on medications for opioid use disorder (MOUD), for example, participants may need to clarify a shared slide, recall a facilitator's earlier explanation, or consult relevant medical literature. Existing meeting assistants provide access to meeting content but lack integrated biomedical retrieval. We present ECHO-AI, a multimodal in-meeting assistant designed for clinical teleeducation within Project ECHO. ECHO-AI integrates real-time screen and speech capture with retrieval from PubMed and prior ECHO sessions, supporting both text and voice questions. Its evidence routing mechanism selects relevant sources, abstains from answering visual questions when screen content is unavailable, and checks PubMed identifiers against retrieved references. A separate web interface supports literature questions outside meetings. We evaluate ECHO-AI through objective metrics, LLM-as-a-judge, and human feedback. The results demonstrate the benefits of source-aware routing and suggest that ECHO-AI is a usable and educationally valuable in-meeting aid.",
     "tier": "none",
@@ -166146,6 +166721,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22462v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdependent stages. Spatiotemporal misalignments, preprocessing errors, and physical inconsistencies can propagate through these workflows and undermine scientific conclusions. Yet existing benchmarks provide limited evidence of whether AI agents can maintain scientific validity throughout realistic EO investigations. We introduce EarthArena, a benchmark comprising 129 executable tasks derived from 36 peer-reviewed publications across diverse EO domains. Each case organizes interdependent tasks around a scientific question, with reference results and human-reviewed rubrics for evaluating answers, intermediate artifacts, and execution evidence. Scientific feedback supports revision after an unsuccessful initial submission, with at most two submissions per task. Across six models and three agent harnesses, the best-performing configuration achieves a case-averaged Rubric score of 43.92, indicating substantial room for improvement. Further analyses suggest that visual access can support geospatial data interpretation and result verification, while performance varies with context management, scientific feedback, and domain tool availability. Model rankings also shift across harnesses, underscoring the importance of evaluating the complete agent system. Together, these findings highlight the need for stronger visual understanding and harnesses tailored to scientific workflows to advance AI agents in Earth observation.",
     "tier": "none",
@@ -166178,6 +166761,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22475v1",
     "primary_category": "cs.CL",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "mentioned",
     "summary": "Rubric-based LLM judges now grade benchmarks and supply rewards for training. How the rubric is written is left uncontrolled, and its effect is hard to isolate because verdicts also change under a rerun or a paraphrase. We propose a controlled-rewrite design with a five-vote measurement framework. Five rewrite operators each violate one writing property of a well-formed criterion, humans judge every rewritten criterion, and a paraphrase control sets the zero point. Five human votes per item suffice to estimate the error that all judges share, which judges alone cannot identify and adding judges does not remove. On 4,875 items from 240 Chinese tasks, judged by nine LLM judges and five annotators, compounding, subjectivizing, and context-removal rewrites make a judge change 4.4, 7.3, and 3.0 percentage points more of its verdicts than paraphrase does, and compounding and coarsening nearly double its error against humans. Judges err together, the original criteria included: where all five annotators agree, the majority of nine judges removes only about 50% of the disagreement with humans, against 82%-89% if judges erred independently given item difficulty. The human reference is itself uncertain: annotators re-judging the same item flip 8.6% of the time, 2.6-3.1 times as often as rerun judges. The results tell rubric authors which defects to fix first and let maintainers estimate a panel's shared error from five human votes per item on a sample.",
     "tier": "none",
@@ -166209,6 +166798,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.22542v1",
     "primary_category": "cs.LG",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human expertise. We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models. A deterministic context-engineering layer calibrates approximately 1,000 signals per model against historical behavior and prioritizes them into structured scorecards. Three LLM stages perform model-level evidence synthesis, cross-model portfolio reasoning, and diagnostic assessment, incorporating portfolio-level findings into individual Go, Conditional-Go, or No-Go recommendations. Human reviewers retain final release authority. Across the same approximately 200 release decisions evaluated under three configurations, the full framework improves Go precision from 57% to 96% and Go recall from 17% to 80%, while reducing deferrals from 65% to 11% relative to naive prompting, with only one incorrect Go recommendation where the relevant evidence was available to the agent. In an enterprise deployment spanning approximately 40 models, committed portfolio review turnaround decreased from weeks to days with the same review team. We provide a statistical formulation, a hierarchical governance algorithm, an evaluation protocol, and safeguards designed to mitigate automation bias and preserve localized exceptions. The framework extends LLM-as-a-Judge to quantitative ML lifecycle management and demonstrates the potential of context engineering for scalable, human-supervised model governance.",
     "tier": "none",
@@ -166240,6 +166837,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.23360v1",
     "primary_category": "cs.AI",
     "published": "2026-12-14",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "AI tools increasingly write formative feedback for K--12 students, but little is known about how reliably such feedback can be coded for the cognitive demand it requests. We adapted the ICAP framework into a rubric for requested cognitive demand and applied it to 500 AI-generated feedback messages on public grade 6--12 essays (PERSUADE 2.0). Every message ended with a request, so coding was in practice a choice between Active and Constructive. Two human coders, who saw the feedback but not the essays, agreed moderately ($κ= 0.48$, 95\\% CI 0.33--0.63). Of 27 disagreements, 25 separated Active from Constructive. Most concerned requests to add or develop examples, typically on tasks without source texts. For such requests the rubric decides by the wording, whereas ICAP's distinction turns on whether the requested content is given or generated. Three language models from one vendor were more often split on the disputed items (11/27) than on the agreed items (9/73), but their disagreement missed most disputes. We discuss implications for rubric design and for auditing AI feedback.",
     "tier": "none",
@@ -166277,6 +166880,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24087v1",
     "primary_category": "cs.CL",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "For enterprises to adopt LLMs, repeatable and explainable evaluation is critical. We study LLM-as-a-judge evaluation with binary criteria, and compare four mechanisms by which a judge can score the same checklist: Aggregated-Score, Aggregated-Count, Batched and Per-Criterion. All four are run against the same frozen answers on an anonymized proprietary dataset from Ocado production quality gate (63 question-answer pairs, 182 Subject Matter Expert (SME)-authored criteria), with 100 runs per mechanism and two judges from different providers, Gemini and Sonnet.",
     "tier": "none",
@@ -166311,6 +166920,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.24289v1",
     "primary_category": "cs.CV",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Text-guided 3D editing aims to modify a 3D object according to a user instruction while preserving editing-unrelated content and maintaining cross-view consistency. However, existing methods often apply editing guidance to pre-defined views without accounting for their relevance to the editing intent. This mismatch can lead to over propagation of editing semantics to irrelevant views or under-propagation when the views inadequately expose target regions. To address this, we introduce Pro3D-Editor++, a proactive view-grounding framework that establishes the correspondence between editing intent and viewpoints, enabling intent dependent view conditioning and consistent cross-view semantic propagation. Conceptually, our idea is to reframe 3D editing as orbital video editing, where the temporal dimension corresponds to the viewpoint dimension, enabling us to harness pretrained video priors to model editing-view correspondences. Pro3D-Editor++ introduces a Proactive View Grounding architecture, comprising a View Grounding Router and View Grounding Attention, to establish editing-view correspondences and adaptive semantic conditioning in the video latent space. To learn this grounding capability, we develop a Curriculum Grounding Learning strategy, which combines paired orbital-video supervision with a training curriculum that transitions from pre-defined view priors to learned editing-view correspondences. Rubric-Guided Policy Alignment aligns the video editing policy with 3D editing objectives through fine-grained rewards. Extensive experiments demonstrate our superiority across editing scenarios, e.g., addition, deletion, part replacement, and style replacement. We improve editing controllability, unedited preservation, and editing quality, with relative improvements of 3.7%, 25.1%, and 15.9% in CLIP-T, LPIPS, and FID, respectively, outperforming state-of-the-art methods across all metrics.",
     "tier": "none",
@@ -166343,6 +166958,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.25066v1",
     "primary_category": "cs.AI",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full human review infeasible. LLM judges can misclassify outputs, but existing evaluations commonly report the judge's raw pass rates with a confidence interval that treats the judge as error-free. That raw rate is biased in a direction that is unknown without calibration, and the confidence interval omits the uncertainty in estimating the judge's error rates, which dominate uncertainty when calibration data are scarce. The resulting metric is evidence about the judge as much as about the system under evaluation and is not suitable evidence for assurance conclusions about system behavior. We restate an established correction for this biased estimator and show its consequences for assurance practice using a worked example, in which the correction moves a result across a deployment threshold and widens the confidence interval nearly sixfold. We then examine a sample of seven published LLM-as-a-judge evaluations, most of which do not report the per-class judge error rates needed to reproduce the correction. Reanalyzing JailbreakBench shows the judge-reported 34.0% attack success rate for GPT-4 corrects to 27.0% (95% CI 15.1% to 39.0%); the overall agreement rate without per-class error rates would have been consistent with corrected values from 22.6% to 45.6%. We propose a six-element minimum reporting standard for judge-based metrics and recommend that assurance practitioners treat metrics reported without it as insufficient evidence for conclusions about system behavior.",
     "tier": "none",
@@ -166354,6 +166977,87 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.25066v1"
+   },
+   "2612.25726": {
+    "abs_url": "https://arxiv.org/abs/2612.25726",
+    "authors": [
+     "Daniel Zhao",
+     "Jennifer Chen",
+     "Ziyu Li",
+     "Karim El-Refai",
+     "Sunho Kevin Chung",
+     "Maggie Tan",
+     "Bai Yang",
+     "William Elloway",
+     "Qianzhong Chen",
+     "Kangxin Yuan",
+     "Philipp Wu",
+     "Daniel Li"
+    ],
+    "code_url": "",
+    "comment": "9 pages main paper (6 figures, 2 tables), 90 pages total including references and appendices",
+    "first_seen": "2026-12-17",
+    "id": "2612.25726",
+    "journal_ref": "",
+    "matched": [
+     "evaluation metric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.25726v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each clip from scratch, at two levels of granularity: higher-order goals over all 25 hours, and the hand-object actions that achieve them, over a 10-hour subset. In total, we provide 250 and 100 respective hours of reference annotation from about 7,700 hours of annotation effort. While annotators vary widely over how finely to segment, where to segment, and what content to mention, an audit against the video finds their captions wrong far less often than they differ, so most of this diversity is due to legitimate annotator choice. We introduce segmentation and caption metrics that credit each boundary and each described event by how many annotators agree with it. With a single reference, the choice of annotator changes which of two captions scores higher in a third of cases under our metric. The best models segment goals as well as annotators but fall short in what they describe, misidentifying the action or object two to three times as often. Different models also tend to miss the same events, so scoring models against model-drafted references would likely hide these omissions. To let models be scored against a wide range of human annotation rather than a single or model-drafted reference, we release the multi-reference egocentric video annotations, the evaluation metric, and a leaderboard.",
+    "tier": "none",
+    "title": "Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.25726v1"
+   },
+   "2612.26537": {
+    "abs_url": "https://arxiv.org/abs/2612.26537",
+    "authors": [
+     "David van Kuijk",
+     "Albert Gatt",
+     "Pinar Yolum"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-17",
+    "id": "2612.26537",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.26537v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-16",
+    "s2": {
+     "checked": "2026-12-17",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline. Choosing appropriately among these strategies is important, particularly when requests are ambiguous or incomplete. Yet we know little about whether assistants adapt their response strategy to what a user needs. Auditing this behaviour at scale often depends on LLM judges, so it is equally important to understand whether they can reliably recognise and evaluate such strategies. Using 536 Chatbot Arena conversations annotated by multiple LLM judges, 112 of them also rated by humans, we examine whether assistants choose response strategies appropriate to the clarity and completeness of users' requests, and whether LLM judges provide a reliable basis for auditing those choices. We find substantial limitations in LLM-based evaluation. Even on conversations filtered for agreement among LLM judges, human respondents agree only unreliably on response types ($α$ = 0.16-0.29). More importantly, LLM judges and humans apply non-directness differently, even when given the same definition: humans label 46.8% of responses as non-direct, whereas individual judges label only 5-8%. Most of this disagreement concerns conditional responses, which LLM judges almost always label as direct. Assistants also frequently answer directly when non-direct strategies are recommended. LLM annotations suggest that this mismatch is concentrated among under-specified queries, but human annotations do not support that conclusion. For such queries, non-direct responses are associated with higher reply quality, with no comparable advantage for well-specified requests. These findings highlight both the importance of choosing appropriate response strategies and the limitations of LLM judges for auditing those choices.",
+    "tier": "none",
+    "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+    "track": "",
+    "updated": "2026-12-16",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.26537v1"
    }
   },
   "Writing Agent": {
@@ -185303,7 +186007,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-11",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle",
       "Review"
@@ -185343,7 +186047,7 @@
     "primary_category": "cs.CV",
     "published": "2026-09-02",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185422,7 +186126,7 @@
     "primary_category": "cs.HC",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185461,7 +186165,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185505,7 +186209,7 @@
     "primary_category": "cs.HC",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185547,7 +186251,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185587,7 +186291,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
@@ -185625,11 +186329,11 @@
     "primary_category": "cs.HC",
     "published": "2026-09-15",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [
       "JournalArticle"
      ],
-     "venue": "",
+     "venue": "AHFE International",
      "year": 2026
     },
     "status": "unknown",
@@ -186492,8 +187196,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -186531,8 +187237,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -186568,8 +187276,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-15",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -187378,10 +188088,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-13",
     "s2": {
-     "checked": "2026-11-17",
+     "checked": "2026-12-17",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Legal reasoning in civil-law systems is not rule-lookup: the German state examination asks for a structured opinion (Gutachten) that names the governing norms, applies them to the facts, and argues to a conclusion. We introduce GPBam (German Public Law Bar-style Exam), 81 public-law examination cases with reference solutions, paired with a recitation task over 200 statutory provisions. Drawn from state examination preparation, the cases are broad and rarely repeat, and are not publicly available - we find no evidence of exact-solution memorisation in the models we evaluate, and keeping them private limits contamination. Because each reference solution's cited norms form a retrieval gold set over the very instances the essays are graded on, GPBam scores retrieval and long-form generation jointly, which makes it a benchmark for legal retrieval as well as for legal writing and lets us ask how much retrieval quality a legal opinion actually needs. Across 32 open-weight and proprietary models evaluated without retrieval, scores span 4.81-76.42 out of 100. Supplying the law helps modestly: across seven models and eight retrieval configurations, retrieval performance varies nearly threefold and buys at most 4.1 essay points, and nothing significant for three of the seven, while an oracle with 91% gold-norm recall improves scores by 2-6 points. Essay quality strongly tracks prior knowledge: verbatim statute recall, measured in a separate task, correlates at $ρ= 0.92$ over 32 models.",
@@ -187417,10 +188127,12 @@
     "primary_category": "cs.AI",
     "published": "2026-11-14",
     "s2": {
-     "checked": "2026-11-17",
-     "types": [],
+     "checked": "2026-12-17",
+     "types": [
+      "Review"
+     ],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Grant proposal writing remains a manual, labor-intensive bottleneck: proposals must satisfy rigid, agency-specific templates, and the same intellectual content must be repeatedly re-encoded into incompatible formats across funding organizations. We introduce FundingClaw, a multi-agent framework built on template-driven skill selection, where a Template Parser ingests any agency's specification and selects the appropriate writing skills for each stage, so that one research brief can produce compliant proposals for NSFC, NSF, KAKENHI, or ERC without modifying generation logic. A blueprint-skeleton strategy drafts a structured outline before any prose is written, mitigating the semantic drift that plagues long-form generation. Three sequential stages produce the rationale, research content, and research foundation sections, with multi-source verification of the PI's record and optional PDF-grounded extraction of representative works. Optional human feedback checkpoints and a closed-loop self-review complete the pipeline. Evaluated on ten research topics with an eight-dimension rubric, FundingClaw outperforms the baseline, narrowing the gap with human level for laborious funding proposal. The code will be released upon acceptance.",

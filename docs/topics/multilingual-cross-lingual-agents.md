@@ -2,15 +2,16 @@
 
 > Applying LLM agents beyond English: multilingual and cross-lingual transfer, non-English tool use and planning, localized writing assistants, and language- or culture-specific agent benchmarks. Survey axis for adapting agent workflows to Korean and other language communities.
 
-537 papers, newest first. Generated on **2026-12-17** (UTC).
+538 papers, newest first. Generated on **2026-12-17** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (314)](#2026) · [2025 (145)](#2025) · [2024 (78)](#2024)
+Browse by year: [2026 (315)](#2026) · [2025 (145)](#2025) · [2024 (78)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-16**|<details><summary>LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation</summary><br>Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, s...</details>|-|Ruichao Mao et al.|[2612.26010](https://arxiv.org/abs/2612.26010)|null|
 |**2026-12-15**|<details><summary>Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries</summary><br>Long-horizon software engineering agents rely on context compaction to continue beyond a bounded context. However, sparse terminal rewards conflate pre-compaction history with subsequent decisions, making outcome and efficiency credit difficult to localize. Existing critic-based and trajectory-level approaches either estimate long-range credit indirectly or assign the same coarse signal across decisions with different effects. We introduce Hinge, which treats compaction boundaries as natural com...</details>|-|Chenghao Sun et al.|[2612.23859](https://arxiv.org/abs/2612.23859)|null|
 |**2026-12-14**|<details><summary>RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding</summary><br>Background and Objectives. Clinical coding workflows can repeatedly omit procedures or lose diagnostic evidence. RSI-ICD traces these errors and automatically revises the multi-agent program that assigns International Classification of Diseases (ICD) codes. Methods. A review agent checks disputed codes against the clinical record and ICD catalog. A teacher revises prompts and program logic. A verifier compares each frozen revision with its parent on the same records and logs when to reuse an edi...</details>|-|Aonan Su et al.|[2612.21618](https://arxiv.org/abs/2612.21618)|null|
 |**2026-12-14**|<details><summary>LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction</summary><br>An AI assistant can report a corrected fact while omitting another fact that still applies. It can also give the right answer after a correction takes effect even if it applied the change too early. LangState provides two sets of multilingual test cases to detect these failures. In 48 held-out episodes with English, Hindi, and Spanish source texts, automated judges rated both A-MEM and Mem0 1.0.11 correct on every updated fact. A-MEM included the unchanged fact in all 48 answers and Mem0 include...</details>|-|Shivam Negi et al.|[2612.21429](https://arxiv.org/abs/2612.21429)|null|
