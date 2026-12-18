@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-17** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-18** (UTC).
 Back to the [main page](../README.md).
 
-1113 of 4273 papers carry venue evidence.
+1118 of 4292 papers carry venue evidence.
 
-## Top-tier venues (760)
+## Top-tier venues (764)
 
 ### EMNLP (227)
 
@@ -363,7 +363,7 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (98)
+### NeurIPS (99)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
@@ -391,6 +391,7 @@ Back to the [main page](../README.md).
 |**2026-11-06**|Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL|NeurIPS 2026|Reward & Value Models|[2611.09828](https://arxiv.org/abs/2611.09828)|
 |**2026-11-05**|When Scores Conflict with Preferences: Pre-Alignment Diagnosis and Adaptive Correction of Constraint Drift in DPO|NeurIPS 2026|Reward & Value Models|[2611.07375](https://arxiv.org/abs/2611.07375)|
 |**2026-11-03**|Correct Labels Are Not Enough: Reliable Metadata Can Silently Control Model Behavior|NeurIPS 2026|Reward & Value Models|[2611.04395](https://arxiv.org/abs/2611.04395)|
+|**2026-11-02**|Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models|NeurIPS 2026|Self-Refine & Self-Correction|[2612.28231](https://arxiv.org/abs/2612.28231)|
 |**2026-11-01**|Lie Routing Vision Language Models for View-Robust 3D Understanding|NeurIPS 2026|Semantic Drift & Faithfulness|[2611.02306](https://arxiv.org/abs/2611.02306)|
 |**2026-10-31**|AdKnob: Ad Intensity Control and Labeling for LLM-Native Advertising|NeurIPS 2026|Reward & Value Models|[2611.00822](https://arxiv.org/abs/2611.00822)|
 |**2026-10-22**|Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation|NeurIPS 2026|Semantic Drift & Faithfulness|[2610.30685](https://arxiv.org/abs/2610.30685)|
@@ -466,12 +467,13 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### AAAI (88)
+### AAAI (89)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
 |**2026-12-16**|TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models|AAAI 2027|Iterative Revision & Text Editing|[2612.26137](https://arxiv.org/abs/2612.26137)|
 |**2026-12-16**|Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL|AAAI 2027|Reward & Value Models|[2612.26113](https://arxiv.org/abs/2612.26113)|
+|**2026-12-16**|Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews|AAAI 2027|Semantic Drift & Faithfulness, Text Quality Evaluation|[2612.27329](https://arxiv.org/abs/2612.27329)|
 |**2026-12-14**|Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling|AAAI|Semantic Drift & Faithfulness|[2612.23275](https://arxiv.org/abs/2612.23275)|
 |**2026-12-13**|JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures|AAAI 2027|Reward & Value Models|[2612.21055](https://arxiv.org/abs/2612.21055)|
 |**2026-12-12**|Understanding Complementarity Among Process Reward Models|AAAI 2027|Reward & Value Models|[2612.19505](https://arxiv.org/abs/2612.19505)|
@@ -559,10 +561,11 @@ Back to the [main page](../README.md).
 |**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
 |**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
 
-### ICLR (81)
+### ICLR (82)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-17**|SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents|ICLR|Multilingual & Cross-Lingual Agents|[2612.29124](https://arxiv.org/abs/2612.29124)|
 |**2026-11-09**|Enforcing Axioms for AI Alignment under Loss-Based Rules|ICLR 2026|Reward & Value Models|[2611.13369](https://arxiv.org/abs/2611.13369)|
 |**2026-10-31**|Enhancing Language Model Reasoning with Structured Multi-Level Modeling|ICLR 2026|Reward & Value Models, Search & Control for Generation|[2611.00616](https://arxiv.org/abs/2611.00616)|
 |**2026-05-06**|StoryAlign: Evaluating and Training Reward Models for Story Generation|ICLR 2026|Writing Agent|[2605.04831](https://arxiv.org/abs/2605.04831)|
@@ -791,10 +794,11 @@ Back to the [main page](../README.md).
 |**2024-02-25**|Understanding Public Perceptions of AI Conversational Agents: A Cross-Cultural Analysis|CHI 2024|Multilingual & Cross-Lingual Agents|[2402.16039](https://arxiv.org/abs/2402.16039)|
 |**2024-01-19**|Rambler: Supporting Writing With Speech via LLM-Assisted Gist Manipulation|CHI 2024|Iterative Revision & Text Editing|[2401.10838](https://arxiv.org/abs/2401.10838)|
 
-### KDD (8)
+### KDD (9)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-17**|FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation|KDD 2027|Semantic Drift & Faithfulness|[2612.28814](https://arxiv.org/abs/2612.28814)|
 |**2026-11-14**|The Critic Can Hurt: On the Safety of Critics in LLM-Guided AutoML Search|KDD 2027|Self-Refine & Self-Correction|[2611.19037](https://arxiv.org/abs/2611.19037)|
 |**2026-11-09**|UniHam: A Large-Scale SOC-Complete Dataset and Benchmark for Hamiltonian Learning in Materials|KDD 2026|Text Quality Evaluation|[2611.12509](https://arxiv.org/abs/2611.12509)|
 |**2026-09-29**|STEPS: Scene Text Editing with Preserved Style Using Diffusion and Contrastive Style Encoding|KDD 2026|Iterative Revision & Text Editing|[2609.38636](https://arxiv.org/abs/2609.38636)|
@@ -1125,7 +1129,7 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (153)
+## Workshops (154)
 
 ### NeurIPS (54)
 
@@ -1232,10 +1236,11 @@ Back to the [main page](../README.md).
 |**2024-11-12**|Entropy Controllable Direct Preference Optimization|ICML 2025 (workshop)|Reward & Value Models|[2411.07595](https://arxiv.org/abs/2411.07595)|
 |**2024-07-01**|Self-Cognition in Large Language Models: An Exploratory Study|ICML 2024 (workshop)|Writing Agent|[2407.01505](https://arxiv.org/abs/2407.01505)|
 
-### AAAI (15)
+### AAAI (16)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-17**|Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams|AAAI (workshop)|Reward & Value Models, Text Quality Evaluation|[2612.28801](https://arxiv.org/abs/2612.28801)|
 |**2026-12-15**|Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move|AAAI (workshop)|Semantic Drift & Faithfulness|[2612.23682](https://arxiv.org/abs/2612.23682)|
 |**2026-12-08**|JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder|AAAI (workshop)|Writing Agent|[2612.13132](https://arxiv.org/abs/2612.13132)|
 |**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|

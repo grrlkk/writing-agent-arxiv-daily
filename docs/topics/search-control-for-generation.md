@@ -2,15 +2,16 @@
 
 > Tree search, verifier-guided decoding, backtracking, stopping criteria — the control layer around accept / reject / rollback / stop (B3/W4).
 
-305 papers, newest first. Generated on **2026-12-17** (UTC).
+306 papers, newest first. Generated on **2026-12-18** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (207)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
+Browse by year: [2026 (208)](#2026) · [2025 (68)](#2025) · [2024 (30)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-17**|<details><summary>Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs</summary><br>Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget wit...</details>|-|Sukmin Cho et al.|[2612.28028](https://arxiv.org/abs/2612.28028)|null|
 |**2026-12-14**|<details><summary>Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows</summary><br>Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system is safe only as a human-machine team: an automatic verifier accepts some drafts and routes the rest to an engineer. Two error types matter to that engineer: rejected drafts cost review time; accepted but wrong drafts (silent failures) are never reviewed at all. We study this split, deliberately restr...</details>|-|Mouhammed Soliman et al.|[2612.23323](https://arxiv.org/abs/2612.23323)|null|
 |**2026-12-14**|<details><summary>Looped Transformers: From Parameter Efficiency to Inference-Time Scaling</summary><br>Looped Transformers decouple computational depth from parameter count by repeatedly applying the same block of layers. Early work on machine translation used this flexibility to reduce model size and allocate computation adaptively across tokens. Recent studies of inference-time scaling have explored whether additional passes enable a trained model to solve more complex problems. This paper examines how architecture and training shape the use of intermediate results in language modeling, compute...</details>|-|Yulin Li|[2612.21644](https://arxiv.org/abs/2612.21644)|null|
 |**2026-12-14**|<details><summary>Circuit: Counterfactual Influence Routing for Budgeted Language-Model Reasoning</summary><br>Inference-time scaling improves language-model reasoning, but current methods spend compute on complete samples or branch at steps selected by likelihood, entropy, or a learned value. These signals need not identify pivotal steps: decisions for which a plausible local change alters the final answer. We introduce Circuit, a black-box search algorithm that routes test-time compute by counterfactual influence. Given a draft trace, Circuit replaces candidate steps with admissible alternatives, runs...</details>|-|Yuxuan Li et al.|[2612.21581](https://arxiv.org/abs/2612.21581)|null|
