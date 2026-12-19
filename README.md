@@ -3,7 +3,7 @@
 Automatically updated arXiv tracker for **writing agent** research — the literature
 axis behind FEAK-TC (transition-level, value-guided revision control for Korean writing).
 
-> Last updated: **2026-12-18** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
+> Last updated: **2026-12-19** (UTC) · [Papers by venue](docs/venues.md) · [Topics and research-axis mapping](KEYWORDS.md) · [Full archive](docs/archive.md)
 
 Run it yourself: `pip install -r requirements.txt && python daily_arxiv.py`
 
@@ -22,31 +22,6 @@ papers using the year links under each topic; the preview shows the newest 20.
 - [Semantic Drift & Faithfulness](#semantic-drift--faithfulness) (282)
 - [Search & Control for Generation](#search--control-for-generation) (306)
 - [Korean Writing & NLP](#korean-writing--nlp) (74)
-
-## New in this update (22)
-
-- `Multilingual & Cross-Lingual Agents` [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](https://arxiv.org/abs/2612.29124)
-- `Multilingual & Cross-Lingual Agents` [Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech](https://arxiv.org/abs/2612.28911)
-- `Writing Agent` [Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932)
-- `Writing Agent` [Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing](https://arxiv.org/abs/2612.27601)
-- `Self-Refine & Self-Correction` [Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models](https://arxiv.org/abs/2612.28231)
-- `Reward & Value Models` [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403)
-- `Reward & Value Models` [Generative Verification of Evolving Code States for Early Feedback and RL Rewards](https://arxiv.org/abs/2612.29253)
-- `Reward & Value Models` [SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision](https://arxiv.org/abs/2612.28671)
-- `Reward & Value Models` [VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization](https://arxiv.org/abs/2612.28305)
-- `Reward & Value Models` [Inference Scaling](https://arxiv.org/abs/2612.27736)
-- `Reward & Value Models` [Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams](https://arxiv.org/abs/2612.28801)
-- `Reward & Value Models` [MARSAD: A Multilingual NLP Workbench for Traceable and Reproducible Research](https://arxiv.org/abs/2612.28355)
-- `Text Quality Evaluation` [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](https://arxiv.org/abs/2612.27710)
-- `Text Quality Evaluation` [FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](https://arxiv.org/abs/2612.29424)
-- `Text Quality Evaluation` [MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models](https://arxiv.org/abs/2612.29149)
-- `Text Quality Evaluation` [Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams](https://arxiv.org/abs/2612.28801)
-- `Text Quality Evaluation` [Representation Regularization and Human Alignment in Embedding-Based Text Evaluation](https://arxiv.org/abs/2612.27932)
-- `Text Quality Evaluation` [Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews](https://arxiv.org/abs/2612.27329)
-- `Text Quality Evaluation` [SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery](https://arxiv.org/abs/2612.05996)
-- `Semantic Drift & Faithfulness` [FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation](https://arxiv.org/abs/2612.28814)
-- `Semantic Drift & Faithfulness` [Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews](https://arxiv.org/abs/2612.27329)
-- `Search & Control for Generation` [Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs](https://arxiv.org/abs/2612.28028)
 
 ## Multilingual & Cross-Lingual Agents
 
