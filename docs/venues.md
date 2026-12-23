@@ -9,17 +9,18 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-20** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-23** (UTC).
 Back to the [main page](../README.md).
 
-1118 of 4292 papers carry venue evidence.
+1133 of 4346 papers carry venue evidence.
 
-## Top-tier venues (764)
+## Top-tier venues (776)
 
-### EMNLP (227)
+### EMNLP (228)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-18**|Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval|EMNLP 2026|Synthetic Preference Data|[2612.30455](https://arxiv.org/abs/2612.30455)|
 |**2026-11-18**|ReflectRec: Cycle-Consistency Preference Verification for LLM-based Recommendation|EMNLP 2026|Search & Control for Generation|[2611.23969](https://arxiv.org/abs/2611.23969)|
 |**2026-10-27**|QMUL_AK at AISA-ArabicFC: Schema-Constrained Function Calling with ALLaM|EMNLP 2026|Multilingual & Cross-Lingual Agents|[2610.37995](https://arxiv.org/abs/2610.37995)|
 |**2026-10-21**|TIDE: Tree-Induced Fine-Grained Diagnostic Evaluation from Model Behaviors|EMNLP 2026|Text Quality Evaluation|[2610.29985](https://arxiv.org/abs/2610.29985)|
@@ -363,10 +364,12 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (99)
+### NeurIPS (101)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-21**|The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge|NeurIPS 2026|Text Quality Evaluation|[2612.34382](https://arxiv.org/abs/2612.34382)|
+|**2026-12-21**|From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation|NeurIPS 2026|Text Quality Evaluation|[2612.34021](https://arxiv.org/abs/2612.34021)|
 |**2026-12-15**|From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation|NeurIPS 2026|Reward & Value Models|[2612.24442](https://arxiv.org/abs/2612.24442)|
 |**2026-12-14**|PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents|NeurIPS 2026|Reward & Value Models|[2612.23406](https://arxiv.org/abs/2612.23406)|
 |**2026-12-09**|Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing|NeurIPS 2026|Text Quality Evaluation|[2612.14282](https://arxiv.org/abs/2612.14282)|
@@ -467,10 +470,12 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### AAAI (89)
+### AAAI (91)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-21**|SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization|AAAI 2027|Reward & Value Models|[2612.34791](https://arxiv.org/abs/2612.34791)|
+|**2026-12-19**|Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning|AAAI 2025|Reward & Value Models, Synthetic Preference Data|[2612.32469](https://arxiv.org/abs/2612.32469)|
 |**2026-12-16**|TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models|AAAI 2027|Iterative Revision & Text Editing|[2612.26137](https://arxiv.org/abs/2612.26137)|
 |**2026-12-16**|Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL|AAAI 2027|Reward & Value Models|[2612.26113](https://arxiv.org/abs/2612.26113)|
 |**2026-12-16**|Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews|AAAI 2027|Semantic Drift & Faithfulness, Text Quality Evaluation|[2612.27329](https://arxiv.org/abs/2612.27329)|
@@ -561,10 +566,17 @@ Back to the [main page](../README.md).
 |**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
 |**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
 
-### ICLR (82)
+### ICLR (89)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-21**|Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers|ICLR 2027|Text Quality Evaluation|[2612.35119](https://arxiv.org/abs/2612.35119)|
+|**2026-12-20**|Learning Soft Constraints from Reversed and Recoverable Preference Pairs|ICLR 2027|Reward & Value Models, Synthetic Preference Data|[2612.33326](https://arxiv.org/abs/2612.33326)|
+|**2026-12-18**|KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$|ICLR 2027|Reward & Value Models|[2612.30260](https://arxiv.org/abs/2612.30260)|
+|**2026-12-18**|Code as Policies via Geometry-Conditioned Branching and Evolution|ICLR 2027|Self-Refine & Self-Correction|[2612.30258](https://arxiv.org/abs/2612.30258)|
+|**2026-12-18**|Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training|ICLR 2027|Synthetic Preference Data|[2612.31639](https://arxiv.org/abs/2612.31639)|
+|**2026-12-18**|The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation|ICLR 2027|Text Quality Evaluation|[2612.30229](https://arxiv.org/abs/2612.30229)|
+|**2026-12-18**|Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge|ICLR 2027|Text Quality Evaluation|[2612.29954](https://arxiv.org/abs/2612.29954)|
 |**2026-12-17**|SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents|ICLR|Multilingual & Cross-Lingual Agents|[2612.29124](https://arxiv.org/abs/2612.29124)|
 |**2026-11-09**|Enforcing Axioms for AI Alignment under Loss-Based Rules|ICLR 2026|Reward & Value Models|[2611.13369](https://arxiv.org/abs/2611.13369)|
 |**2026-10-31**|Enhancing Language Model Reasoning with Structured Multi-Level Modeling|ICLR 2026|Reward & Value Models, Search & Control for Generation|[2611.00616](https://arxiv.org/abs/2611.00616)|
@@ -923,7 +935,7 @@ Back to the [main page](../README.md).
 |---|---|---|---|---|
 |**2026-11-12**|Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression|WSDM|Synthetic Preference Data|[2611.16384](https://arxiv.org/abs/2611.16384)|
 
-## Findings tracks (108)
+## Findings tracks (109)
 
 ### EMNLP (60)
 
@@ -1022,10 +1034,11 @@ Back to the [main page](../README.md).
 |**2024-06-13**|Multi-Agent Collaboration via Cross-Team Orchestration|ACL 2024 (findings)|Writing Agent|[2406.08979](https://arxiv.org/abs/2406.08979)|
 |**2024-06-05**|Knowledge-Infused Legal Wisdom: Navigating LLM Consultation through the Lens of Diagnostics and Positive-Unlabeled Reinforcement Learning|ACL 2024 (findings)|Search & Control for Generation|[2406.03600](https://arxiv.org/abs/2406.03600)|
 
-### EACL (16)
+### EACL (17)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-20**|GenEAES: A Framework for Generative Explainable Essay Scoring using Reinforcement Learning|EACL 2027 (findings)|Text Quality Evaluation|[2612.33064](https://arxiv.org/abs/2612.33064)|
 |**2026-12-05**|FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality|EACL 2027 (findings)|Text Quality Evaluation|[2612.08550](https://arxiv.org/abs/2612.08550)|
 |**2026-12-04**|SPEAR: Span-focused and Persona-Enhanced AI Text Detection|EACL 2027 (findings)|Writing Agent|[2612.07623](https://arxiv.org/abs/2612.07623)|
 |**2026-12-03**|Rethinking Text Simplification Evaluation as Preference Learning|EACL 2027 (findings)|Reward & Value Models|[2612.06254](https://arxiv.org/abs/2612.06254)|
@@ -1058,7 +1071,7 @@ Back to the [main page](../README.md).
 |---|---|---|---|---|
 |**2025-12-22**|EchoTrail-GUI: Building Actionable Memory for GUI Agents via Critic-Guided Self-Exploration|CVPR 2026 (findings)|Reward & Value Models|[2512.19396](https://arxiv.org/abs/2512.19396)|
 
-## Other venues (39)
+## Other venues (40)
 
 ### ACM MM (10)
 
@@ -1075,10 +1088,11 @@ Back to the [main page](../README.md).
 |**2024-10-27**|Uncovering Capabilities of Model Pruning in Graph Contrastive Learning|ACM MM 2024|Synthetic Preference Data|[2410.20356](https://arxiv.org/abs/2410.20356)|
 |**2024-07-31**|Generative Expressive Conversational Speech Synthesis|ACM MM 2024|Multilingual & Cross-Lingual Agents|[2407.21491](https://arxiv.org/abs/2407.21491)|
 
-### ECCV (9)
+### ECCV (10)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-18**|DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling|ECCV 2026|Reward & Value Models|[2612.30164](https://arxiv.org/abs/2612.30164)|
 |**2026-09-07**|LoGAN: Multilingual Font Localization with Generative Agents|ECCV 2026|Multilingual & Cross-Lingual Agents|[2609.07029](https://arxiv.org/abs/2609.07029)|
 |**2026-07-26**|Hybrid Advantage Estimation with Unified Critic for VLM Agentic Reinforcement Learning|ECCV 2026|Self-Refine & Self-Correction|[2607.23605](https://arxiv.org/abs/2607.23605)|
 |**2026-07-17**|Knowledge-Centric Agents for Workflow Generation in ComfyUI|ECCV 2026|Self-Refine & Self-Correction|[2607.15845](https://arxiv.org/abs/2607.15845)|
@@ -1129,12 +1143,13 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (154)
+## Workshops (155)
 
-### NeurIPS (54)
+### NeurIPS (55)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-18**|Scalable Search Heuristics for Inoculation Prompting|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.30148](https://arxiv.org/abs/2612.30148)|
 |**2026-12-11**|Active Preference Learning Under Deployment Shift and Ties|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.18466](https://arxiv.org/abs/2612.18466)|
 |**2026-12-11**|Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures|NeurIPS 2026 (workshop)|Self-Refine & Self-Correction|[2612.19200](https://arxiv.org/abs/2612.19200)|
 |**2026-12-03**|TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models|NeurIPS 2026 (workshop)|Iterative Revision & Text Editing|[2612.04835](https://arxiv.org/abs/2612.04835)|
