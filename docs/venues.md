@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-23** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-25** (UTC).
 Back to the [main page](../README.md).
 
-1133 of 4346 papers carry venue evidence.
+1146 of 4411 papers carry venue evidence.
 
-## Top-tier venues (776)
+## Top-tier venues (782)
 
 ### EMNLP (228)
 
@@ -364,12 +364,14 @@ Back to the [main page](../README.md).
 |**2024-01-02**|CharacterEval: A Chinese Benchmark for Role-Playing Conversational Agent Evaluation|ACL 2024|Multilingual & Cross-Lingual Agents|[2401.01275](https://arxiv.org/abs/2401.01275)|
 |**2022-10-25**|Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation|ACL 2022|Korean Writing & NLP|[2210.14389](https://arxiv.org/abs/2210.14389)|
 
-### NeurIPS (101)
+### NeurIPS (103)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
-|**2026-12-21**|The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge|NeurIPS 2026|Text Quality Evaluation|[2612.34382](https://arxiv.org/abs/2612.34382)|
+|**2026-12-23**|SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy|NeurIPS 2026|Self-Refine & Self-Correction|[2612.40612](https://arxiv.org/abs/2612.40612)|
+|**2026-12-22**|Learning to Surpass: Training Tool-Using Agents with Anchored Feedback|NeurIPS 2026|Reward & Value Models|[2612.36912](https://arxiv.org/abs/2612.36912)|
 |**2026-12-21**|From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation|NeurIPS 2026|Text Quality Evaluation|[2612.34021](https://arxiv.org/abs/2612.34021)|
+|**2026-12-21**|The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge|NeurIPS 2026|Text Quality Evaluation|[2612.34382](https://arxiv.org/abs/2612.34382)|
 |**2026-12-15**|From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation|NeurIPS 2026|Reward & Value Models|[2612.24442](https://arxiv.org/abs/2612.24442)|
 |**2026-12-14**|PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents|NeurIPS 2026|Reward & Value Models|[2612.23406](https://arxiv.org/abs/2612.23406)|
 |**2026-12-09**|Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing|NeurIPS 2026|Text Quality Evaluation|[2612.14282](https://arxiv.org/abs/2612.14282)|
@@ -470,6 +472,104 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
+### ICLR (93)
+
+|Publish Date|Title|Venue|Topics|PDF|
+|---|---|---|---|---|
+|**2026-12-24**|Titrate: Evaluating LLM agents with fewer executions|ICLR 2027|Search & Control for Generation|[2612.40453](https://arxiv.org/abs/2612.40453)|
+|**2026-12-23**|MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference|ICLR 2027|Self-Refine & Self-Correction|[2612.39913](https://arxiv.org/abs/2612.39913)|
+|**2026-12-22**|Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning|ICLR 2027|Text Quality Evaluation|[2612.37570](https://arxiv.org/abs/2612.37570)|
+|**2026-12-21**|Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers|ICLR 2027|Text Quality Evaluation|[2612.35119](https://arxiv.org/abs/2612.35119)|
+|**2026-12-20**|Learning Soft Constraints from Reversed and Recoverable Preference Pairs|ICLR 2027|Reward & Value Models, Synthetic Preference Data|[2612.33326](https://arxiv.org/abs/2612.33326)|
+|**2026-12-18**|KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$|ICLR 2027|Reward & Value Models|[2612.30260](https://arxiv.org/abs/2612.30260)|
+|**2026-12-18**|Code as Policies via Geometry-Conditioned Evolution|ICLR 2027|Self-Refine & Self-Correction|[2612.30258](https://arxiv.org/abs/2612.30258)|
+|**2026-12-18**|Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training|ICLR 2027|Synthetic Preference Data|[2612.31639](https://arxiv.org/abs/2612.31639)|
+|**2026-12-18**|Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge|ICLR 2027|Text Quality Evaluation|[2612.29954](https://arxiv.org/abs/2612.29954)|
+|**2026-12-18**|The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation|ICLR 2027|Text Quality Evaluation|[2612.30229](https://arxiv.org/abs/2612.30229)|
+|**2026-12-17**|SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents|ICLR|Multilingual & Cross-Lingual Agents|[2612.29124](https://arxiv.org/abs/2612.29124)|
+|**2026-11-09**|Enforcing Axioms for AI Alignment under Loss-Based Rules|ICLR 2026|Reward & Value Models|[2611.13369](https://arxiv.org/abs/2611.13369)|
+|**2026-10-31**|Enhancing Language Model Reasoning with Structured Multi-Level Modeling|ICLR 2026|Reward & Value Models, Search & Control for Generation|[2611.00616](https://arxiv.org/abs/2611.00616)|
+|**2026-10-27**|Follow the Gradient: Tracing Safety Degradation Back to Training Data|ICLR 2027|Text Quality Evaluation|[2610.37481](https://arxiv.org/abs/2610.37481)|
+|**2026-05-06**|StoryAlign: Evaluating and Training Reward Models for Story Generation|ICLR 2026|Writing Agent|[2605.04831](https://arxiv.org/abs/2605.04831)|
+|**2026-04-10**|Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models|ICLR 2026|Writing Agent|[2605.28828](https://arxiv.org/abs/2605.28828)|
+|**2026-03-28**|Improving Attributed Long-form Question Answering with Intent Awareness|ICLR 2026|Writing Agent|[2603.27435](https://arxiv.org/abs/2603.27435)|
+|**2026-02-09**|CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation|ICLR 2026|Korean Writing & NLP|[2602.20170](https://arxiv.org/abs/2602.20170)|
+|**2025-12-29**|Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance|ICLR 2025|Reward & Value Models|[2512.23461](https://arxiv.org/abs/2512.23461)|
+|**2025-12-18**|Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game|ICLR 2025|Reward & Value Models|[2512.16626](https://arxiv.org/abs/2512.16626)|
+|**2025-12-18**|Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning|ICLR 2025|Reward & Value Models|[2512.16917](https://arxiv.org/abs/2512.16917)|
+|**2025-12-15**|Let's (not) just put things in Context: Test-Time Training for Long-Context LLMs|ICLR 2025|Search & Control for Generation|[2512.13898](https://arxiv.org/abs/2512.13898)|
+|**2025-12-09**|TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models|ICLR 2025|Reward & Value Models|[2512.08153](https://arxiv.org/abs/2512.08153)|
+|**2025-12-09**|Fluent Alignment with Disfluent Judges: Post-training for Lower-resource Languages|ICLR 2026|Reward & Value Models|[2512.08777](https://arxiv.org/abs/2512.08777)|
+|**2025-12-07**|Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation|ICLR 2025|Writing Agent|[2512.06690](https://arxiv.org/abs/2512.06690)|
+|**2025-12-01**|Zero-Overhead Introspection for Adaptive Test-Time Compute|ICLR 2025|Reward & Value Models, Search & Control for Generation|[2512.01457](https://arxiv.org/abs/2512.01457)|
+|**2025-11-28**|Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match|ICLR 2025|Self-Refine & Self-Correction|[2511.22972](https://arxiv.org/abs/2511.22972)|
+|**2025-11-27**|RefineBench: Evaluating Refinement Capability of Language Models via Checklists|ICLR 2025|Self-Refine & Self-Correction|[2511.22173](https://arxiv.org/abs/2511.22173)|
+|**2025-10-29**|Metis-SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start|ICLR 2026|Synthetic Preference Data|[2510.25801](https://arxiv.org/abs/2510.25801)|
+|**2025-10-24**|Beyond Pairwise: Empowering LLM Alignment With Ranked Choice Modeling|ICLR 2025|Synthetic Preference Data|[2510.23631](https://arxiv.org/abs/2510.23631)|
+|**2025-10-23**|Why DPO is a Misspecified Estimator and How to Fix It|ICLR 2025|Synthetic Preference Data|[2510.20413](https://arxiv.org/abs/2510.20413)|
+|**2025-10-18**|Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence|ICLR 2025|Search & Control for Generation|[2510.16657](https://arxiv.org/abs/2510.16657)|
+|**2025-10-17**|Learning Correlated Reward Models: Statistical Barriers and Opportunities|ICLR 2025|Synthetic Preference Data|[2510.15839](https://arxiv.org/abs/2510.15839)|
+|**2025-10-17**|When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling|ICLR 2025|Writing Agent|[2510.15346](https://arxiv.org/abs/2510.15346)|
+|**2025-10-16**|LaSeR: Reinforcement Learning with Last-Token Self-Rewarding|ICLR 2025|Search & Control for Generation|[2510.14943](https://arxiv.org/abs/2510.14943)|
+|**2025-10-16**|Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models|ICLR 2025|Search & Control for Generation, Writing Agent|[2510.15061](https://arxiv.org/abs/2510.15061)|
+|**2025-10-16**|Beyond Multi-Token Prediction: Pretraining LLMs with Future Summaries|ICLR 2025|Writing Agent|[2510.14751](https://arxiv.org/abs/2510.14751)|
+|**2025-10-15**|Towards Understanding Valuable Preference Data for Large Language Model Alignment|ICLR 2025|Synthetic Preference Data|[2510.13212](https://arxiv.org/abs/2510.13212)|
+|**2025-10-13**|Representation-Based Exploration for Language Models: From Test-Time to Post-Training|ICLR 2025|Search & Control for Generation|[2510.11686](https://arxiv.org/abs/2510.11686)|
+|**2025-10-12**|Tracing the Traces: Latent Temporal Signals for Efficient and Accurate Reasoning|ICLR 2025|Search & Control for Generation|[2510.10494](https://arxiv.org/abs/2510.10494)|
+|**2025-10-08**|Can Speech LLMs Think while Listening?|ICLR 2025|Synthetic Preference Data|[2510.07497](https://arxiv.org/abs/2510.07497)|
+|**2025-10-07**|Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability|ICLR 2026|Writing Agent|[2510.06084](https://arxiv.org/abs/2510.06084)|
+|**2025-10-03**|Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks|ICLR 2025|Semantic Drift & Faithfulness|[2510.02712](https://arxiv.org/abs/2510.02712)|
+|**2025-10-03**|Reward Model Routing in Alignment|ICLR 2025|Synthetic Preference Data|[2510.02850](https://arxiv.org/abs/2510.02850)|
+|**2025-10-02**|xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity|ICLR 2025|Search & Control for Generation|[2510.02228](https://arxiv.org/abs/2510.02228)|
+|**2025-10-01**|Copy-Paste to Mitigate Large Language Model Hallucinations|ICLR 2025|Synthetic Preference Data|[2510.00508](https://arxiv.org/abs/2510.00508)|
+|**2025-09-30**|Attribution-Guided Decoding|ICLR 2026|Search & Control for Generation|[2509.26307](https://arxiv.org/abs/2509.26307)|
+|**2025-09-27**|p-less Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding|ICLR 2025|Writing Agent|[2509.23234](https://arxiv.org/abs/2509.23234)|
+|**2025-09-25**|CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering|ICLR 2025|Search & Control for Generation|[2509.21035](https://arxiv.org/abs/2509.21035)|
+|**2025-09-05**|Post-training Large Language Models for Diverse High-Quality Responses|ICLR 2025|Writing Agent|[2509.04784](https://arxiv.org/abs/2509.04784)|
+|**2025-08-26**|Hybrid Deep Searcher: Scalable Parallel and Sequential Search Reasoning|ICLR 2025|Search & Control for Generation|[2508.19113](https://arxiv.org/abs/2508.19113)|
+|**2025-08-11**|WideSearch: Benchmarking Agentic Broad Info-Seeking|ICLR 2025|Multilingual & Cross-Lingual Agents|[2508.07999](https://arxiv.org/abs/2508.07999)|
+|**2025-06-23**|Improving Black-Box Generative Attacks via Generator Semantic Consistency|ICLR 2025|Semantic Drift & Faithfulness|[2506.18248](https://arxiv.org/abs/2506.18248)|
+|**2025-06-23**|LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning|ICLR 2025|Writing Agent|[2506.18841](https://arxiv.org/abs/2506.18841)|
+|**2025-06-12**|VINCIE: Unlocking In-context Image Editing from Video|ICLR 2025|Writing Agent|[2506.10941](https://arxiv.org/abs/2506.10941)|
+|**2024-12-16**|SPaR: Self-Play with Tree-Search Refinement to Improve Instruction-Following in Large Language Models|ICLR 2024|Reward & Value Models, Self-Refine & Self-Correction|[2412.11605](https://arxiv.org/abs/2412.11605)|
+|**2024-12-04**|Weighted-Reward Preference Optimization for Implicit Model Fusion|ICLR 2025|Reward & Value Models|[2412.03187](https://arxiv.org/abs/2412.03187)|
+|**2024-12-01**|CoRNStack: High-Quality Contrastive Data for Better Code Retrieval and Reranking|ICLR 2024|Synthetic Preference Data|[2412.01007](https://arxiv.org/abs/2412.01007)|
+|**2024-11-25**|Preference Optimization for Reasoning with Pseudo Feedback|ICLR 2024|Reward & Value Models|[2411.16345](https://arxiv.org/abs/2411.16345)|
+|**2024-11-25**|Interpreting Language Reward Models via Contrastive Explanations|ICLR 2024|Reward & Value Models|[2411.16502](https://arxiv.org/abs/2411.16502)|
+|**2024-11-12**|Aligning Visual Contrastive learning models via Preference Optimization|ICLR 2024|Reward & Value Models|[2411.08923](https://arxiv.org/abs/2411.08923)|
+|**2024-11-04**|MM-Embed: Universal Multimodal Retrieval with Multimodal LLMs|ICLR 2024|Synthetic Preference Data|[2411.02571](https://arxiv.org/abs/2411.02571)|
+|**2024-10-25**|Fictitious Synthetic Data Can Improve LLM Factuality via Prerequisite Learning|ICLR 2024|Writing Agent|[2410.19290](https://arxiv.org/abs/2410.19290)|
+|**2024-10-19**|SPA-Bench: A Comprehensive Benchmark for SmartPhone Agent Evaluation|ICLR 2024|Multilingual & Cross-Lingual Agents|[2410.15164](https://arxiv.org/abs/2410.15164)|
+|**2024-10-17**|Preference Diffusion for Recommendation|ICLR 2025|Synthetic Preference Data|[2410.13117](https://arxiv.org/abs/2410.13117)|
+|**2024-10-17**|Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions|ICLR 2024|Synthetic Preference Data|[2410.13788](https://arxiv.org/abs/2410.13788)|
+|**2024-10-17**|Limits to scalable evaluation at the frontier: LLM as Judge won't beat twice the data|ICLR 2024|Text Quality Evaluation|[2410.13341](https://arxiv.org/abs/2410.13341)|
+|**2024-10-16**|CREAM: Consistency Regularized Self-Rewarding Language Models|ICLR 2024|Synthetic Preference Data, Text Quality Evaluation|[2410.12735](https://arxiv.org/abs/2410.12735)|
+|**2024-10-14**|Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only|ICLR 2024|Text Quality Evaluation|[2410.11055](https://arxiv.org/abs/2410.11055)|
+|**2024-10-11**|SuperCorrect: Advancing Small LLM Reasoning with Thought Template Distillation and Self-Correction|ICLR 2024|Self-Refine & Self-Correction|[2410.09008](https://arxiv.org/abs/2410.09008)|
+|**2024-10-10**|Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning|ICLR 2024|Search & Control for Generation|[2410.08146](https://arxiv.org/abs/2410.08146)|
+|**2024-10-10**|MACPO: Weak-to-Strong Alignment via Multi-Agent Contrastive Preference Optimization|ICLR 2024|Synthetic Preference Data|[2410.07672](https://arxiv.org/abs/2410.07672)|
+|**2024-10-09**|Self-Boosting Large Language Models with Synthetic Preference Data|ICLR 2024|Synthetic Preference Data|[2410.06961](https://arxiv.org/abs/2410.06961)|
+|**2024-10-08**|Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?|ICLR 2024|Synthetic Preference Data|[2410.05584](https://arxiv.org/abs/2410.05584)|
+|**2024-10-08**|Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG|ICLR 2024|Synthetic Preference Data|[2410.05983](https://arxiv.org/abs/2410.05983)|
+|**2024-10-07**|RevisEval: Improving LLM-as-a-Judge via Response-Adapted References|ICLR 2024|Iterative Revision & Text Editing, Text Quality Evaluation|[2410.05193](https://arxiv.org/abs/2410.05193)|
+|**2024-10-07**|TLDR: Token-Level Detective Reward Model for Large Vision Language Models|ICLR 2024|Synthetic Preference Data|[2410.04734](https://arxiv.org/abs/2410.04734)|
+|**2024-10-07**|As Simple as Fine-tuning: LLM Alignment via Bidirectional Negative Feedback Loss|ICLR 2024|Synthetic Preference Data|[2410.04834](https://arxiv.org/abs/2410.04834)|
+|**2024-10-07**|DOPL: Direct Online Preference Learning for Restless Bandits with Preference Feedback|ICLR 2024|Synthetic Preference Data|[2410.05527](https://arxiv.org/abs/2410.05527)|
+|**2024-10-04**|Can Watermarked LLMs be Identified by Users via Crafted Prompts?|ICLR 2024|Iterative Revision & Text Editing|[2410.03168](https://arxiv.org/abs/2410.03168)|
+|**2024-10-03**|Contextual Document Embeddings|ICLR 2024|Synthetic Preference Data|[2410.02525](https://arxiv.org/abs/2410.02525)|
+|**2024-10-03**|Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge|ICLR 2024|Text Quality Evaluation|[2410.02736](https://arxiv.org/abs/2410.02736)|
+|**2024-10-03**|Beyond correlation: The Impact of Human Uncertainty in Measuring the Effectiveness of Automatic Evaluation and LLM-as-a-Judge|ICLR 2024|Text Quality Evaluation|[2410.03775](https://arxiv.org/abs/2410.03775)|
+|**2024-10-02**|ExACT: Teaching AI Agents to Explore with Reflective-MCTS and Exploratory Learning|ICLR 2024|Search & Control for Generation|[2410.02052](https://arxiv.org/abs/2410.02052)|
+|**2024-10-02**|Moral Alignment for LLM Agents|ICLR 2024|Synthetic Preference Data|[2410.01639](https://arxiv.org/abs/2410.01639)|
+|**2024-10-01**|Beyond Scalar Reward Model: Learning Generative Judge from Preference Data|ICLR 2025|Synthetic Preference Data|[2410.03742](https://arxiv.org/abs/2410.03742)|
+|**2024-09-19**|Training Language Models to Self-Correct via Reinforcement Learning|ICLR 2024|Self-Refine & Self-Correction|[2409.12917](https://arxiv.org/abs/2409.12917)|
+|**2024-09-03**|LongGenBench: Benchmarking Long-Form Generation in Long Context LLMs|ICLR 2024|Writing Agent|[2409.02076](https://arxiv.org/abs/2409.02076)|
+|**2024-08-27**|Generative Verifiers: Reward Modeling as Next-Token Prediction|ICLR 2024|Text Quality Evaluation|[2408.15240](https://arxiv.org/abs/2408.15240)|
+|**2024-07-01**|Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs|ICLR 2025|Writing Agent|[2407.01082](https://arxiv.org/abs/2407.01082)|
+|**2024-06-28**|MetaDesigner: Advancing Artistic Typography Through AI-Driven, User-Centric, and Multilingual WordArt Synthesis|ICLR 2024|Multilingual & Cross-Lingual Agents|[2406.19859](https://arxiv.org/abs/2406.19859)|
+|**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
+|**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
+
 ### AAAI (91)
 
 |Publish Date|Title|Venue|Topics|PDF|
@@ -565,100 +665,6 @@ Back to the [main page](../README.md).
 |**2024-06-18**|SafeInfer: Context Adaptive Decoding Time Safety Alignment for Large Language Models|AAAI 2024|Search & Control for Generation|[2406.12274](https://arxiv.org/abs/2406.12274)|
 |**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
 |**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
-
-### ICLR (89)
-
-|Publish Date|Title|Venue|Topics|PDF|
-|---|---|---|---|---|
-|**2026-12-21**|Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers|ICLR 2027|Text Quality Evaluation|[2612.35119](https://arxiv.org/abs/2612.35119)|
-|**2026-12-20**|Learning Soft Constraints from Reversed and Recoverable Preference Pairs|ICLR 2027|Reward & Value Models, Synthetic Preference Data|[2612.33326](https://arxiv.org/abs/2612.33326)|
-|**2026-12-18**|KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$|ICLR 2027|Reward & Value Models|[2612.30260](https://arxiv.org/abs/2612.30260)|
-|**2026-12-18**|Code as Policies via Geometry-Conditioned Branching and Evolution|ICLR 2027|Self-Refine & Self-Correction|[2612.30258](https://arxiv.org/abs/2612.30258)|
-|**2026-12-18**|Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training|ICLR 2027|Synthetic Preference Data|[2612.31639](https://arxiv.org/abs/2612.31639)|
-|**2026-12-18**|The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation|ICLR 2027|Text Quality Evaluation|[2612.30229](https://arxiv.org/abs/2612.30229)|
-|**2026-12-18**|Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge|ICLR 2027|Text Quality Evaluation|[2612.29954](https://arxiv.org/abs/2612.29954)|
-|**2026-12-17**|SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents|ICLR|Multilingual & Cross-Lingual Agents|[2612.29124](https://arxiv.org/abs/2612.29124)|
-|**2026-11-09**|Enforcing Axioms for AI Alignment under Loss-Based Rules|ICLR 2026|Reward & Value Models|[2611.13369](https://arxiv.org/abs/2611.13369)|
-|**2026-10-31**|Enhancing Language Model Reasoning with Structured Multi-Level Modeling|ICLR 2026|Reward & Value Models, Search & Control for Generation|[2611.00616](https://arxiv.org/abs/2611.00616)|
-|**2026-05-06**|StoryAlign: Evaluating and Training Reward Models for Story Generation|ICLR 2026|Writing Agent|[2605.04831](https://arxiv.org/abs/2605.04831)|
-|**2026-04-10**|Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models|ICLR 2026|Writing Agent|[2605.28828](https://arxiv.org/abs/2605.28828)|
-|**2026-03-28**|Improving Attributed Long-form Question Answering with Intent Awareness|ICLR 2026|Writing Agent|[2603.27435](https://arxiv.org/abs/2603.27435)|
-|**2026-02-09**|CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation|ICLR 2026|Korean Writing & NLP|[2602.20170](https://arxiv.org/abs/2602.20170)|
-|**2025-12-29**|Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance|ICLR 2025|Reward & Value Models|[2512.23461](https://arxiv.org/abs/2512.23461)|
-|**2025-12-18**|Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game|ICLR 2025|Reward & Value Models|[2512.16626](https://arxiv.org/abs/2512.16626)|
-|**2025-12-18**|Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning|ICLR 2025|Reward & Value Models|[2512.16917](https://arxiv.org/abs/2512.16917)|
-|**2025-12-15**|Let's (not) just put things in Context: Test-Time Training for Long-Context LLMs|ICLR 2025|Search & Control for Generation|[2512.13898](https://arxiv.org/abs/2512.13898)|
-|**2025-12-09**|TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models|ICLR 2025|Reward & Value Models|[2512.08153](https://arxiv.org/abs/2512.08153)|
-|**2025-12-09**|Fluent Alignment with Disfluent Judges: Post-training for Lower-resource Languages|ICLR 2026|Reward & Value Models|[2512.08777](https://arxiv.org/abs/2512.08777)|
-|**2025-12-07**|Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation|ICLR 2025|Writing Agent|[2512.06690](https://arxiv.org/abs/2512.06690)|
-|**2025-12-01**|Zero-Overhead Introspection for Adaptive Test-Time Compute|ICLR 2025|Reward & Value Models, Search & Control for Generation|[2512.01457](https://arxiv.org/abs/2512.01457)|
-|**2025-11-28**|Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match|ICLR 2025|Self-Refine & Self-Correction|[2511.22972](https://arxiv.org/abs/2511.22972)|
-|**2025-11-27**|RefineBench: Evaluating Refinement Capability of Language Models via Checklists|ICLR 2025|Self-Refine & Self-Correction|[2511.22173](https://arxiv.org/abs/2511.22173)|
-|**2025-10-29**|Metis-SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start|ICLR 2026|Synthetic Preference Data|[2510.25801](https://arxiv.org/abs/2510.25801)|
-|**2025-10-24**|Beyond Pairwise: Empowering LLM Alignment With Ranked Choice Modeling|ICLR 2025|Synthetic Preference Data|[2510.23631](https://arxiv.org/abs/2510.23631)|
-|**2025-10-23**|Why DPO is a Misspecified Estimator and How to Fix It|ICLR 2025|Synthetic Preference Data|[2510.20413](https://arxiv.org/abs/2510.20413)|
-|**2025-10-18**|Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence|ICLR 2025|Search & Control for Generation|[2510.16657](https://arxiv.org/abs/2510.16657)|
-|**2025-10-17**|Learning Correlated Reward Models: Statistical Barriers and Opportunities|ICLR 2025|Synthetic Preference Data|[2510.15839](https://arxiv.org/abs/2510.15839)|
-|**2025-10-17**|When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling|ICLR 2025|Writing Agent|[2510.15346](https://arxiv.org/abs/2510.15346)|
-|**2025-10-16**|LaSeR: Reinforcement Learning with Last-Token Self-Rewarding|ICLR 2025|Search & Control for Generation|[2510.14943](https://arxiv.org/abs/2510.14943)|
-|**2025-10-16**|Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models|ICLR 2025|Search & Control for Generation, Writing Agent|[2510.15061](https://arxiv.org/abs/2510.15061)|
-|**2025-10-16**|Beyond Multi-Token Prediction: Pretraining LLMs with Future Summaries|ICLR 2025|Writing Agent|[2510.14751](https://arxiv.org/abs/2510.14751)|
-|**2025-10-15**|Towards Understanding Valuable Preference Data for Large Language Model Alignment|ICLR 2025|Synthetic Preference Data|[2510.13212](https://arxiv.org/abs/2510.13212)|
-|**2025-10-13**|Representation-Based Exploration for Language Models: From Test-Time to Post-Training|ICLR 2025|Search & Control for Generation|[2510.11686](https://arxiv.org/abs/2510.11686)|
-|**2025-10-12**|Tracing the Traces: Latent Temporal Signals for Efficient and Accurate Reasoning|ICLR 2025|Search & Control for Generation|[2510.10494](https://arxiv.org/abs/2510.10494)|
-|**2025-10-08**|Can Speech LLMs Think while Listening?|ICLR 2025|Synthetic Preference Data|[2510.07497](https://arxiv.org/abs/2510.07497)|
-|**2025-10-07**|Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability|ICLR 2026|Writing Agent|[2510.06084](https://arxiv.org/abs/2510.06084)|
-|**2025-10-03**|Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks|ICLR 2025|Semantic Drift & Faithfulness|[2510.02712](https://arxiv.org/abs/2510.02712)|
-|**2025-10-03**|Reward Model Routing in Alignment|ICLR 2025|Synthetic Preference Data|[2510.02850](https://arxiv.org/abs/2510.02850)|
-|**2025-10-02**|xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity|ICLR 2025|Search & Control for Generation|[2510.02228](https://arxiv.org/abs/2510.02228)|
-|**2025-10-01**|Copy-Paste to Mitigate Large Language Model Hallucinations|ICLR 2025|Synthetic Preference Data|[2510.00508](https://arxiv.org/abs/2510.00508)|
-|**2025-09-30**|Attribution-Guided Decoding|ICLR 2026|Search & Control for Generation|[2509.26307](https://arxiv.org/abs/2509.26307)|
-|**2025-09-27**|p-less Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding|ICLR 2025|Writing Agent|[2509.23234](https://arxiv.org/abs/2509.23234)|
-|**2025-09-25**|CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering|ICLR 2025|Search & Control for Generation|[2509.21035](https://arxiv.org/abs/2509.21035)|
-|**2025-09-05**|Post-training Large Language Models for Diverse High-Quality Responses|ICLR 2025|Writing Agent|[2509.04784](https://arxiv.org/abs/2509.04784)|
-|**2025-08-26**|Hybrid Deep Searcher: Scalable Parallel and Sequential Search Reasoning|ICLR 2025|Search & Control for Generation|[2508.19113](https://arxiv.org/abs/2508.19113)|
-|**2025-08-11**|WideSearch: Benchmarking Agentic Broad Info-Seeking|ICLR 2025|Multilingual & Cross-Lingual Agents|[2508.07999](https://arxiv.org/abs/2508.07999)|
-|**2025-06-23**|Improving Black-Box Generative Attacks via Generator Semantic Consistency|ICLR 2025|Semantic Drift & Faithfulness|[2506.18248](https://arxiv.org/abs/2506.18248)|
-|**2025-06-23**|LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning|ICLR 2025|Writing Agent|[2506.18841](https://arxiv.org/abs/2506.18841)|
-|**2025-06-12**|VINCIE: Unlocking In-context Image Editing from Video|ICLR 2025|Writing Agent|[2506.10941](https://arxiv.org/abs/2506.10941)|
-|**2024-12-16**|SPaR: Self-Play with Tree-Search Refinement to Improve Instruction-Following in Large Language Models|ICLR 2024|Reward & Value Models, Self-Refine & Self-Correction|[2412.11605](https://arxiv.org/abs/2412.11605)|
-|**2024-12-04**|Weighted-Reward Preference Optimization for Implicit Model Fusion|ICLR 2025|Reward & Value Models|[2412.03187](https://arxiv.org/abs/2412.03187)|
-|**2024-12-01**|CoRNStack: High-Quality Contrastive Data for Better Code Retrieval and Reranking|ICLR 2024|Synthetic Preference Data|[2412.01007](https://arxiv.org/abs/2412.01007)|
-|**2024-11-25**|Preference Optimization for Reasoning with Pseudo Feedback|ICLR 2024|Reward & Value Models|[2411.16345](https://arxiv.org/abs/2411.16345)|
-|**2024-11-25**|Interpreting Language Reward Models via Contrastive Explanations|ICLR 2024|Reward & Value Models|[2411.16502](https://arxiv.org/abs/2411.16502)|
-|**2024-11-12**|Aligning Visual Contrastive learning models via Preference Optimization|ICLR 2024|Reward & Value Models|[2411.08923](https://arxiv.org/abs/2411.08923)|
-|**2024-11-04**|MM-Embed: Universal Multimodal Retrieval with Multimodal LLMs|ICLR 2024|Synthetic Preference Data|[2411.02571](https://arxiv.org/abs/2411.02571)|
-|**2024-10-25**|Fictitious Synthetic Data Can Improve LLM Factuality via Prerequisite Learning|ICLR 2024|Writing Agent|[2410.19290](https://arxiv.org/abs/2410.19290)|
-|**2024-10-19**|SPA-Bench: A Comprehensive Benchmark for SmartPhone Agent Evaluation|ICLR 2024|Multilingual & Cross-Lingual Agents|[2410.15164](https://arxiv.org/abs/2410.15164)|
-|**2024-10-17**|Preference Diffusion for Recommendation|ICLR 2025|Synthetic Preference Data|[2410.13117](https://arxiv.org/abs/2410.13117)|
-|**2024-10-17**|Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions|ICLR 2024|Synthetic Preference Data|[2410.13788](https://arxiv.org/abs/2410.13788)|
-|**2024-10-17**|Limits to scalable evaluation at the frontier: LLM as Judge won't beat twice the data|ICLR 2024|Text Quality Evaluation|[2410.13341](https://arxiv.org/abs/2410.13341)|
-|**2024-10-16**|CREAM: Consistency Regularized Self-Rewarding Language Models|ICLR 2024|Synthetic Preference Data, Text Quality Evaluation|[2410.12735](https://arxiv.org/abs/2410.12735)|
-|**2024-10-14**|Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only|ICLR 2024|Text Quality Evaluation|[2410.11055](https://arxiv.org/abs/2410.11055)|
-|**2024-10-11**|SuperCorrect: Advancing Small LLM Reasoning with Thought Template Distillation and Self-Correction|ICLR 2024|Self-Refine & Self-Correction|[2410.09008](https://arxiv.org/abs/2410.09008)|
-|**2024-10-10**|Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning|ICLR 2024|Search & Control for Generation|[2410.08146](https://arxiv.org/abs/2410.08146)|
-|**2024-10-10**|MACPO: Weak-to-Strong Alignment via Multi-Agent Contrastive Preference Optimization|ICLR 2024|Synthetic Preference Data|[2410.07672](https://arxiv.org/abs/2410.07672)|
-|**2024-10-09**|Self-Boosting Large Language Models with Synthetic Preference Data|ICLR 2024|Synthetic Preference Data|[2410.06961](https://arxiv.org/abs/2410.06961)|
-|**2024-10-08**|Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?|ICLR 2024|Synthetic Preference Data|[2410.05584](https://arxiv.org/abs/2410.05584)|
-|**2024-10-08**|Long-Context LLMs Meet RAG: Overcoming Challenges for Long Inputs in RAG|ICLR 2024|Synthetic Preference Data|[2410.05983](https://arxiv.org/abs/2410.05983)|
-|**2024-10-07**|RevisEval: Improving LLM-as-a-Judge via Response-Adapted References|ICLR 2024|Iterative Revision & Text Editing, Text Quality Evaluation|[2410.05193](https://arxiv.org/abs/2410.05193)|
-|**2024-10-07**|TLDR: Token-Level Detective Reward Model for Large Vision Language Models|ICLR 2024|Synthetic Preference Data|[2410.04734](https://arxiv.org/abs/2410.04734)|
-|**2024-10-07**|As Simple as Fine-tuning: LLM Alignment via Bidirectional Negative Feedback Loss|ICLR 2024|Synthetic Preference Data|[2410.04834](https://arxiv.org/abs/2410.04834)|
-|**2024-10-07**|DOPL: Direct Online Preference Learning for Restless Bandits with Preference Feedback|ICLR 2024|Synthetic Preference Data|[2410.05527](https://arxiv.org/abs/2410.05527)|
-|**2024-10-04**|Can Watermarked LLMs be Identified by Users via Crafted Prompts?|ICLR 2024|Iterative Revision & Text Editing|[2410.03168](https://arxiv.org/abs/2410.03168)|
-|**2024-10-03**|Contextual Document Embeddings|ICLR 2024|Synthetic Preference Data|[2410.02525](https://arxiv.org/abs/2410.02525)|
-|**2024-10-03**|Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge|ICLR 2024|Text Quality Evaluation|[2410.02736](https://arxiv.org/abs/2410.02736)|
-|**2024-10-03**|Beyond correlation: The Impact of Human Uncertainty in Measuring the Effectiveness of Automatic Evaluation and LLM-as-a-Judge|ICLR 2024|Text Quality Evaluation|[2410.03775](https://arxiv.org/abs/2410.03775)|
-|**2024-10-02**|ExACT: Teaching AI Agents to Explore with Reflective-MCTS and Exploratory Learning|ICLR 2024|Search & Control for Generation|[2410.02052](https://arxiv.org/abs/2410.02052)|
-|**2024-10-02**|Moral Alignment for LLM Agents|ICLR 2024|Synthetic Preference Data|[2410.01639](https://arxiv.org/abs/2410.01639)|
-|**2024-10-01**|Beyond Scalar Reward Model: Learning Generative Judge from Preference Data|ICLR 2025|Synthetic Preference Data|[2410.03742](https://arxiv.org/abs/2410.03742)|
-|**2024-09-19**|Training Language Models to Self-Correct via Reinforcement Learning|ICLR 2024|Self-Refine & Self-Correction|[2409.12917](https://arxiv.org/abs/2409.12917)|
-|**2024-09-03**|LongGenBench: Benchmarking Long-Form Generation in Long Context LLMs|ICLR 2024|Writing Agent|[2409.02076](https://arxiv.org/abs/2409.02076)|
-|**2024-08-27**|Generative Verifiers: Reward Modeling as Next-Token Prediction|ICLR 2024|Text Quality Evaluation|[2408.15240](https://arxiv.org/abs/2408.15240)|
-|**2024-07-01**|Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs|ICLR 2025|Writing Agent|[2407.01082](https://arxiv.org/abs/2407.01082)|
-|**2024-06-28**|MetaDesigner: Advancing Artistic Typography Through AI-Driven, User-Centric, and Multilingual WordArt Synthesis|ICLR 2024|Multilingual & Cross-Lingual Agents|[2406.19859](https://arxiv.org/abs/2406.19859)|
-|**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
-|**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
 ### ICML (43)
 
@@ -862,7 +868,7 @@ Back to the [main page](../README.md).
 |**2024-10-22**|Optimizing LLMs with Direct Preferences: A Data Efficiency Perspective|SIGIR 2024|Synthetic Preference Data|[2410.16586](https://arxiv.org/abs/2410.16586)|
 |**2024-05-02**|On the Evaluation of Machine-Generated Reports|SIGIR 2024|Writing Agent|[2405.00982](https://arxiv.org/abs/2405.00982)|
 
-## Strong venues (41)
+## Strong venues (42)
 
 ### COLING (22)
 
@@ -917,17 +923,18 @@ Back to the [main page](../README.md).
 |**2024-12-25**|Using Large Language Models for Automated Grading of Student Writing about Science|AIED 2024|Text Quality Evaluation|[2412.18719](https://arxiv.org/abs/2412.18719)|
 |**2024-11-28**|The Impact of Example Selection in Few-Shot Prompting on Automated Essay Scoring Using GPT Models|AIED 2024|Text Quality Evaluation|[2411.18924](https://arxiv.org/abs/2411.18924)|
 
+### IUI (2)
+
+|Publish Date|Title|Venue|Topics|PDF|
+|---|---|---|---|---|
+|**2026-12-22**|Leveraging Dialogues for Contribution Attribution in Human-AI Co-Writing|IUI 2027|Writing Agent|[2612.36315](https://arxiv.org/abs/2612.36315)|
+|**2024-10-26**|Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks|IUI 2024|Text Quality Evaluation|[2410.20266](https://arxiv.org/abs/2410.20266)|
+
 ### CoNLL (1)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
 |**2025-12-05**|Capturing Classic Authorial Style in Long-Form Story Generation with GRPO Fine-Tuning|CoNLL 2026|Reward & Value Models, Text Quality Evaluation, Writing Agent|[2512.05747](https://arxiv.org/abs/2512.05747)|
-
-### IUI (1)
-
-|Publish Date|Title|Venue|Topics|PDF|
-|---|---|---|---|---|
-|**2024-10-26**|Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks|IUI 2024|Text Quality Evaluation|[2410.20266](https://arxiv.org/abs/2410.20266)|
 
 ### WSDM (1)
 
@@ -1143,12 +1150,15 @@ Back to the [main page](../README.md).
 |**2024-09-17**|Improving Speech Emotion Recognition in Under-Resourced Languages via Speech-to-Speech Translation with Bootstrapping Data Selection|ICASSP 2025|Multilingual & Cross-Lingual Agents|[2409.10985](https://arxiv.org/abs/2409.10985)|
 |**2024-01-12**|Adaptive Data Augmentation for Aspect Sentiment Quad Prediction|ICASSP 2024|Search & Control for Generation|[2401.06394](https://arxiv.org/abs/2401.06394)|
 
-## Workshops (155)
+## Workshops (160)
 
-### NeurIPS (55)
+### NeurIPS (59)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-23**|OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds|NeurIPS 2026 (workshop)|Iterative Revision & Text Editing|[2612.39938](https://arxiv.org/abs/2612.39938)|
+|**2026-12-21**|Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors|NeurIPS 2026 (workshop)|Text Quality Evaluation|[2612.35764](https://arxiv.org/abs/2612.35764)|
+|**2026-12-20**|TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.35534](https://arxiv.org/abs/2612.35534)|
 |**2026-12-18**|Scalable Search Heuristics for Inoculation Prompting|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.30148](https://arxiv.org/abs/2612.30148)|
 |**2026-12-11**|Active Preference Learning Under Deployment Shift and Ties|NeurIPS 2026 (workshop)|Reward & Value Models|[2612.18466](https://arxiv.org/abs/2612.18466)|
 |**2026-12-11**|Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures|NeurIPS 2026 (workshop)|Self-Refine & Self-Correction|[2612.19200](https://arxiv.org/abs/2612.19200)|
@@ -1160,6 +1170,7 @@ Back to the [main page](../README.md).
 |**2026-11-16**|AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents|NeurIPS 2026 (workshop)|Reward & Value Models|[2611.20605](https://arxiv.org/abs/2611.20605)|
 |**2026-11-16**|Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle|NeurIPS 2026 (workshop)|Reward & Value Models|[2611.21538](https://arxiv.org/abs/2611.21538)|
 |**2026-11-16**|Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment|NeurIPS 2026 (workshop)|Synthetic Preference Data|[2611.20635](https://arxiv.org/abs/2611.20635)|
+|**2026-11-14**|Clinical Journey Crew: An Agentic Framework for Evidence-Grounded Longitudinal Summarization of Pediatric ASD Therapy Notes|NeurIPS 2026 (workshop)|Multilingual & Cross-Lingual Agents|[2612.41118](https://arxiv.org/abs/2612.41118)|
 |**2026-11-12**|Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents|NeurIPS 2026 (workshop)|Search & Control for Generation|[2611.17539](https://arxiv.org/abs/2611.17539)|
 |**2026-11-10**|MITRA-Swarm: Injecting Explicit Linguistic Structure into Foundation Models for Classical Machine Translation|NeurIPS 2026 (workshop)|Self-Refine & Self-Correction|[2611.14675](https://arxiv.org/abs/2611.14675)|
 |**2026-11-09**|Wrong the Same Way: Cross-Prompt Sharing Both Suppresses and Amplifies Reward Hacking in RLVR|NeurIPS 2026 (workshop)|Reward & Value Models|[2611.13218](https://arxiv.org/abs/2611.13218)|
@@ -1229,6 +1240,28 @@ Back to the [main page](../README.md).
 |**2024-10-07**|Mechanistic?|EMNLP 2024 (workshop)|Semantic Drift & Faithfulness|[2410.09087](https://arxiv.org/abs/2410.09087)|
 |**2024-06-24**|The GPT-WritingPrompts Dataset: A Comparative Analysis of Character Portrayal in Short Stories|EMNLP 2024 (workshop)|Writing Agent|[2406.16767](https://arxiv.org/abs/2406.16767)|
 
+### AAAI (17)
+
+|Publish Date|Title|Venue|Topics|PDF|
+|---|---|---|---|---|
+|**2026-12-22**|NoteStradamus: Notes to Predict Closed LLM Behavior|AAAI 2027 (workshop)|Writing Agent|[2612.36386](https://arxiv.org/abs/2612.36386)|
+|**2026-12-17**|Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams|AAAI (workshop)|Reward & Value Models, Text Quality Evaluation|[2612.28801](https://arxiv.org/abs/2612.28801)|
+|**2026-12-15**|Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move|AAAI (workshop)|Semantic Drift & Faithfulness|[2612.23682](https://arxiv.org/abs/2612.23682)|
+|**2026-12-08**|JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder|AAAI (workshop)|Writing Agent|[2612.13132](https://arxiv.org/abs/2612.13132)|
+|**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|
+|**2026-12-03**|Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks|AAAI (workshop)|Text Quality Evaluation|[2612.05682](https://arxiv.org/abs/2612.05682)|
+|**2026-12-02**|Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It|AAAI (workshop)|Multilingual & Cross-Lingual Agents|[2612.04613](https://arxiv.org/abs/2612.04613)|
+|**2025-12-22**|Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment|AAAI 2026 (workshop)|Text Quality Evaluation|[2601.08849](https://arxiv.org/abs/2601.08849)|
+|**2025-12-19**|ReGal: A First Look at PPO-based Legal AI for Judgment Prediction and Summarization in India|AAAI 2026 (workshop)|Reward & Value Models, Synthetic Preference Data, Text Quality Evaluation|[2512.18014](https://arxiv.org/abs/2512.18014)|
+|**2025-12-05**|ARCANE: A Multi-Agent Framework for Interpretable and Configurable Alignment|AAAI 2026 (workshop)|Reward & Value Models|[2512.06196](https://arxiv.org/abs/2512.06196)|
+|**2025-12-05**|The Seeds of Scheming: Weakness of Will in the Building Blocks of Agentic Systems|AAAI 2026 (workshop)|Semantic Drift & Faithfulness|[2512.05449](https://arxiv.org/abs/2512.05449)|
+|**2025-12-05**|Dynamic Alignment for Collective Agency: Toward a Scalable Self-Improving Framework for Open-Ended LLM Alignment|AAAI 2026 (workshop)|Synthetic Preference Data|[2512.05464](https://arxiv.org/abs/2512.05464)|
+|**2025-12-01**|DrawingBench: Evaluating Spatial Reasoning and UI Interaction Capabilities of Large Language Models through Mouse-Based Drawing Tasks|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2512.01174](https://arxiv.org/abs/2512.01174)|
+|**2025-12-01**|LLM-as-a-Judge for Scalable Test Coverage Evaluation: Accuracy, Operational Reliability, and Cost|AAAI 2026 (workshop)|Text Quality Evaluation|[2512.01232](https://arxiv.org/abs/2512.01232)|
+|**2025-11-25**|"Are We Done Yet?": A Vision-Based Judge for Autonomous Task Completion of Computer Use Agents|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2511.20067](https://arxiv.org/abs/2511.20067)|
+|**2025-11-22**|A superpersuasive autonomous policy debating system|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2511.17854](https://arxiv.org/abs/2511.17854)|
+|**2024-12-23**|Towards Intrinsic Self-Correction Enhancement in Monte Carlo Tree Search Boosted Reasoning via Iterative Preference Learning|AAAI 2025 (workshop)|Reward & Value Models, Self-Refine & Self-Correction|[2412.17397](https://arxiv.org/abs/2412.17397)|
+
 ### ICML (17)
 
 |Publish Date|Title|Venue|Topics|PDF|
@@ -1250,27 +1283,6 @@ Back to the [main page](../README.md).
 |**2025-11-18**|ReflexGrad: Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing|ICML 2026 (workshop)|Self-Refine & Self-Correction|[2511.14584](https://arxiv.org/abs/2511.14584)|
 |**2024-11-12**|Entropy Controllable Direct Preference Optimization|ICML 2025 (workshop)|Reward & Value Models|[2411.07595](https://arxiv.org/abs/2411.07595)|
 |**2024-07-01**|Self-Cognition in Large Language Models: An Exploratory Study|ICML 2024 (workshop)|Writing Agent|[2407.01505](https://arxiv.org/abs/2407.01505)|
-
-### AAAI (16)
-
-|Publish Date|Title|Venue|Topics|PDF|
-|---|---|---|---|---|
-|**2026-12-17**|Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams|AAAI (workshop)|Reward & Value Models, Text Quality Evaluation|[2612.28801](https://arxiv.org/abs/2612.28801)|
-|**2026-12-15**|Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move|AAAI (workshop)|Semantic Drift & Faithfulness|[2612.23682](https://arxiv.org/abs/2612.23682)|
-|**2026-12-08**|JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder|AAAI (workshop)|Writing Agent|[2612.13132](https://arxiv.org/abs/2612.13132)|
-|**2026-12-07**|Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX|AAAI 2027 (workshop)|Multilingual & Cross-Lingual Agents|[2612.10760](https://arxiv.org/abs/2612.10760)|
-|**2026-12-03**|Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks|AAAI (workshop)|Text Quality Evaluation|[2612.05682](https://arxiv.org/abs/2612.05682)|
-|**2026-12-02**|Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It|AAAI (workshop)|Multilingual & Cross-Lingual Agents|[2612.04613](https://arxiv.org/abs/2612.04613)|
-|**2025-12-22**|Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment|AAAI 2026 (workshop)|Text Quality Evaluation|[2601.08849](https://arxiv.org/abs/2601.08849)|
-|**2025-12-19**|ReGal: A First Look at PPO-based Legal AI for Judgment Prediction and Summarization in India|AAAI 2026 (workshop)|Reward & Value Models, Synthetic Preference Data, Text Quality Evaluation|[2512.18014](https://arxiv.org/abs/2512.18014)|
-|**2025-12-05**|ARCANE: A Multi-Agent Framework for Interpretable and Configurable Alignment|AAAI 2026 (workshop)|Reward & Value Models|[2512.06196](https://arxiv.org/abs/2512.06196)|
-|**2025-12-05**|The Seeds of Scheming: Weakness of Will in the Building Blocks of Agentic Systems|AAAI 2026 (workshop)|Semantic Drift & Faithfulness|[2512.05449](https://arxiv.org/abs/2512.05449)|
-|**2025-12-05**|Dynamic Alignment for Collective Agency: Toward a Scalable Self-Improving Framework for Open-Ended LLM Alignment|AAAI 2026 (workshop)|Synthetic Preference Data|[2512.05464](https://arxiv.org/abs/2512.05464)|
-|**2025-12-01**|DrawingBench: Evaluating Spatial Reasoning and UI Interaction Capabilities of Large Language Models through Mouse-Based Drawing Tasks|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2512.01174](https://arxiv.org/abs/2512.01174)|
-|**2025-12-01**|LLM-as-a-Judge for Scalable Test Coverage Evaluation: Accuracy, Operational Reliability, and Cost|AAAI 2026 (workshop)|Text Quality Evaluation|[2512.01232](https://arxiv.org/abs/2512.01232)|
-|**2025-11-25**|"Are We Done Yet?": A Vision-Based Judge for Autonomous Task Completion of Computer Use Agents|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2511.20067](https://arxiv.org/abs/2511.20067)|
-|**2025-11-22**|A superpersuasive autonomous policy debating system|AAAI 2026 (workshop)|Self-Refine & Self-Correction|[2511.17854](https://arxiv.org/abs/2511.17854)|
-|**2024-12-23**|Towards Intrinsic Self-Correction Enhancement in Monte Carlo Tree Search Boosted Reasoning via Iterative Preference Learning|AAAI 2025 (workshop)|Reward & Value Models, Self-Refine & Self-Correction|[2412.17397](https://arxiv.org/abs/2412.17397)|
 
 ### ACL (8)
 
@@ -1385,7 +1397,7 @@ Back to the [main page](../README.md).
 |---|---|---|---|---|
 |**2024-10-28**|Fine-Grained and Multi-Dimensional Metrics for Document-Level Machine Translation|NAACL 2024 (workshop)|Text Quality Evaluation|[2410.20941](https://arxiv.org/abs/2410.20941)|
 
-## Demo tracks (12)
+## Demo tracks (13)
 
 ### EMNLP (6)
 
@@ -1406,17 +1418,18 @@ Back to the [main page](../README.md).
 |**2025-12-29**|AI4Reading: Chinese Audiobook Interpretation System Based on Multi-Agent Collaboration|ACL 2025 (demo)|Multilingual & Cross-Lingual Agents, Semantic Drift & Faithfulness|[2512.23300](https://arxiv.org/abs/2512.23300)|
 |**2025-11-30**|CodeDistiller: Automatically Generating Code Libraries for Scientific Coding Agents|ACL 2025 (demo)|Text Quality Evaluation|[2512.01089](https://arxiv.org/abs/2512.01089)|
 
+### ICLR (2)
+
+|Publish Date|Title|Venue|Topics|PDF|
+|---|---|---|---|---|
+|**2026-12-22**|Preference-Optimised Music Mastering under Degradation Chains|ICLR 2027 (demo)|Reward & Value Models|[2612.37037](https://arxiv.org/abs/2612.37037)|
+|**2025-10-30**|What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data|ICLR 2025 (demo)|Synthetic Preference Data|[2510.26202](https://arxiv.org/abs/2510.26202)|
+
 ### AAAI (1)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
 |**2025-11-06**|IntelliProof: An Argumentation Network-based Conversational Helper for Organized Reflection|AAAI 2025 (demo)|Text Quality Evaluation|[2511.04528](https://arxiv.org/abs/2511.04528)|
-
-### ICLR (1)
-
-|Publish Date|Title|Venue|Topics|PDF|
-|---|---|---|---|---|
-|**2025-10-30**|What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data|ICLR 2025 (demo)|Synthetic Preference Data|[2510.26202](https://arxiv.org/abs/2510.26202)|
 
 ### SIGIR (1)
 

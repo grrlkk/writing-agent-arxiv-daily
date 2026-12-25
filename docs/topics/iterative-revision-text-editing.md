@@ -2,15 +2,16 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-222 papers, newest first. Generated on **2026-12-23** (UTC).
+223 papers, newest first. Generated on **2026-12-25** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (139)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
+Browse by year: [2026 (140)](#2026) · [2025 (46)](#2025) · [2024 (37)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-23**|<details><summary>OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds</summary><br>We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints. To bypass non-differentiable token spaces, we compute directional derivatives of a surrogate objective function in continuous embedding space, decoupling gradient evaluation from sequence generation. We...</details>|NeurIPS 2026 (workshop)|Amirfarrokh Iranitalab et al.|[2612.39938](https://arxiv.org/abs/2612.39938)|null|
 |**2026-12-19**|<details><summary>TranslActive: Supporting Translators' Active Intervention in Machine Translation with LLMs</summary><br>Machine translation is commonly integrated into translators' work through post-editing, which limits them to passively editing machine output. This workflow reduces their control over the translation process, relegating them to less creative and more mechanical tasks. We aim to facilitate their autonomy and expertise throughout the machine translation process by aligning LLMs with their cognitive processes and professional workflows. Through iterative design with translation professors, we intro...</details>|-|Junhyeong Hwangbo et al.|[2612.32274](https://arxiv.org/abs/2612.32274)|null|
 |**2026-12-19**|<details><summary>Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing</summary><br>When a language model edits a human draft, the finished document mostly reflects the human author; the change between versions is where the editor acted. This makes edit-category prediction a measurement problem: should we represent the document or the edit, and do benchmark scores reflect the requested category or the instruction template used to generate it? We benchmark eight stylometric, lexical, and neural representations on all 273,418 GEN edits, then test template transfer with four repre...</details>|-|Md Olid Hasan Bhuiyan et al.|[2612.31887](https://arxiv.org/abs/2612.31887)|null|
 |**2026-12-16**|<details><summary>PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking</summary><br>Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To ad...</details>|-|Yupeng Qiu et al.|[2612.27116](https://arxiv.org/abs/2612.27116)|null|
