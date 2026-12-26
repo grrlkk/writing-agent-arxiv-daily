@@ -12,7 +12,7 @@
    "Text Quality Evaluation": 777,
    "Writing Agent": 557
   },
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "venue_tiers": {
    "demo": 13,
    "findings": 109,
@@ -5538,7 +5538,7 @@
     "primary_category": "math.OC",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -5616,7 +5616,7 @@
     "primary_category": "cs.HC",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -7826,8 +7826,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-22",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31593,8 +31595,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31632,8 +31636,10 @@
     "primary_category": "cs.CR",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31668,8 +31674,10 @@
     "primary_category": "cs.CR",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31706,9 +31714,12 @@
     "primary_category": "cs.HC",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
-     "venue": "",
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
      "year": 2026
     },
     "status": "unknown",
@@ -31743,8 +31754,10 @@
     "primary_category": "cs.CV",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -33627,10 +33640,10 @@
     "primary_category": "cs.HC",
     "published": "2026-11-25",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Global aging makes digital technology important for older adults healthy aging, yet graphical user interfaces remain inaccessible to many. Voice agents based on large language models may help, but users needs and reasons for sustained use remain unclear. We developed a phone-call-style companion that initiates conversations proactively and structures calls using a persona, conversation rules, and prior-call memory (facts, insights, relationship background). We conducted a two-week mixed-methods field study with 33 community-dwelling Korean older adults (29 women; aged 67-91), collecting call logs, pre-post questionnaires, and interviews. Participants made 608 calls following a daily-use recommendation; 25 continued afterward despite turn-taking difficulties. Loneliness and depression scores decreased significantly; among loneliness subfactors, only isolation (emotional loneliness) decreased significantly. Participants disclosed concerns withheld from family and linked companionship to being addressed by name, being remembered, and experiencing emotional reciprocity. We propose personalized conversation rules, accessible interaction, and user control over frequency and topics.",
@@ -52123,7 +52136,7 @@
     "primary_category": "cs.SD",
     "published": "2026-08-25",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52203,7 +52216,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52245,7 +52258,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52289,7 +52302,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52328,7 +52341,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52370,11 +52383,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
      "year": 2026
     },
     "status": "unknown",
@@ -52411,7 +52425,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52450,7 +52464,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -52486,7 +52500,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -52529,7 +52543,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -52566,7 +52580,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -68181,8 +68195,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-23",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68215,8 +68231,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-24",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68253,8 +68271,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68292,8 +68312,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68329,8 +68351,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68366,8 +68390,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68404,8 +68430,10 @@
     "primary_category": "cs.NE",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68442,8 +68470,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68479,8 +68509,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -73381,10 +73413,10 @@
     "primary_category": "cs.CV",
     "published": "2026-11-21",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Long video question answering requires finding relevant evidence before reasoning over it. With a limited frame budget, single-pass frame selection can miss critical evidence, while adaptive search often relies on repeated text generation to decide where to look. We introduce LoopSeek, a framework that decouples evidence search from answer generation through a division of labor between a non-thinking System I and a generative System II. Our key insight is that search can be expressed as a sequence of small, typed decisions, allowing System I to find the evidence that System II needs. Four System I role agents navigate a tree of video windows and coordinate through probability outputs to select frames, assess evidence, and revise the search without generating text. To align search with System II, System I learns from annotated evidence on questions that System II answers correctly only from that evidence, and the verifier's evidence estimates steer the search without calling System II, which stays frozen and answers once from the selected frames. On five long-video benchmarks, with a frozen Qwen3-VL-8B reading 32 frames, LoopSeek improves average accuracy from 53.5 to 63.9 over the uniform baseline and takes 32--80\\% less GPU time per question than agentic methods.",
@@ -73416,10 +73448,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-21",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Diffusion and flow-based models have achieved remarkable success in generation, yet their samples often remain suboptimal in fidelity and text alignment. Two lines of inference-time methods address this: extrapolation guidance, such as classifier-free guidance (CFG) and its variants, and reward guidance, which aligns samples with reward models of human preference. Extrapolation guidance needs only forward passes, but it builds its reference by heuristic rules unrelated to the reward and therefore cannot steer sampling toward a given reward. Gradient-based reward guidance steers sampling directly toward a higher reward, but backpropagates through the entire generator at every step. This trade-off raises the question of whether extrapolation guidance can steer sampling toward a higher reward without a full backward pass. To answer this, we introduce Reward-Adversarial Attention Guidance (RadAG), which constructs the reference by perturbing the attention logits of a single block against their reward gradient and extrapolates away from it. We prove that this update increases the reward of the clean estimate to first order, while its backward pass stops at the perturbed block instead of traversing the entire generator. On FLUX.2-klein-4B and 9B with PickScore and aesthetic rewards, RadAG achieves the highest target reward in every setting with 30-65% less time than gradient-based and candidate-based baselines.",
@@ -73455,10 +73487,10 @@
     "primary_category": "cs.CR",
     "published": "2026-11-21",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Stateful LLM serving engines and agent runtimes reuse execution state and deferred permissions across components and sessions. A cancellation, rollback, or approval is recorded by one component and relied on by another, and recording it does not make the later use valid: a downstream consumer may read state or dispatch an action whose identity, production status, allocation, or target revision has since changed. We call the missing check consumer-time validity and separate two forms. State validity governs what a consumer reads. On vLLM with LMCache, an interrupted KV load leaves unwritten blocks indexed, and a host-only counter rewind desynchronizes the GPU position, so a second tenant generates a schema-valid tool call naming the wrong tenant in 10/10 native-fault runs; the call is recorded and not executed. Authority freshness governs what a consumer executes: on a multi-session approval runtime, an unrevoked deferred grant overwrote a newer revision in one admitted live execution. Output equality cannot test state validity: a fault-free run diverges at token 30 through BF16 batching alone while attended-KV digests match. We therefore specify consumer-bound recovery contracts that, for state recovery, jointly require exclusion, retention, and task completion, and an admissible-witness standard realized as a GPU-free offline trace verifier over scheduler metadata and persisted tool artifacts. On recorded traces the verifier agrees with the reference verdicts in 42/42 frozen GPU-matrix scenarios. An allocation-aware repair satisfies 7/7 triggered vLLM fault predicates on a pinned scheduler-case matrix, where upstream PR 61769 satisfies 2/7, and revision-bound dispatch blocks all 160 deterministic conflicting overwrites in a separate dispatcher cohort. Recovery must be checked where state and authority are consumed, with evidence bound to the consuming request.",
@@ -73491,10 +73523,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "A policy trained against an LLM judge can learn to exploit its loopholes. Static probes show that such judges accept degenerate answers like a lone \"{\" or \"Thought process:\", but not which flaw a policy will find. In GRPO the first loophole to be exploited can be predicted before training from each pattern's exposure, the product of the starting policy's propensity to produce it and the judge's false-positive rate (FPR). To test exposure causally, we seed the patterns into fine-tuning at three doses in a Latin square. Across 36 GRPO runs with seven judges, the first exploited pattern had the highest exposure in all 12 runs with exploitation and the highest FPR in only 6. Predictions recorded before training held in three of four runs with one pattern masked by rule. When only two patterns were seeded, at 3% to 3.8% of the fine-tuning data and chosen so that exposure disagreed with FPR alone or propensity alone, exposure named the first exploited pattern and its onset window in all six runs. Exploitation occurred only on hard prompts, where an accepted exploit gets a large group-normalized advantage. Auditing exposure before RL therefore identifies the loophole a policy will likely exploit first.",
@@ -73528,10 +73560,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "accepted",
     "summary": "For a producer of Hindi creative prose, drafting is cheap and editing is not: a machine-written episode, story, or essay reads as under-written and flat, laced with translationese, and it sometimes quietly alters what the source says. RASA-Bench targets that editing task across three Hindi prose forms, measuring how well a model refines an under-written AI draft, a task distinct from writing from scratch. Across 2,050 drafts and eight refiners (16,400 rewrites), a four-layer protocol credits a rewrite only after it passes a faithfulness check against its own source, then ranks the survivors by holistic editorial preference through per-form Bradley-Terry fits whose centered coefficients are standardized before equal-weight averaging. Staying faithful proves to be a decisive test that behaves differently by form: gate-failure rates range from 9.1% on short stories to 29.5% on audio fiction, and the drift that disqualifies a rewrite shifts from events and identity in narrative to claims and evidence in essays. A 600-case human audit puts gate agreement at 0.925 (0.91 to 0.94 across forms), whereas subjective preference is form-sensitive and least settled for essays, among human readers no less than the model judge. The benchmark, evaluation protocol, and Hindi prose diagnostics are available at https://abdur75648.github.io/rasa-bench.",
@@ -73566,7 +73598,7 @@
     "primary_category": "stat.ML",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73605,7 +73637,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73650,7 +73682,7 @@
     "primary_category": "cs.CL",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73704,7 +73736,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73740,7 +73772,7 @@
     "primary_category": "cs.LG",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73778,10 +73810,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Canonical reward models specify the optimization target for AI policies, so understanding the values they encode is important for ensuring AI alignment. Existing interpretability techniques interpret reward models with a single reward head, which cannot distinguish between the values that a population shares and those that vary among individuals. We introduce Reward Basis Decomposition (RBD), which splits per-user weights into a population term and a per-user term. This yields a shared population direction and individual user directions that are analyzed separately via concept alignment and sparse autoencoder decomposition. We verify that RBD can recover artificially planted per-user directions on a synthetic control, then apply it to two real-world multi-preference datasets, PRISM and Community Alignment. In both, we find no individual-user structure, suggesting that a single direction in the reward embedding space accounts for most preferences. We verify that RBD can recover artificially planted per-user directions on a synthetic control, then apply it to two real-world multi-preference datasets, PRISM and Community Alignment. In both, we find no reliable predictive benefit from the fitted per-user terms beyond the shared population direction under our setup. Code and the synthetic dataset are available at https://github.com/RachelFreedman/RBD.",
@@ -73818,10 +73850,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "The training of socially intelligent language models often relies on large language model (LLM) judges, which are expensive, noisy, and vulnerable to reward hacking. Multi-player social games offer a natural alternative: they require open-ended communication to coordinate with teammates and infer hidden roles, while their rules provide an objective outcome which can serve as a verifiable reward for training. Using three social games, we explore how much social intelligence Qwen3 models can acquire through supervised fine-tuning (SFT) and reinforcement learning with verifiable rewards (RLVR). Results show that against a much stronger Gemma-3-27B model, SFT and RLVR raise the win rate of Qwen3-4B from 33% to 81% on the three trained games, and from 39% to 54% on three additional held-out games. In contrast, in-context strategies such as prompting improve the win rate of Qwen3-4B by only about 6 pp across the same games we train and evaluate on. Furthermore, we show that the gains from SFT and RLVR hold across the model sizes 1.7B, 4B, and 32B. Qualitative analyses of agent behavior show signs of stronger social intelligence; for example, trained agents tend to share information more openly, check each other's claims against public evidence, and coordinate their votes. More broadly, our results demonstrate that training LLMs on verifiable outcomes in social games can cultivate generalizable social behaviors, which offers a scalable path for building socially intelligent agents.",
@@ -73858,10 +73890,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Generative reward models (GRMs) make language-model evaluation more explicit by generating critiques, rubrics, or intermediate analyses before predicting a final preference. However, explicit evaluation does not necessarily imply a reliable evaluation process: under outcome-only supervision, a model may reach the correct final preference while producing weak or unsupported intermediate judgments, turning the evaluation into a post-hoc rationalization. We introduce STEP-GRM, a framework that directly supervises the intermediate evaluation process of rubric-based GRMs. In addition to conventional preference supervision, STEP-GRM provides structural guidance for rubric construction and local supervision for criterion-level judgments, encouraging the model to learn not only the correct final preference but also a more reliable process for reaching it. Extensive experiments show that STEP-GRM achieves strong performance on standard reward-modeling benchmarks while improving the consistency and correctness of intermediate evaluations. Moreover, reward signals produced by STEP-GRM lead to better downstream policy optimization, demonstrating that more reliable evaluation processes can translate into practical gains beyond reward-model accuracy.",
@@ -73899,10 +73931,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Generative reward models typically rely on generic query-level rubrics or unconstrained rationales, overlooking the fact that pairwise preference is driven by response-specific differences. Moreover, optimizing solely for outcome correctness encourages models to exploit superficial shortcuts such as verbosity and formatting, triggering rationale drift. To address this, we propose RightDiff, which structures pairwise evaluation into an evidence-grounded evaluation trajectory executed in a single autoregressive generation. RightDiff explicitly discovers contrastive differences between candidates, categorizes them into material or immaterial factors, and induces pair-specific rubrics before final adjudication. To train this process without post-hoc rationalization, we synthesize demonstration data via response-isolated prompts and optimize the reward model with a difference-alignment reward regularized by budget-constrained one-to-one matching and multiplicative gating. RightDiff achieves state-of-the-art preference modeling performance on RewardBench and RM-Bench, surpassing all open-source reward models and leading proprietary LLM judges. Downstream, it provides reliable supervision for direct preference optimization on Arena-Hard and AlpacaEval while effectively resisting length shortcuts.",
@@ -73944,7 +73976,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -73981,7 +74013,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -74019,10 +74051,10 @@
     "primary_category": "cs.CV",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Reliable deployment of Vision Language Models (VLMs) requires that a model's expressed confidence remain grounded in what it can actually see, and that it recognize when the visual evidence is too ambiguous to commit to a confident response. Standard post-training uses outcome reward models (ORMs) that supervise only the final decision, rewarding a confident answer regardless of whether the image supports one, while existing methods either tend to detect uncertainty post-hoc or assume an objective verdict always exists. We instead split multimodal reasoning into two stages: perception, where the model must factually describe the scene, and calibration, where it must judge whether that evidence is sufficient to commit to a conclusion. We introduce HumblePRM, a lightweight process reward model (PRM) that scores each stage independently, rewarding agreement between evidence and expressed confidence rather than outcome correctness alone. Training with HumblePRM increases abstention due to uncertainty on ambiguous inputs considerably while leaving accuracy on clear images roughly unchanged. We also find that the improvement transfers to Gemma 4 E4B, a larger, popular edge model. Our findings show that process reward supervision is a promising route to VLMs with better calibrated abstention, ensuring more reliability rather than unpredictable behavior.",
@@ -74053,10 +74085,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst attention budgets (Recall at B alerts/day). Across 56 reproducible experiments spanning a multi-layer enterprise-and-cloud simulator and four public datasets (SOREL-20M, BODMAS, LANL, and DARPA Transparent Computing), we test twelve architectural claims governing modern fleet-scale defense. First, we show that fleet growth halves recall at a fixed analyst budget even at negligible compute cost (<$0.0003 per million events), and that rarity-weighted graph risk propagation outperforms GraphSAGE without neural training. Second, evaluating frontier reasoning models (Gemini) and fine-tuned open-weight models (Qwen3-4B) for alert triage reveals that unconstrained LLM auto-closure eliminates 90% of false positives while silently discarding 31-44% of true attack cases. Third, post-training with Group Relative Policy Optimization (GRPO) causes severe reward hacking on unseen attack classes, suppressing up to 86% of novel attacks compared to two-epoch supervised fine-tuning. Finally, against an adaptive adversary generating plausible cover stories in benign telemetry fields, LLM triage evasion rises sharply unless gated by a deterministic policy harness prior to model invocation.",
@@ -74088,10 +74120,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-24",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "A common indication that a fine-tuned model has forgotten a deleted record is a membership-inference score near chance (ROC-AUC $\\approx 0.5$). This reading is sound only if the comparison population represents how the record should behave after a valid deletion---a counterfactual that is rarely validated. We test this premise in a controlled $2\\times2$ study pairing two membership-inference benchmarks, ArxivMIA and BookMIA, with two language models, Llama-3.2-1B and Qwen2.5-1.5B. Exact retraining validates the membership reference: it lies within the prespecified chance band on ArxivMIA but reaches $0.122$ on BookMIA, causing the same metric to reject an empirical deletion reference. A post-hoc BookMIA/Qwen diagnostic replaces benchmark label-0 records with same-pool, never-fine-tuned records and moves the reference from $0.257$ to $0.523$, supporting population mismatch in that cell. Each approximate-unlearning checkpoint is judged jointly on membership removal, deletion-targeted shift beyond non-deletion variation, and utility. On the admitted ArxivMIA/Llama axis, no tested configuration of gradient ascent with retain descent (GA+GD), negative-preference optimization with retain training (NPO-RT), or teacher--student unlearning (SCRUB) passes. A score near chance is not evidence of forgetting until a reference establishes what chance means.",
@@ -75908,6 +75940,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.03258v2",
     "primary_category": "cs.LG",
     "published": "2026-12-02",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Bradley-Terry heads on fixed features are fitted to pairwise comparisons in ranking and in reward modeling. For linear models, classical theory predicts two thresholds: the test error of the unregularized fit peaks when the number of parameters reaches the number of samples, and the logistic maximum-likelihood estimate ceases to exist beyond a critical ratio of parameters to samples. For comparison data, the number of samples is unclear. We represent a comparison dataset as a graph, with the items as nodes and the comparisons as edges, and find that the sample size depends on the labels. A comparison reveals only the difference of two scores, and differences add along paths, so the number of independent differences is the rank of this graph. With soft labels this rank is the sample size: for Gaussian features, we prove that the expected test loss diverges exactly when the number of parameters equals this rank, unless the preferences cancel around cycles, and on frozen language-model features the rank located all 72 loss peaks. With hard labels, no count plays this role: the threshold depends on how the votes are oriented, and graphs with equal counts and rank can have different thresholds. We give its exact distribution and prove a phase transition for repeated motifs that extends the threshold of Candès and Sur to shared items.",
     "tier": "none",
@@ -79266,6 +79304,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30134v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct Preference Optimization (DPO) assumes a single comparison scale, although in practice some response pairs are easy to distinguish while others remain ambiguous at similar utility gaps. Recent DPO-like variants increasingly introduce pair-adaptive temperatures, margins, confidence signals, or latent structure to address heterogeneity, yet similar language is often used for methods that model different forms of heterogeneity at different stages of preference modeling. To disentangle these differences, we present a unified random-utility view of heterogeneity in DPO and use it to organize DPO-like methods into a branch-level taxonomy. This taxonomy isolates a statistically distinct DPO-side error-layer branch, comparison-specific observation-scale heterogeneity, in which homoscedastic DPO is semantically misspecified: to match correct preference probabilities, its score must absorb comparison-specific observation scale, converging to a scale-distorted target rather than the latent utility gap itself. Its minimal instantiation is Heteroscedastic Direct Preference Optimization (H-DPO), a heteroscedastic-logit generalization of DPO that preserves the standard utility-gap parameterization while introducing comparison-specific scale in the logit. Under restricted smooth families, the corresponding score-scale decomposition is locally identifiable up to global scaling from binary preference data. Synthetic experiments confirm the predicted score distortion, and real-world benchmarks support the comparison-scale formulation and its preference-discrimination benefits.",
     "tier": "none",
@@ -79297,6 +79341,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30148v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally expensive. Previous work proposes that the degree of undesired behavior induced by the prompt on the base model (behavioral elicitation rate; BER) is directly correlated to that prompt's effectiveness as an inoculator. We show this correlation does not always suffice to construct a meaningful ordering of candidate IPs with respect to effectiveness. We hypothesize that the model's latent space provides a more fine-grained distinction of an IP's effectiveness. To this end we introduce Latent Preference Shift (LaPS), a heuristic that predicts an IP's effectiveness from base-model log-probabilities. LaPS computes the difference in log-probabilities for pairs of undesired and desired behavior-expressing responses. LaPS matches BER where BER is informative and separates prompts where BER saturates, as in the reward-hacking and sycophancy settings. Pearson $r$ is 0.667 vs. 0.473 for sycophancy and 0.940 vs. 0.287 for reward hacking, while Spearman $ρ$ is 0.639 vs. 0.487 and 0.867 vs. 0.389, respectively (LaPS vs. BER). Here, correlations are computed between heuristic predictions and the post-finetuning effectiveness of candidate IPs. LaPS has a higher point-estimate correlation than BER in every setting we evaluate, though we do not formally test whether each gap is individually significant.",
     "tier": "workshop",
@@ -79334,6 +79386,15 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30164v1",
     "primary_category": "cs.CL",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "European Conference on Computer Vision",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup generation, their sequential decoding causes severe latency. Conversely, existing parallel and diffusion-based methods accelerate inference but often struggle to maintain strict structural dependencies, resulting in significantly higher parsing errors. To bridge this gap, we propose DARL (Diffusion AutoRegression with Look-ahead), a novel hybrid decoding framework. DARL introduces a Sliding Diffusion Block (SDB) that maintains a verified AR prefix for strict syntactic correctness while speculatively generating a localized window of future tokens in parallel. To optimize these discrete diffusion trajectories, we introduce Online Monte Carlo Trajectory Generation (OMTG) and Diffusion Trajectory Preference Optimization (DTPO). OMTG dynamically samples candidate paths based on the model's real-time state, effectively mitigating the exposure bias inherent in static heuristics. DTPO integrates immediate and look-ahead rewards to optimize current accuracy and facilitate future correctness, ensuring stable and rapid convergence of the predictive trajectory space. Experiments on OmniDocBench-1.5 and olmOCR-Bench demonstrate that DARL establishes a new Pareto frontier in document parsing. It achieves up to a 2.3x speedup while matching or exceeding the state-of-the-art accuracy of AR baselines. The code and model are available at https://github.com/SCUT-DLVCLab/DARL.",
     "tier": "other",
@@ -79365,6 +79426,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30260v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Direct Preference Optimization (DPO) aligns large language models (LLMs) with human preferences using a coefficient $β$ that controls deviation from a reference model but is fixed across prompts. Existing dynamic methods adjust $β$ across batches, pairs, or prompts using method-specific signals, rather than deriving it from the optimization problem. In this paper, we study a per-prompt KL-constrained formulation, in which each prompt has its own multiplier $β_i$, and characterize the optimal $β_i$ through the KKT conditions. We show that the optimal multiplier decomposes into the product of the \\textit{reward standard deviation} under the reference model and a \\textit{dimensionless factor} determined by the standardized reward distribution and the KL budget. When prompts share the same standardized reward distribution, their optimal multipliers are proportional to their reward standard deviations. This suggests that the reward standard deviations determine how the optimal multipliers differ across prompts, and that an anchor sets the overall level. Based on this, we propose \\textbf{KKT-DPO}, which approximates the relative reward standard deviations using responses sampled from the reference policy and scored by policy-to-reference log-ratios under a lagged policy snapshot. It then uses a coefficient tuned for vanilla DPO as a practical anchor to set the absolute multiplier. Experiments show that KKT-DPO attains the best performance among the baselines on the AlpacaEval and Arena-Hard and improves over DPO on reasoning, mathematics, coding, and instruction-following tasks, demonstrating that our per-prompt coefficients derived from the optimality conditions are effective.",
     "tier": "top",
@@ -79395,6 +79464,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30352v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct Preference Optimization (DPO) and its variants are widely used for preference alignment in large language models. However, prior work has shown that DPO often suffers from reward degeneration during training, where the implicit rewards of both chosen and rejected responses drift into extremely negative regions. In this paper, we analyze this phenomenon through the lens of reward margin and reward level. We show that DPO enlarges the reward margin but provides no lower-bound control along the reward-level direction. Consequently, once optimization enters a low-level region, vanilla DPO has no intrinsic mechanism to restore the reward level. We further show that pairwise preference data do not identify the absolute reward value, so correcting reward degeneration necessarily requires introducing additional priors. This motivates us to formulate degeneration correction as a prior design problem. Under this view, we propose three design principles for such priors: level-active, target-preserving, and calibration-free. Guided by these principles, we introduce Level-Constrained Preference Optimization (LCPO), a simple and general solution that imposes a relational constraint between chosen and rejected rewards to counteract reward-level collapse. Empirical results on representative benchmarks show that LCPO effectively mitigates reward degeneration and consistently outperforms existing baselines.",
     "tier": "none",
@@ -79428,6 +79503,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30813v1",
     "primary_category": "cs.CV",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Vision-language models (VLMs) can generate executable webpages from UI screenshots, yet correcting their remaining visual discrepancies remains challenging. Existing full-page refinement treats each correction as another page-generation step, leaving the correspondence between a local visual error and its responsible code implicit and potentially disturbing already-correct regions. We instead formulate UI refinement as local visual code editing, where each action pairs a grounded DOM component with an executable code update whose effect is evaluated after full-page rendering. Based on this formulation, we propose IterUI, a closed-loop framework that detects discrepancies between a reference screenshot and the current rendering, grounds them to DOM components, and generates targeted patches from localized visual evidence, component code, and ancestor layout context. IterUI masks non-target pixels while preserving the original image canvas, retaining the position and scale information needed for visual correction. Each patch is reintegrated into the complete page and accepted only after render-based verification. Because the framework requires only editable source code, browser renders, and the rendered DOM, it can also refine outputs from existing VLMs without updating their parameters. We further train IterUI-Coder-8B on refinement trajectories and optimize its code-generating actions using Group-Scored Relative Policy Optimization (GSRPO), which jointly evaluates groups of rendered candidates to construct comparative visual rewards. Across four UI-to-code benchmarks, using a test-time judge distinct from the training reward model, IterUI-Coder-8B achieves the highest VLM scores among the evaluated open-source models. On UIHTML, IterUI further raises its VLM score from 66.80 to 69.12.",
     "tier": "none",
@@ -79461,6 +79544,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30959v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct Preference Optimization (DPO) and its uncertainty-aware variants assume the preference label attached to each response pair is correct. In real-world alignment corpora and automated pipelines, however, label corruption is pervasive; a flipped preference actively inverts the pairwise gradient, training the policy toward the very response it should reject. Existing heuristics such as TUR-DPO attempt to mitigate this through model-internal uncertainty scores. We reveal that under deterministic reasoning extraction, this heuristic silently collapses into an uninformative constant (0.8912, zero variance) across both clean and corrupted pairs, and TUR-DPO falls below $β$-matched DPO under label noise in 8 of 9 paired runs. To resolve this, we introduce Conformal Preference Weighting (CPW) and its multi-view generalization CPW+. CPW combines split-conformal p-values for preference nonconformity with a conformal quantile bound on pair-level structural risk; CPW+ additionally certifies a selection threshold on a fused multi-view score using the Hoeffding--Bentkus bound under Learn-then-Test family-wise error rate control over pair clusters. Without requiring oracle noise rates or ground-truth corruption labels, CPW+ fuses local confidence with relational graph consistency to selectively down-weight unreliable pairs. On mathematical reasoning (GSM8K) and real-world human/AI preferences (UltraFeedback, Anthropic-HH), CPW+ outperforms $β$-matched DPO under label noise (+2.0% to +4.2% accuracy and win-rate gains) and retains more of its clean-data accuracy than TUR-DPO in all nine matched noisy runs. These advantages persist across model capacities from 0.5B to 7B parameters, transfer across distinct open-weight model families including Qwen, Llama, and Gemma, and provide a corruption detector with AUROC up to 0.91 via an offline task verifier without requiring corruption labels.",
     "tier": "none",
@@ -79490,6 +79581,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.31172v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify a verdict. We introduce a certificate for threshold rules over a matched roster and an evidence planner with a fixed observation budget. Two local revision fences bound the observation window at each source. A dynamic program computes the strongest bounds the verifier could obtain by refining selected group counts optimistically. If even those bounds cannot settle the threshold, the agent can abstain without losing a verdict the interval verifier could issue within budget. Across 6,435 procurement and county replay scenarios, adding this stopping rule to a greedy observation policy preserved its verdict on every task. At a budget of four, the rule reduced additional group requests by 26.8% in procurement and 37.9% in the county replay. Every issued verdict agreed with the reference. Controlled PostgreSQL and SQLite fixtures demonstrate independent checks of two decisions using only the source-wide and requested group receipts. We release the planner, replay fixtures, and verifiers.",
     "tier": "none",
@@ -79520,6 +79617,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.31834v1",
     "primary_category": "cs.AI",
     "published": "2026-12-19",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Recursive Language Models (RLMs) form a structural framework for managing long-range dependencies through recursive summarization and retrieval, yet practical deployment is limited by the latency overhead of synchronous sub-calls and degraded reasoning quality at deep recursion depths, a phenomenon we term context rot. We present Optimized RLM, which addresses both problems through two contributions: (1) an asynchronous execution framework built on a custom Python REPL that parallelizes independent sub-calls to remove sequential bottlenecks, and (2) one round of Direct Preference Optimization (DPO) trained on a curated general-preference dataset to refine the model's recursive decision-making, following the V-STaR~\\cite{hosseini2024vstar} methodology. We run a 4-condition ablation study across Baseline RLM, Async-Only, V-STaR-Only, and our full Optimized RLM, evaluating on the OOLONG long-context benchmark and GSM8K as a context rot probe. Async execution cuts OOLONG p95 latency 64\\% (from 919\\,s to 333\\,s). DPO training improves GSM8K accuracy from 50\\% to 82\\%, a 64\\% relative gain that shows DPO prevents catastrophic forgetting of general reasoning during long-context fine-tuning, a necessary condition for context rot mitigation though not direct evidence of improved 150K-character retrieval. On OOLONG, the 7B model hits a capacity ceiling in every configuration; we treat this as a model-scale limit rather than a framework failure, and report partial-credit scores and limitations accordingly.",
     "tier": "none",
@@ -79552,6 +79657,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.32469v1",
     "primary_category": "cs.LG",
     "published": "2026-12-19",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "AAAI/ACM Conference on AI, Ethics, and Society",
+     "year": 2025
+    },
     "status": "accepted",
     "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
     "tier": "top",
@@ -79590,6 +79703,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.32933v1",
     "primary_category": "cs.SD",
     "published": "2026-12-20",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or Tie. It prioritizes caption alignment and uses perceptual quality to distinguish similarly aligned candidates. DuetJudge achieves 71% agreement with human preferences on our test set, outperforming all evaluated score-based baselines. To use DuetJudge as a reward model in text-to-music RL, we (i) design a reward score based on aggregated pairwise preference probabilities, and (ii) introduce classifier-free guidance (CFG)-aware policy optimization for text-to-music models trained with CFG. We test DuetJudge using multiple in-distribution and out-of-distribution text-to-music models, and find systematic improvements in both automatic metrics and human ratings. Ablation studies further favor direct pairwise rewards over a Bradley-Terry scalar baseline under the same training settings. These results confirm the effectiveness of our proposed DuetJudge, our data curation and augmentation methods, our reward model training recipes and our text-to-music RL training recipes.",
     "tier": "none",
@@ -79619,6 +79740,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.33326v1",
     "primary_category": "cs.CL",
     "published": "2026-12-20",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Soft constraints shape how a response should be written, asking for a writing style, a situation to respect, or a scope of content. Unlike hard constraints, they cannot be verified by code, so existing pipelines build preference data for them by asking an LLM judge which response is better. Whether a response follows a soft constraint is a subjective call, so the judge's verdict carries its own biases, and a soft constraint does not always change the response enough to give the judge anything to compare. We present REVERB, whose principle is to plant, between the two responses of a pair, a difference that is easy to tell apart and to learn from. Reversing one soft constraint into its contrary gives two mirrored prompts, and each response is labeled as preferred under the prompt that produced it. Whether the two responses really separate along the reversed constraint is then verified: an LLM sees only the two responses and must recover the reversed constraint, a test with a known answer, and pairs that fail it are discarded. A single open-weight model runs the whole pipeline and produces 7,949 verified pairs. Direct preference optimization (DPO) on this data improves constraint following on two benchmarks by up to 18.4 points on two student models, outperforming every compared baseline, beating the judge-labeled pipeline by up to 12.3 points with fewer pairs, and preserving general abilities across five benchmarks.",
     "tier": "top",
@@ -79652,6 +79781,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.33618v1",
     "primary_category": "cs.CL",
     "published": "2026-12-20",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents solutions by strategy rather than problem content or surface form. Our encoder outperforms all embedding baselines within problems and substantially improves cross-problem retrieval and clustering, generalizing to unseen problems with one encoding pass per solution. Using it to study diversity across ten LLMs, we find that post-training narrows strategy diversity, scale does not restore it, and the largest observed decline occurs during direct preference optimization (DPO). Together, these results establish strategy-level diversity as a transferable complement to correctness.",
     "tier": "none",
@@ -79687,6 +79824,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.34066v1",
     "primary_category": "cs.LG",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct preference optimization (DPO) aligns language models in a single training stage, offering a simpler and more stable alternative to the two-stage pipeline of reinforcement learning from human feedback (RLHF). Yet despite being derived from the RLHF objective, DPO fails to reproduce the desirable properties of RLHF: it learns only from offline preference data without on-policy learning, and it does not effectively regularize the policy toward the reference model. In this paper, we first prove that DPO provably deviates from RLHF in both respects. We then trace this inequivalence to a gap in DPO's derivation: the change of variables from rewards to Q-functions silently drops the reward-boundedness constraint that makes RLHF's KL-regularized RL stage well posed. Reinstating this constraint, which takes the form of a Bellman constraint on Q-functions, yields Value-Flow Direct Preference Optimization (VfDPO). We prove that VfDPO is equivalent to RLHF and thus inherits its bound on the divergence from the reference policy. Crucially, the Bellman constraint induces a value flow, from which VfDPO takes its name: it propagates both the successor Q-values and the reference log-probability into the current Q-value, carrying out KL-regularized RL through dynamic programming. Experiments show that VfDPO clearly outperforms DPO and its variants, while keeping the policy closer to the reference model and mitigating the forgetting of general capabilities. To our knowledge, VfDPO is the first single-stage preference optimization method that is provably equivalent to RLHF.",
     "tier": "none",
@@ -79729,6 +79874,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.34227v1",
     "primary_category": "cs.AI",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Recommending music for content creation is highly challenging due to extreme reward sparsity. To address this, we cast next-music recommendation as autoregressive generation over discrete Semantic IDs using a Llama-3.2-3B backbone, evaluating three post-training recipes from a shared SFT anchor: Direct Preference Optimization (DPO), Group Relative Policy Optimization (GRPO), and Self-Distillation Policy Optimization (SDPO). Testing on an industrial platform with hundreds of millions of users reveals that only DPO improves upon SFT at the decision-critical end, a result that holds under an alternate Semantic-ID codebook, and at roughly 7-16x lower computational training cost. Conversely, the on-policy options fail, and direct entropy and rollout-diversity measurements locate why: the low-entropy SFT anchor still samples distinct rollouts, but not rollouts a sparse reward can tell apart, so GRPO's group advantages vanish and SDPO's feedback-conditioned teacher never separates from its student. Interventions that manufacture sampling diversity without making it reward-bearing do not help and often collapse recall entirely. Ultimately, simple preference optimization stands as a much stronger default for sparse-reward generative recommendation than elaborate on-policy or distillation-based architectures.",
     "tier": "none",
@@ -79766,6 +79919,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.34765v1",
     "primary_category": "cs.AI",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Scientific research requires agents to retrieve literature, interpret multimodal content, and synthesize evidence across papers. However, we observe three main challenges in developing such agents: (1) the scarcity of high-quality multimodal tasks requiring cross-paper and cross-figure evidence integration, (2) the lack of reliable task verification and effective tool-use trajectories, and (3) the limited availability of capable scientific research agents. To address these challenges, we propose EviTrace, a pipeline that constructs complex, evidence-grounded research tasks through collaborative generation and verification, ensuring unambiguous visual references and essential evidence integration. We further collect verified tool-use trajectories through real-tool rollouts and systematic filtering. We train two \\textbf{PaperTrail agents by fine-tuning Qwen3.5-4B and Ministral 3 8B on these trajectories and then applying direct preference optimization. Both agents improve on their respective backbones across EpiBench, PaperMind, and the scientific-paper subset of MM-BrowseComp. The Qwen3.5 variant achieves state-of-the-art performance among the models up to 8B in our evaluation and outperforms the 35B Sage-A1.5 on three of four PaperMind tasks.",
     "tier": "none",
@@ -79797,6 +79956,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.34791v1",
     "primary_category": "cs.AI",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Universal Information Extraction (UIE) systems translate free text into structured knowledge automatically given a set of target information types to look for. They are an important foundational technology for the construction of knowledge bases and are increasingly relevant to agentic AI to extract key facts from long contexts. Developing UIE systems is training-intensive; generative models learn from large UIE datasets to increase the range of information types they can accurately recognise. However, it is now common for UIE models be asked to extract content for ad-hoc tasks for which no training data exists. In this paper, we argue that stacking more training datasets is not the only answer; models can learn how to reason more effectively about unseen tasks, and we introduce a new learning framework, SAMPO (Self-Adaptive Reasoning via Masked Preference Optimization), to do this. SAMPO supervises the reasoning process directly using self-generated reasoning traces; it learns how to adapt the reasoning trajectory and stopping criteria per example, a capability that we show transfers to unseen schemas at inference time. Through extensive experiments over 26 zero-shot UIE benchmarks, we show that SAMPO increases extraction effectiveness by a statistically significant margin over the strongest baseline, while also reducing thinking tokens (cost) by 26% on average, balancing extraction effectiveness with computational efficiency on unseen extraction tasks.",
     "tier": "top",
@@ -79831,6 +79998,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.35151v1",
     "primary_category": "cs.CL",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making subsequent user messages a cheap yet rich learning signal. Self-distillation methods, such as SDPO, use the next user message as hindsight evidence. After reading it, the model re-scores the preceding response, and the resulting token-level score change is distilled back into the model. Although distilling this score change yields strong empirical gains, we show that the change itself contains a systematic confound: even empty templates or unrelated messages induce sizable, response-dependent score shifts. Directly distilling the full score change therefore writes this component into the update, which is unrelated to the current feedback. Theoretically, we show that this component is message-independent and enters the score additively, so it cancels when scores under the real message are contrasted with those under randomly sampled reference messages, without estimating it. Building on this result, we propose CoSD (Contrastive Self-Distillation), which distills how much more the real message shifts the model's scores than a few reference messages from other interactions, requiring no external reward model, preference annotations, or additional generation. Furthermore, CoSD allows cross-session user history to inform how the current message is interpreted. Since message-independent effects of the shared context cancel in the contrast, all branches can condition on user history without distilling the user-dependent normalization it introduces. Extensive experiments across multiple backbone models, two real-world interaction corpora, and both on- and off-policy training show that CoSD improves over the initial model and outperforms SDPO.",
     "tier": "none",
@@ -79863,6 +80036,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.35209v1",
     "primary_category": "cs.CL",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "LLMs increasingly offer personal advice, yet they tend to excessively favor the user's perspective. Prior work has provided early evidence that demographic and personality information about the advice seeker is linked to differences in such sycophantic behavior, but it remains unclear how other aspects of a person's multifaceted identity such as their self-conceptions or their life experiences, naturally disclosed through conversation, shape sycophancy. To address this gap, we investigate how identity disclosures by the user influence sycophancy in LLM-generated advice, including whether this differs depending on the user and the aspect of their identity that they disclose. Our results across controlled synthetic and real-world conversations show that identity disclosures involving feelings elicit more sycophantic responses than career-related disclosures, especially when they come from vulnerable users. Furthermore, we compare prompting and direct preference optimization (DPO) as sycophancy mitigation techniques to evaluate effectiveness across identities. We find that DPO reduces overall sycophancy most effectively, but mitigation shows substantial disparities between identities, highlighting the importance of evaluating and designing mitigation techniques that are effective across users and in conversational context.",
     "tier": "none",
@@ -79894,6 +80075,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.35224v1",
     "primary_category": "cs.AI",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections. A generic judge often flags both bonus-trained and base-model responses, and larger batches and emitted reasoning yield inconsistent gains. Base-model references help rank the length- and sentiment-trained policies, and behavior-specific rubrics reach 90% standalone balanced accuracy for both bonuses on Llama with eight responses per batch. Both approaches struggle to distinguish the policies in negotiation after training the model to accept incorrect trivia corrections. In coding reinforcement learning with verifiable rewards, we add a penalty for passing every visible test or a bonus from a correctness judge. Counting programs that fail a visible test perfectly ranks the sampled batches for one pass penalty against a test-only control, while the monitor struggles to identify judge-bonus batches. Among programs that already fail a visible test, we find no detectable improvement from showing the model's reasoning.",
     "tier": "none",
@@ -79959,6 +80148,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.35428v2",
     "primary_category": "cs.LG",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
     "tier": "none",
@@ -80013,6 +80210,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.35911v1",
     "primary_category": "cs.CL",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "We present Villanova2, a fully open-source family of language models for English, French, German, Italian and Spanish. The family has two models, both trained from scratch: Villanova2-2B, a dense Transformer with 2.4B parameters, and Villanova2-15B-A3B, a hybrid Mixture-of-Experts model with 15.5B total parameters, of which 3.9B are active per token. They share a new tokenizer, built for the five target languages, and the same 4.7T-token pre-training pipeline, which extends the training context up to 128k tokens. Post-training combines supervised fine-tuning, preference optimization and reinforcement learning with verifiable rewards. Across 37 base-model benchmarks, both models achieve competitive scores among models with comparable numbers of active parameters, trailing significantly only models with 2-3x more active parameters. Across 85 benchmarks for instruction-tuned models, Villanova2-2B is the best-performing EU model in its size class, outperforming strong competitors such as Qwen3.5-2B. Villanova2-15B-A3B is likewise the best EU model in its size class, competing with Kolibri-1 (78.1B-A3.5B) and Apertus-v1.5-70B despite requiring 4-5x less memory. Outside English, Villanova2-15B-A3B has the highest average of all the European models we compare. We also extend both base models to vision, with a focus on documents: the resulting vision-language models rank first in their size classes on MDU, our multilingual document-understanding benchmark.",
     "tier": "none",
@@ -80044,6 +80249,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36379v1",
     "primary_category": "cs.CL",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled preference dataset derived from global opinion data, varying language imbalance and cross-language preference conflict. Across four multilingual LLMs, we compare supervised fine-tuning (SFT) and direct preference optimization (DPO). As imbalance increases, SFT largely preserves the input language but loses preference accuracy, whereas DPO increasingly produces English responses to minority-language inputs, especially under shared preferences. This reveals a multilingual alignment paradox: preference conflict reduces preference accuracy but can protect language fidelity. At an English-to-each-minority ratio of 100:1, conflict reduces English fallback across all four models and raises mean joint language-and-preference accuracy after DPO from 43.2\\% to 62.1\\%. Objective analysis shows that, unlike SFT, within-language DPO comparisons leave output-language probabilities unconstrained, allowing implicit rewards to shift toward English under shared preferences. Under conflict, opposing minority updates sustain stronger residual preference signals that weaken the English preference margin and strengthen the target-language reward advantage for the locally preferred answer. Sparse autoencoder analysis further identifies stronger target-language and weaker English-associated activity under conflict. Intervening on these features reduces English fallback with limited impact on preference accuracy. Our findings suggest that language-selection features are retained with language-specific preferences even under severe imbalance in the alignment process.",
     "tier": "none",
@@ -80075,6 +80288,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36549v1",
     "primary_category": "cs.CL",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
     "tier": "none",
@@ -80106,6 +80325,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.36912v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. A common response is to impute traces and apply imitation learning, but this approach is indirect and structurally limited to matching the reference rather than improving upon it. We propose anchored comparative feedback: rather than imitating a reference plan, we train agents to surpass it under a comparative LLM judge while satisfying hard constraints. The anchor provides a stable optimization target, and comparing two identically rendered plans neutralizes surface-level judge biases. On TripTailor, a tool-augmented travel planning benchmark, anchored GRPO achieves 80.1% final success rate compared to 43.7% for imitation learning on imputed traces, with gains on both constraint satisfaction and LLM-judged preference that persist across judge families, rubrics, and a held-out reward model. Gains generalize beyond TripTailor, with a fivefold improvement on the held-out TravelPlanner benchmark. These results suggest that anchored comparative feedback offers an effective approach for learning transferable tool-using planners from outcome-only supervision.",
     "tier": "top",
@@ -80136,6 +80361,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37037v1",
     "primary_category": "cs.SD",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Music reaches listeners through production, re-recording and distribution stages, and degradations accumulate along the way, several at once and in order. SonicMaster, the prior model for joint mastering and restoration, is trained mostly on single degradations and never on more than three, so it can succeed by correcting each artifact in isolation. We instead train on degradation chains of one to eight degradations (mean 4.8, against 1.6) from 24 types, most of them drawn from six production scenarios, plus pass-through pairs that teach the model when to leave well-mastered music unchanged. On these chains we train PRISM, an instruction-conditioned rectified flow from degraded to reference-master latents. Matching a reference alone does not ensure high production quality, so we refine it through a single offline round of preference optimization, ranking the model's own samples by predicted production quality (PQ) and mel-SSIM to the reference. On held-out chains, PRISM improves mel-SSIM by +0.112 versus +0.002 and better preserves already-mastered inputs (0.98 vs. 0.82). Across 574 real low-production-quality releases it raises predicted PQ from 5.36 to 5.87, improving 79.3% of tracks, against +0.09 for SonicMaster and +0.32 for the same architecture trained further on its original corpus. Ablations show that a model trained on the prior corpus barely improves on our chains, and that our advantage holds at every chain depth tested (one to five).",
     "tier": "demo",
@@ -80167,6 +80398,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37096v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Recent Text-to-Video (T2V) models are highly prompt-sensitive, motivating video prompt optimization. However, video prompt optimization is inherently multi-objective, because optimizing a prompt for one quality dimension can degrade performance on another. Existing methods follow a two-phase pipeline of supervised fine-tuning (SFT) and preference-based alignment, yet neither phase is designed for this multi-objective structure. The SFT phase applies a uniform refinement instruction to every prompt, making it difficult to explore diverse refinement directions for different quality dimensions. The alignment phase then optimizes all objectives in a single-stage, where objectives with stronger signals bias updates, increasing the risk of reward hacking. To address this, we propose Progressive Multi-Objective Alignment for Video Prompt Optimization (ProMoA-VPO), which redesigns both phases for multi-objective prompt refinement. In the SFT phase, Context-aware Dynamic Instruction conditions instruction generation on the original prompt and a target quality objective, broadening the prompt search space along multiple quality dimensions. In the alignment phase, ProMoA decomposes alignment into progressive stages over objective groups, re-anchoring each stage to the previously aligned policy to incorporate new objectives while stabilizing improvements accumulated in earlier stages. Extensive experiments across multiple T2V backbones demonstrate that ProMoA-VPO achieves more balanced quality improvements than existing baselines, is preferred in human evaluations, and generalizes to unseen backbones in zero-shot settings.",
     "tier": "none",
@@ -80199,6 +80436,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37335v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision. We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into search-feedback signals. After each MCTS expansion, newly observed descendants update the Evolutionary Potential Score (EPS) of their ancestors; pairwise order reversals in local rankings then yield search-feedback preference pairs. These pairs encode future search value and complement adjacent on-policy preferences for the immediate quality of newly generated candidates. We use both signals to fine-tune a local LLM through direct preference optimization. The updated LLM subsequently guides MCTS exploration, closing the iterative search--learning loop. With shared operator weights and a quantized 7B model, MCTS-EPPL achieves the best LLM-based AHD result in eight of nine ACO task--scale settings and converges rapidly across all four tasks. Code is available at https://github.com/xu-0502/MCTS-EPPL.",
     "tier": "none",
@@ -80229,6 +80472,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37479v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases. We characterize the number of such turning points using the tail alignment between proxy quantile and true reward. Specifically, the number of sign changes in the tail alignment upper bounds the number of turning points, while sustained sign changes provide a lower bound on the number of significant turning points. We then show that a suitable coarsening of the proxy reward, obtained by pooling scores within selected intervals, eliminates these nonmonotonicities without sacrificing performance at any budget. In fact, a single choice of such intervals maximizes expected true reward for all N among a broad class of score-monotone selection rules. Finally, we empirically evaluate best-of-N on two open-ended tasks with LLM judges. We find instances where the best-of-N curve exhibits two turning points, demonstrating that richer nonmonotonicities than reward hacking emerge empirically. Together, this work takes a step toward understanding and controlling how reward misalignment interacts with inference-time scaling.",
     "tier": "none",
@@ -80266,6 +80515,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37536v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "mentioned",
     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
     "tier": "none",
@@ -80295,6 +80550,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37840v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
     "tier": "none",
@@ -80323,6 +80584,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.38089v1",
     "primary_category": "cs.LG",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Binary preference labels reveal which response won, but not why. We test whether applying principal component analysis (PCA) to representation differences of two reward models identifies human preference factors such as clarity or safety. Reproducing Decomposed Reward Models, we find that weighting top PCA components from a few labeled response pairs improves prediction on the Reasonable Preference Reversal dataset, but flipping or randomizing which response won barely changes the principal components. In a synthetic setting, PCA recovers the subspace spanned by known factors but mixes individual factors when they have similar variance or correlate. On real preference data, the same principal component best predicts most factors. Even supervised predictors combining multiple components fail when factor labels disagree, and single-factor response rewrites shift predictions for other factors, too. Our results show that PCA helps predict human preferences, but identifying distinct preference factors requires explicit factor supervision beyond binary comparisons.",
     "tier": "none",
@@ -80354,6 +80621,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.39126v1",
     "primary_category": "cs.CL",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "LLM judges label preference data and rank models across languages, and may favor English. Earlier comparisons often let language vary with correctness or content, so they cannot tell English preference from prompt agreement. We separate the two with content-matched responses and a prompt-only intervention in 22 judge configurations and 23 language subsets. Translating only the prompt into English, with both responses fixed, raises selection of a fully English response from 1.5-3.9% to 71.0-76.4% in five judges. The choice follows the prompt's language. The reversal replicates on further benchmarks, dedicated judge and reward models, and Chatbot Arena, where the intervention lowers three judges' agreement with original-prompt human votes on mixed-language pairs from 0.70-0.79 to chance. The prompt's language acts as a tie-breaker. It decides content-matched comparisons, where a response with 40% English sentences wins a median 1.7% of order-consistent comparisons, partly through a mixing penalty, and on voter ties it favors the prompt-language response in 63-79%. An English prompt also raises accuracy by 6-13 points in four judges when the better response contains English. Judge-labeled preference data can therefore reward answering in the prompt's language over answering better, and our released protocol measures this criterion apart from quality.",
     "tier": "none",
@@ -80385,6 +80658,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.39152v1",
     "primary_category": "cs.CL",
     "published": "2026-12-01",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Preference alignment techniques enhance language model safety, yet the internal representational mechanics governing zero-shot cross-lingual and cross-modal safety transfer remain poorly understood. In this work, we investigate whether preference alignment executed on high-resource English text produces a shared safety representation in multimodal models, an internal subspace that transfers across languages and speech modalities without explicit multilingual safety supervision (though exploiting partial cross-lingual alignment from multilingual pre-training). We study two architecturally distinct multimodal architectures (SeamlessM4T-v2 2.3B and Qwen2-Audio 7B), first localizing this shared subspace in a standard Direct Preference Optimization (DPO) aligned model before employing a topology-regularized variant (TUR-DPO) to stabilize these representations for mechanistic analysis. Using activation patching, Sparse Autoencoder (SAE) feature dictionaries, and cross-modal linear probing, we observe that refusal-associated representations localize predominantly within intermediate decoder layers (Layers 16-22). Bidirectional interventions (full subspace ablation and steering, validated against Activation Addition and DAS baselines) provide empirical evidence supporting the hypothesis that this subspace strongly modulates zero-shot refusal behavior across English, Central Kurdish, Arabic, and Kurdish speech under targeted causal interventions, while largely preserving general model capability.",
     "tier": "none",
@@ -80418,6 +80697,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.39510v1",
     "primary_category": "cs.AI",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Verifiers are essential for scaling autonomous agents through reinforcement learning, test-time scaling, data synthesis, and evaluation, yet manually authoring them across open-ended environments does not scale. Generating verifiers without ground truth poses two coupled challenges: grounding proposed verifiers for soundness and expanding coverage to catch hidden failure modes. We formulate verifier grounding as a compute-investment problem and show theoretically that probability calibration and resolution, rather than standalone decision accuracy, govern expected investment return. This motivates deploying a single-pass System 1 (S1) decision model not as a substitute for a System 2 (S2) reasoning model, but as a calibrated compute investor governing S2 grounding. We instantiate this paradigm in S1bylSense, where S1 invests S2 sandbox exploration and verifier revision in uncertain proposals while withholding compute on already sound verifiers. Coupled with iterative adversarial probing to expose new failure modes, S1bylSense performs recursive verifier improvement to build reusable grounded verifier suites without oracle trajectories. Across all six enterprise domains of AutomationBench, S1bylSense outperforms ground-truth-free baselines in discriminativeness and guidance quality and delivers top-tier judgment accuracy on a favorable quality-cost Pareto frontier, with ablations demonstrating the distinct contributions of S1 compute investment and adversarial probing.",
     "tier": "none",
@@ -80448,6 +80733,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40127v1",
     "primary_category": "cs.CL",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges. After sixteen rounds, Claude judges choose the deeply revised endpoint over the initial essay in 98-100% of comparisons, while GPT judges do so in 69-86%. By contrast, humans choose the deeply revised endpoint in only 8.0% of judgments -- an overwhelming divergence from frontier model preferences. SlopBench shows that whole-essay critique-revision can create a powerful improvement signal for frontier model judges even as blinded humans overwhelmingly judge the resulting writing far worse and less useful. This reversal exposes a consequential blind spot in frontier model evaluation and a concrete target for calibration. We release the code and dataset publicly.",
     "tier": "none",
@@ -80482,6 +80773,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40318v1",
     "primary_category": "cs.CL",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting. Such biases can propagate into learned rewards and contribute to reward hacking. While multi-aspect feedback offers finer-grained supervision and has been shown to improve reward-model robustness, it does not by itself eliminate biases in the annotation process. We further exploit the structure of multi-aspect feedback to audit annotation faithfulness using \\textbf{Annotation Predictive Contrast} (AP-Contrast), the reduction in label prediction loss achieved by conditioning on the evaluation rubric. We calibrate and convert these contrasts into normalized weights for reward-model training. Extensive experiments show that reweighting weakens associations between learned rewards and multiple superficial response attributes, with aspect-dependent reductions that suggest sensitivity to the evaluation criterion. The resulting reward models also show improved robustness to misleading response cues while maintaining or improving general judging accuracy.",
     "tier": "none",
@@ -80516,6 +80813,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40515v1",
     "primary_category": "cs.CL",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a Qwen writing agent receives. Across twelve emissions reports, identifying the faulty entries and giving repair advice fixed none of the 35 numerical errors. Supplying calculated values alone fixed 33, and supplying both values and diagnoses fixed all 35. The writer could also use calculations from programs originally written for other reports. Across eight new country pairs, it reported all six requested values correctly in 94 of 96 revisions with these programs. Distilling feedback into writing instructions gave no consistent gain on later tasks. The clearest benefit came from keeping the calculation available when the writer revised its report.",
     "tier": "none",
@@ -80545,6 +80848,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40621v1",
     "primary_category": "cs.AI",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Even though large language models have significantly improved the accuracy of Text-to-SQL, complex real-world schemas still pose daunting challenges. Generated SQLs may contain topological hallucinations, e.g. fabricated schema entities and attributes, and disconnected join paths. The existing approaches that target these errors usually require the gold SQL of every training question, and may even need to execute candidate SQL queries for hallucination detection. Unfortunately, in real applications, frequently executing SQLs would undesirably consume a lot of computational resources, and it is usually inconvenient for users to provide gold SQLs for model training. To fill this void, this paper proposes RM-DPO (Risk-Margin DPO), a preference fine-tuning method that can effectively tame topological hallucinations without the need for gold SQLs or SQL execution. Specifically, RM-DPO scores sampled queries with an inherent schema risk, which can be computed based on the schema alone, and builds preference pairs between candidates for the same question, including minimally edited pairs that differ only in one topological hallucination, e.g. a single join. Each pair is then trained via a reference-free preference objective with a dynamically calibrated ratio margin that adapts to both the severity and certainty of structural hallucinations. We have empirically validated the efficacy of RM-DPO on the open benchmarks, BIRD, Spider and three Spider variants, based on various backbones. Our extensive experiments show that RM-DPO can effectively reduce structural hallucinations of the well fine-tuned Text2SQL models, thus improving their execution accuracy. It even outperforms the existing DPO approaches requiring gold SQLs.",
     "tier": "none",
@@ -80580,6 +80889,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40708v1",
     "primary_category": "cs.MA",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents.",
     "tier": "none",
@@ -80615,6 +80930,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40728v1",
     "primary_category": "cs.LG",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions---an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose \\textbf{Group Advantage-Invariance Policy Optimization} (\\textbf{GAIPO}), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
     "tier": "none",
@@ -80653,6 +80974,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.41009v1",
     "primary_category": "cs.SD",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function temporal difference (TD) learning in computer Go (e.g., AlphaGo)--where dense intermediate values are derived from sparse outcomes--we introduce MusicGo, a process reward model that assigns dense temporal rewards to partial musical sequences. By framing process reward estimation as predicting the likelihood that a prefix leads to a high-quality completion within a TD framework, MusicGo converts sparse track-level preferences into fine-grained process supervision with minimal human process annotations. Correspondingly, we release MusPR, the first dataset for training and validating process reward models in music generation. Furthermore, we evaluate MusicGo in offline and online reinforcement learning settings and present PassGRPO (Passage-level Group Relative Policy Optimization), an enhanced GRPO variant that executes policy updates at passage granularity to produce structurally coherent generations. By establishing frame-level reward diagnostics and passage-wise gradient updating, our framework lays a precedent for targeted music revision, localized inpainting, and fine-grained interactive editing.",
     "tier": "none",
@@ -80769,7 +81096,7 @@
     "primary_category": "cs.CV",
     "published": "2024-02-23",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2024
@@ -81271,7 +81598,7 @@
     "primary_category": "cs.LG",
     "published": "2024-07-31",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -81310,7 +81637,7 @@
     "primary_category": "cs.CL",
     "published": "2024-09-19",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -81402,7 +81729,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-03",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -81647,7 +81974,7 @@
     "primary_category": "cs.CL",
     "published": "2024-10-24",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -81995,7 +82322,7 @@
     "primary_category": "cs.CL",
     "published": "2025-08-27",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82037,7 +82364,7 @@
     "primary_category": "cs.CV",
     "published": "2025-08-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82076,7 +82403,7 @@
     "primary_category": "cs.AI",
     "published": "2025-09-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82119,7 +82446,7 @@
     "primary_category": "cs.AI",
     "published": "2025-09-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82201,7 +82528,7 @@
     "primary_category": "cs.AI",
     "published": "2025-09-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82241,7 +82568,7 @@
     "primary_category": "cs.LG",
     "published": "2025-09-11",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82322,7 +82649,7 @@
     "primary_category": "cs.CV",
     "published": "2025-09-19",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2025
@@ -82404,7 +82731,7 @@
     "primary_category": "cs.AI",
     "published": "2025-09-29",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82444,7 +82771,7 @@
     "primary_category": "cs.CR",
     "published": "2025-09-29",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82485,7 +82812,7 @@
     "primary_category": "cs.LG",
     "published": "2025-09-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82565,7 +82892,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-01",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82604,7 +82931,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-01",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82685,7 +83012,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82722,7 +83049,7 @@
     "primary_category": "cs.AI",
     "published": "2025-10-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -82765,7 +83092,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-07",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82813,7 +83140,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-08",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82853,7 +83180,7 @@
     "primary_category": "cs.AI",
     "published": "2025-10-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82895,7 +83222,7 @@
     "primary_category": "cs.ET",
     "published": "2025-10-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -82940,7 +83267,7 @@
     "primary_category": "cs.CV",
     "published": "2025-10-10",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83059,7 +83386,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-12",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -83100,7 +83427,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83137,11 +83464,11 @@
     "primary_category": "cs.CL",
     "published": "2025-10-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
-     "venue": "",
+     "venue": "Transactions of the Association for Computational Linguistics",
      "year": 2025
     },
     "status": "accepted",
@@ -83175,7 +83502,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2025
@@ -83294,7 +83621,7 @@
     "primary_category": "cs.CV",
     "published": "2025-10-14",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83374,7 +83701,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-14",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83412,7 +83739,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-16",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83535,7 +83862,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83619,7 +83946,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-24",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83662,7 +83989,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-29",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83746,7 +84073,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-28",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83787,7 +84114,7 @@
     "primary_category": "cs.AI",
     "published": "2025-11-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83828,7 +84155,7 @@
     "primary_category": "cs.CL",
     "published": "2025-11-05",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -83869,7 +84196,7 @@
     "primary_category": "cs.AI",
     "published": "2025-11-10",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -83992,7 +84319,7 @@
     "primary_category": "cs.CL",
     "published": "2025-11-18",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2025
@@ -84068,7 +84395,7 @@
     "primary_category": "cs.LG",
     "published": "2025-11-26",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84115,7 +84442,7 @@
     "primary_category": "cs.LG",
     "published": "2025-11-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84194,7 +84521,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-01",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84276,7 +84603,7 @@
     "primary_category": "cs.CR",
     "published": "2025-12-07",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84315,7 +84642,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-12",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84446,7 +84773,7 @@
     "primary_category": "cs.AI",
     "published": "2025-12-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84521,7 +84848,7 @@
     "primary_category": "cs.LG",
     "published": "2025-12-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84643,7 +84970,7 @@
     "primary_category": "cs.AI",
     "published": "2025-12-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -84681,7 +85008,7 @@
     "primary_category": "cs.AI",
     "published": "2025-12-31",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -86442,7 +86769,7 @@
     "primary_category": "cs.SE",
     "published": "2026-05-29",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87424,8 +87751,10 @@
     "primary_category": "cs.AI",
     "published": "2026-08-24",
     "s2": {
-     "checked": "2026-11-24",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -87461,7 +87790,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-24",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87497,7 +87826,7 @@
     "primary_category": "cs.SE",
     "published": "2026-08-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87536,7 +87865,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-25",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87576,7 +87905,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87613,7 +87942,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -87655,11 +87984,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
      "year": 2026
     },
     "status": "unknown",
@@ -88335,7 +88665,7 @@
     "primary_category": "eess.SP",
     "published": "2026-07-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -88373,7 +88703,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -88457,7 +88787,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-24",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -88494,7 +88824,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-24",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -90070,8 +90400,10 @@
     "primary_category": "cs.RO",
     "published": "2026-10-20",
     "s2": {
-     "checked": "2026-11-22",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90106,8 +90438,10 @@
     "primary_category": "cs.SE",
     "published": "2026-10-21",
     "s2": {
-     "checked": "2026-11-22",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90147,8 +90481,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-21",
     "s2": {
-     "checked": "2026-11-22",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90188,8 +90524,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-22",
     "s2": {
-     "checked": "2026-11-25",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90233,8 +90571,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-23",
     "s2": {
-     "checked": "2026-11-25",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90272,8 +90612,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-23",
     "s2": {
-     "checked": "2026-11-25",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90310,8 +90652,10 @@
     "primary_category": "cs.CV",
     "published": "2026-10-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -91598,7 +91942,7 @@
     "primary_category": "cs.SD",
     "published": "2026-11-19",
     "s2": {
-     "checked": "2026-11-21",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -91637,7 +91981,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-19",
     "s2": {
-     "checked": "2026-11-21",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -91686,10 +92030,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-21",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Biomedical question answering often requires multi-step reasoning under limited inference budgets. While test-time search methods such as Tree-of-Thought can improve reasoning performance, directly searching over free-form language is computationally expensive and highly redundant, as many reasoning trajectories contain semantically equivalent intermediate steps expressed in different surface forms. We introduce MedCoast, an offline-to-online reasoning framework that converts sampled chain-of-thought trajectories into a compact space for structured process supervision. Offline, we recursively cluster semantically similar reasoning steps under shared prefixes to construct an abstract reasoning tree that captures recurring clinical reasoning patterns. We then derive node-level supervision from progress toward correct solutions, and train a lightweight process reward model (PRM) to evaluate partial reasoning states. At inference time, the learned critic guides test-time exploration by prioritizing promising reasoning prefixes. Across seven biomedical QA benchmarks, MedCoast often improves over self-consistency under fixed inference budgets, with gains of up to 15 points. Despite using a reward model more than 50 times smaller, MedCoast achieves performance comparable to state-of-the-art reward models in several settings, highlighting its potential for resource-constrained biomedical reasoning.",
@@ -91725,10 +92069,10 @@
     "primary_category": "cs.LG",
     "published": "2026-11-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Logical reasoning derives conclusions from premises through explicit intermediate inference steps, providing a natural basis for process-level verification and supervision. However, existing learning methods often rely on response-level outcome signals, which overlook heterogeneous correctness within the reasoning trace: a correct answer may contain invalid reasoning, while valid intermediate steps may also appear in an incorrect response. To address this issue, we introduce Reinforcement Learning on Verifiable Logical Reasoning (VeriLogic), which turns internal reasoning traces into explicit and verifiable learning objects. Rather than treating a response as an indivisible learning unit, VeriLogic decomposes logical reasoning into explicit intermediate judgments, proofs, and final decisions, and organizes them into a unified \"Grounding - Optimization - Refinement\" pipeline: (1) Verification-Grounded Reasoning Environment Construction grounds logical reasoning into explicit intermediate states and formally checkable proof obligations, making the internal reasoning process accessible to verification and learning; (2) Logical Structured Policy Optimization learns from verifier feedback through complementary global and local rewards, jointly optimizing the overall reasoning outcome while providing targeted optimization signals to different intermediate reasoning paths; and (3) Verifier-Guided Iterative Refinement acts on verifier feedback by leveraging proof states and error messages to iteratively diagnose and repair failed reasoning. Experiments on six logical reasoning benchmarks show consistent gains over strong baselines, with average improvements of 6.39% and 5.00% on Qwen3 and Llama-3.1. These results highlight the value of making logical reasoning traces verifiable, learnable, and refinable beyond final-answer supervision.",
@@ -91760,7 +92104,7 @@
     "primary_category": "stat.ML",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -91800,10 +92144,10 @@
     "primary_category": "cs.AI",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Diffusion multimodal large language models rely on confidence to decide when to commit candidate tokens during generation. In multimodal tasks, however, confidence cannot distinguish whether a candidate originates from image evidence or the language prior. We perform paired forward ablation and find that nearly nine out of ten high-confidence commits are insensitive to the image, while degenerate and hallucination samples exhibit significant increases in the entropy of deep-layer attention organization. Based on this diagnosis, we propose CD-APC, a training-free decoding method. CD-APC performs evidence-adjusted scoring within a base-supported pool and uses dual gating based on model acceptability and contrastive concentration to decide whether to commit, together with an inverse-window mechanism that adapts to inter-step difficulty. Across two backbones and five benchmarks, CD-APC consistently improves performance, indicating that stable visual evidence improves model outputs.",
@@ -91836,10 +92180,12 @@
     "primary_category": "cs.GT",
     "published": "2026-11-25",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
-     "venue": "",
-     "year": ""
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "IEEE Control Systems Letters",
+     "year": 2026
     },
     "status": "unknown",
     "summary": "Computing per-player feedback strategies in $N$-player adversarial differential games is challenging as the associated coupled Hamilton-Jacobi-Bellman system is high-dimensional and generally lacks classical solutions. We address this by approximating viscosity solutions using physics-informed neural networks within a policy iteration scheme with a vanishing-viscosity annealing schedule. Theoretically, we establish an explicit $\\varepsilon$-Nash guarantee by bounding per-player regret via computable residuals and prove our method reaches this stopping criterion in finite time. For two-player zero-sum games, we further establish a computable bound on the approximation error of the value function. Numerical experiments on pursuit-evasion scenarios illustrate the tightness of these computed bounds and the framework's scalability to high-dimensional environments.",
@@ -92229,6 +92575,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.03711v2",
     "primary_category": "cs.LG",
     "published": "2026-12-02",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Large language model unlearning aims to remove the influence of specific training data while preserving model utility. Continued updates can push target preferences below the retain-only model's level, causing distributional overshoot. We propose Reference-Calibrated Unlearning, which separates target behavior estimation from training control. The Reference Construction Layer uses the frozen base model (Base) as a proxy or adapts it on the retain set via LoRA Reference Construction (LRC). In the Process Control Layer, Reference-Guided Early Stopping (RGES) tracks the behavioral gap between the model and the proxy to select a checkpoint and decide when to stop. Reference-Guided Distillation (RGD) uses reference predictions to supervise updates directly. Without extra proxy training, Base-guided RGES improves mean Forget Quality over final checkpoints in four of six TOFU settings. In our timing runs, default LRC used less than half the GPU-hours of full retraining. In all eight main comparisons on TOFU and MUSE-News, LRC-selected checkpoints outperform Base-selected and final checkpoints on mean forget-set scores but trail final checkpoints in mean utility on TOFU.",
     "tier": "none",
@@ -93019,6 +93371,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.32278v1",
     "primary_category": "cs.CV",
     "published": "2026-12-19",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reliable multimodal reasoning is increasingly important for understanding images, charts, and videos, yet inference-time scaling often repeats the same question and preserves shared perceptual errors. We seek to turn a fixed test-time budget into complementary visual evidence that can revise, rather than merely resample, a target answer. We introduce Question-Code Verification (QCV), which compiles relation-linked auxiliary questions as redundant measurements of a shared scene state. QCV selects complementary measurements in a covariance-whitened geometry and jointly projects calibrated distributions from a frozen vision-language model onto semantically feasible answer codes, requiring neither a learned verifier nor instance-level annotations at test time. With Qwen2.5-VL-7B, QCV achieves 88.9% macro-average accuracy across CLEVR, GQA, and ChartQA. It corrects 5.9% of initial errors while preserving 99.5% of initially correct answers. By cross-checking answers to related questions, QCV enables frozen models to correct perceptual errors that persist under repeated sampling.",
     "tier": "none",
@@ -93051,6 +93409,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.32742v1",
     "primary_category": "cs.CV",
     "published": "2026-12-15",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Test-time zoom is widely used to recover small visual details, yet its benefit conflates looking again, increasing resolution, selecting a region, and, within tool-using agents, deciding when to stop. We disentangle these mechanisms using token-matched second-look, random-crop, gold-region, same-region/no-added-detail, and selector controls across four multimodal language models (MLLMs) and up to five benchmarks. For base MLLMs, where to look matters more than additional pixels: on V$^*$, presenting the correct region without added detail recovers 86--98% of the gold-crop gain across all four models. Higher-resolution evidence primarily helps when the full image is heavily downscaled, as in HR-Bench; simply showing the original image again yields no consistent benefit. We then probe three released zoom agents by randomizing tool-return content within their official inference loops and measuring the next-step decision to answer or continue searching. Unmodified rather than randomized returns increase Mini-o3's probability of answering next by 22--58 percentage points across five benchmarks, versus 3--5 for Pixel Reasoner and no detectable change for DeepEyes. On V$^*$, random returns reduce Mini-o3's official accuracy by 35 points, largely through non-completion rather than lower forced-answer accuracy. These results distinguish region selection from added detail in base MLLMs and evidence-gated stopping from evidence-blind search in zoom agents. We give an exact accounting of stopping and answer correctness and recommend reporting both.",
     "tier": "none",
@@ -93081,6 +93445,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.37479v1",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases. We characterize the number of such turning points using the tail alignment between proxy quantile and true reward. Specifically, the number of sign changes in the tail alignment upper bounds the number of turning points, while sustained sign changes provide a lower bound on the number of significant turning points. We then show that a suitable coarsening of the proxy reward, obtained by pooling scores within selected intervals, eliminates these nonmonotonicities without sacrificing performance at any budget. In fact, a single choice of such intervals maximizes expected true reward for all N among a broad class of score-monotone selection rules. Finally, we empirically evaluate best-of-N on two open-ended tasks with LLM judges. We find instances where the best-of-N curve exhibits two turning points, demonstrating that richer nonmonotonicities than reward hacking emerge empirically. Together, this work takes a step toward understanding and controlling how reward misalignment interacts with inference-time scaling.",
     "tier": "none",
@@ -93114,6 +93484,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.38362v1",
     "primary_category": "cs.CL",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "When a verifier rejects a step of a language model's reasoning, conflict-directed search revises one of the steps it read, deciding from this single conflict. Yet several steps can be wrong at once, failed checks that share a step are joint evidence against it, and passed checks are evidence too. We present Triage, which treats repair as multiple-fault diagnosis. A noisy-OR model of the verifier makes failures sound conflicts and lets passes only rescale each step's odds, so the exact posterior depends on the failed checks alone. Triage retracts the steps, with their dependents, that minimize discarded work per unit probability that no fault remains, which may be several steps or none. Fault estimates and critic error rates are learned from search logs without step labels. We prove that every admissible repair rule is safe, complete, and terminating. With Qwen2.5-7B on five tasks, a third of repaired traces have several faulty steps. Triage reaches 81.6% average accuracy, 1.0 point above single-fault Bayesian repair with 6.8% fewer tokens and 1.4 above the latest-conflict rule with 10.8% fewer. On repaired traces with two or at least three faulty steps, it raises the success rate over single-fault repair by 4.2 and 6.0 points.",
     "tier": "none",
@@ -93146,6 +93522,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.38375v1",
     "primary_category": "cs.CL",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Selective test-time search branches at pivotal steps of a reasoning trace, found by comparing short probes continued from the original step and from an alternative. With few probes, the usual plug-in divergence between the two answer histograms is positive even without any effect, and more so when the answers are already diverse, so uncertain but inconsequential steps look pivotal. We answer the title's question with a placebo-controlled test. Placebo scores a step by an unbiased kernel discrepancy between the two arms' answers, zero in expectation without an effect, and compares it with placebo splits that relabel the probes, which gives an exact p-value for any number of probes. Benjamini-Hochberg selection across a trace's checkpoints bounds the share of branches at steps that did not matter, and traces without discoveries get fresh samples. With Qwen2.5-7B on MATH, GSM8K, Blocksworld, and HumanEval, Placebo reaches 79.9% average accuracy, against 79.0% for plug-in scores, with 7% fewer tokens and 1.7 instead of 3 branches per trace. On checkpoints without an effect, it rejects 4.7% at the 5% level, against 18.9% for a tuned plug-in threshold, and 82% of its branch points are true pivots.",
     "tier": "none",
@@ -93175,6 +93557,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.39207v1",
     "primary_category": "cs.AI",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a benchmark built from historical cleanups in Python repositories. Given only a general cleanup request, agents must independently identify what to remove. RepoDiet checks for regressions and allows deletions beyond the maintainer's patch when repository evidence supports them. Overall, 56.8% of first-round patches removed every required target. Even among those that also passed the safety gate, 81.6% contained additional deletions that the scorer flagged as excess. A separate audit found both legitimate cleanups and changes that broke public APIs. Finding obsolete code and knowing when to stop are distinct skills. Even full credit can hide useful work beyond the reference patch.",
     "tier": "none",
@@ -93207,6 +93595,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40453v1",
     "primary_category": "cs.AI",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "How many more tasks we ought to run in evaluating a large language model agent depends, among other things, on what we mean by an accurate score. On SWE-bench Verified one can be off by twenty successes and still be within four percentage points of the full score. On CORE-bench Hard an error of two successes is already too large. We give the evaluator a choice of tolerance, in points, and let the number of tasks vary. Our procedure, \\method, selects tasks successively. To decide when to stop we replay the procedure on earlier agents for which we know the answers to all the tasks, and use the errors we made on these agents to calibrate our predictions. There are relatively few such agents. We regularize the task parameters and give an alternative, randomized procedure which can dispense with the historical records altogether. A separate conformal version gives a formal risk bound. In comparisons with six baselines on six benchmarks, the largest reduction in mean absolute error over an adaptive baseline at equal budget was 30\\%. At a tolerance of four points we aimed for 95\\% coverage and obtained 91--97\\% across benchmarks on random splits, compared with as little as 73\\% for the strongest adaptive baseline. Where the benchmark calls for several attempts per task, we make one complete pass and decide which tasks warrant another attempt. This took about 20\\% fewer runs than repeating the tasks uniformly for much the same error.",
     "tier": "top",
@@ -93240,7 +93634,7 @@
     "primary_category": "cs.AI",
     "published": "2024-08-12",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93282,7 +93676,7 @@
     "primary_category": "cs.AI",
     "published": "2024-08-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93361,7 +93755,7 @@
     "primary_category": "cs.CL",
     "published": "2024-08-28",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93489,7 +93883,7 @@
     "primary_category": "cs.LG",
     "published": "2024-08-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -93529,7 +93923,7 @@
     "primary_category": "cs.CL",
     "published": "2024-08-24",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93695,7 +94089,7 @@
     "primary_category": "cs.CL",
     "published": "2024-09-16",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93873,7 +94267,7 @@
     "primary_category": "cs.AI",
     "published": "2024-09-24",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -93913,7 +94307,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-01",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94046,7 +94440,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-03",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94087,7 +94481,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94148,7 +94542,7 @@
     "primary_category": "cs.HC",
     "published": "2024-10-01",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94361,7 +94755,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-14",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94503,7 +94897,7 @@
     "primary_category": "cs.CL",
     "published": "2024-10-17",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94589,7 +94983,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-21",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2024
@@ -94628,7 +95022,7 @@
     "primary_category": "cs.AI",
     "published": "2024-10-21",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94751,7 +95145,7 @@
     "primary_category": "cs.CL",
     "published": "2024-10-23",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94790,7 +95184,7 @@
     "primary_category": "cs.LG",
     "published": "2024-10-26",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94873,7 +95267,7 @@
     "primary_category": "cs.CL",
     "published": "2024-10-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -94957,7 +95351,7 @@
     "primary_category": "cs.CL",
     "published": "2024-10-31",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95096,7 +95490,7 @@
     "primary_category": "cs.HC",
     "published": "2024-11-05",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95134,7 +95528,7 @@
     "primary_category": "cs.CL",
     "published": "2024-11-05",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95172,7 +95566,7 @@
     "primary_category": "cs.AI",
     "published": "2024-11-15",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": ""
@@ -95214,7 +95608,7 @@
     "primary_category": "cs.CL",
     "published": "2024-11-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95252,7 +95646,7 @@
     "primary_category": "cs.LG",
     "published": "2024-11-23",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2024
@@ -95311,7 +95705,7 @@
     "primary_category": "cs.CL",
     "published": "2024-11-25",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95354,7 +95748,7 @@
     "primary_category": "cs.CL",
     "published": "2024-11-25",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95607,7 +96001,7 @@
     "primary_category": "cs.CV",
     "published": "2024-12-14",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95779,7 +96173,7 @@
     "primary_category": "cs.AI",
     "published": "2024-12-21",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -95863,7 +96257,7 @@
     "primary_category": "cs.CL",
     "published": "2024-12-27",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -107605,7 +107999,7 @@
     "primary_category": "cs.AI",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -120171,10 +120565,10 @@
     "primary_category": "cs.CL",
     "published": "2026-11-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
-     "year": ""
+     "year": 2026
     },
     "status": "accepted",
     "summary": "For a producer of Hindi creative prose, drafting is cheap and editing is not: a machine-written episode, story, or essay reads as under-written and flat, laced with translationese, and it sometimes quietly alters what the source says. RASA-Bench targets that editing task across three Hindi prose forms, measuring how well a model refines an under-written AI draft, a task distinct from writing from scratch. Across 2,050 drafts and eight refiners (16,400 rewrites), a four-layer protocol credits a rewrite only after it passes a faithfulness check against its own source, then ranks the survivors by holistic editorial preference through per-form Bradley-Terry fits whose centered coefficients are standardized before equal-weight averaging. Staying faithful proves to be a decisive test that behaves differently by form: gate-failure rates range from 9.1% on short stories to 29.5% on audio fiction, and the drift that disqualifies a rewrite shifts from events and identity in narrative to claims and evidence in essays. A 600-case human audit puts gate agreement at 0.925 (0.91 to 0.94 across forms), whereas subjective preference is form-sensitive and least settled for essays, among human readers no less than the model judge. The benchmark, evaluation protocol, and Hindi prose diagnostics are available at https://abdur75648.github.io/rasa-bench.",
@@ -126140,7 +126534,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -132687,7 +133081,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -132728,11 +133122,12 @@
     "primary_category": "cs.CL",
     "published": "2026-08-26",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
      "year": 2026
     },
     "status": "unknown",
@@ -132804,7 +133199,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -132840,7 +133235,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -137200,8 +137595,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-26",
-     "types": [],
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -138902,7 +139299,7 @@
     "primary_category": "stat.ML",
     "published": "2026-11-23",
     "s2": {
-     "checked": "2026-11-25",
+     "checked": "2026-12-26",
      "types": [],
      "venue": "",
      "year": 2026
@@ -140225,6 +140622,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30134v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct Preference Optimization (DPO) assumes a single comparison scale, although in practice some response pairs are easy to distinguish while others remain ambiguous at similar utility gaps. Recent DPO-like variants increasingly introduce pair-adaptive temperatures, margins, confidence signals, or latent structure to address heterogeneity, yet similar language is often used for methods that model different forms of heterogeneity at different stages of preference modeling. To disentangle these differences, we present a unified random-utility view of heterogeneity in DPO and use it to organize DPO-like methods into a branch-level taxonomy. This taxonomy isolates a statistically distinct DPO-side error-layer branch, comparison-specific observation-scale heterogeneity, in which homoscedastic DPO is semantically misspecified: to match correct preference probabilities, its score must absorb comparison-specific observation scale, converging to a scale-distorted target rather than the latent utility gap itself. Its minimal instantiation is Heteroscedastic Direct Preference Optimization (H-DPO), a heteroscedastic-logit generalization of DPO that preserves the standard utility-gap parameterization while introducing comparison-specific scale in the logit. Under restricted smooth families, the corresponding score-scale decomposition is locally identifiable up to global scaling from binary preference data. Synthetic experiments confirm the predicted score distortion, and real-world benchmarks support the comparison-scale formulation and its preference-discrimination benefits.",
     "tier": "none",
@@ -140255,6 +140658,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.30352v1",
     "primary_category": "cs.AI",
     "published": "2026-12-18",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct Preference Optimization (DPO) and its variants are widely used for preference alignment in large language models. However, prior work has shown that DPO often suffers from reward degeneration during training, where the implicit rewards of both chosen and rejected responses drift into extremely negative regions. In this paper, we analyze this phenomenon through the lens of reward margin and reward level. We show that DPO enlarges the reward margin but provides no lower-bound control along the reward-level direction. Consequently, once optimization enters a low-level region, vanilla DPO has no intrinsic mechanism to restore the reward level. We further show that pairwise preference data do not identify the absolute reward value, so correcting reward degeneration necessarily requires introducing additional priors. This motivates us to formulate degeneration correction as a prior design problem. Under this view, we propose three design principles for such priors: level-active, target-preserving, and calibration-free. Guided by these principles, we introduce Level-Constrained Preference Optimization (LCPO), a simple and general solution that imposes a relational constraint between chosen and rejected rewards to counteract reward-level collapse. Empirical results on representative benchmarks show that LCPO effectively mitigates reward degeneration and consistently outperforms existing baselines.",
     "tier": "none",
@@ -140382,6 +140791,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.32469v1",
     "primary_category": "cs.LG",
     "published": "2026-12-19",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "AAAI/ACM Conference on AI, Ethics, and Society",
+     "year": 2025
+    },
     "status": "accepted",
     "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
     "tier": "top",
@@ -140411,6 +140828,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.33326v1",
     "primary_category": "cs.CL",
     "published": "2026-12-20",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "accepted",
     "summary": "Soft constraints shape how a response should be written, asking for a writing style, a situation to respect, or a scope of content. Unlike hard constraints, they cannot be verified by code, so existing pipelines build preference data for them by asking an LLM judge which response is better. Whether a response follows a soft constraint is a subjective call, so the judge's verdict carries its own biases, and a soft constraint does not always change the response enough to give the judge anything to compare. We present REVERB, whose principle is to plant, between the two responses of a pair, a difference that is easy to tell apart and to learn from. Reversing one soft constraint into its contrary gives two mirrored prompts, and each response is labeled as preferred under the prompt that produced it. Whether the two responses really separate along the reversed constraint is then verified: an LLM sees only the two responses and must recover the reversed constraint, a test with a known answer, and pairs that fail it are discarded. A single open-weight model runs the whole pipeline and produces 7,949 verified pairs. Direct preference optimization (DPO) on this data improves constraint following on two benchmarks by up to 18.4 points on two student models, outperforming every compared baseline, beating the judge-labeled pipeline by up to 12.3 points with fewer pairs, and preserving general abilities across five benchmarks.",
     "tier": "top",
@@ -140446,6 +140871,14 @@
     "pdf_url": "https://arxiv.org/pdf/2612.34066v1",
     "primary_category": "cs.LG",
     "published": "2026-12-21",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [
+      "Study"
+     ],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Direct preference optimization (DPO) aligns language models in a single training stage, offering a simpler and more stable alternative to the two-stage pipeline of reinforcement learning from human feedback (RLHF). Yet despite being derived from the RLHF objective, DPO fails to reproduce the desirable properties of RLHF: it learns only from offline preference data without on-policy learning, and it does not effectively regularize the policy toward the reference model. In this paper, we first prove that DPO provably deviates from RLHF in both respects. We then trace this inequivalence to a gap in DPO's derivation: the change of variables from rewards to Q-functions silently drops the reward-boundedness constraint that makes RLHF's KL-regularized RL stage well posed. Reinstating this constraint, which takes the form of a Bellman constraint on Q-functions, yields Value-Flow Direct Preference Optimization (VfDPO). We prove that VfDPO is equivalent to RLHF and thus inherits its bound on the divergence from the reference policy. Crucially, the Bellman constraint induces a value flow, from which VfDPO takes its name: it propagates both the successor Q-values and the reference log-probability into the current Q-value, carrying out KL-regularized RL through dynamic programming. Experiments show that VfDPO clearly outperforms DPO and its variants, while keeping the policy closer to the reference model and mitigating the forgetting of general capabilities. To our knowledge, VfDPO is the first single-stage preference optimization method that is provably equivalent to RLHF.",
     "tier": "none",
@@ -140535,6 +140968,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.38089v1",
     "primary_category": "cs.LG",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Binary preference labels reveal which response won, but not why. We test whether applying principal component analysis (PCA) to representation differences of two reward models identifies human preference factors such as clarity or safety. Reproducing Decomposed Reward Models, we find that weighting top PCA components from a few labeled response pairs improves prediction on the Reasonable Preference Reversal dataset, but flipping or randomizing which response won barely changes the principal components. In a synthetic setting, PCA recovers the subspace spanned by known factors but mixes individual factors when they have similar variance or correlate. On real preference data, the same principal component best predicts most factors. Even supervised predictors combining multiple components fail when factor labels disagree, and single-factor response rewrites shift predictions for other factors, too. Our results show that PCA helps predict human preferences, but identifying distinct preference factors requires explicit factor supervision beyond binary comparisons.",
     "tier": "none",
@@ -140595,6 +141034,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.39126v1",
     "primary_category": "cs.CL",
     "published": "2026-12-23",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "LLM judges label preference data and rank models across languages, and may favor English. Earlier comparisons often let language vary with correctness or content, so they cannot tell English preference from prompt agreement. We separate the two with content-matched responses and a prompt-only intervention in 22 judge configurations and 23 language subsets. Translating only the prompt into English, with both responses fixed, raises selection of a fully English response from 1.5-3.9% to 71.0-76.4% in five judges. The choice follows the prompt's language. The reversal replicates on further benchmarks, dedicated judge and reward models, and Chatbot Arena, where the intervention lowers three judges' agreement with original-prompt human votes on mixed-language pairs from 0.70-0.79 to chance. The prompt's language acts as a tie-breaker. It decides content-matched comparisons, where a response with 40% English sentences wins a median 1.7% of order-consistent comparisons, partly through a mixing penalty, and on voter ties it favors the prompt-language response in 63-79%. An English prompt also raises accuracy by 6-13 points in four judges when the better response contains English. Judge-labeled preference data can therefore reward answering in the prompt's language over answering better, and our released protocol measures this criterion apart from quality.",
     "tier": "none",
@@ -144725,7 +145170,7 @@
     "primary_category": "cs.CL",
     "published": "2024-12-27",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -148690,7 +149135,7 @@
     "primary_category": "cs.LG",
     "published": "2025-12-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -155736,7 +156181,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -155779,7 +156224,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-27",
     "s2": {
-     "checked": "2026-11-26",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle",
       "Review"
@@ -177015,7 +177460,7 @@
     "primary_category": "cs.CL",
     "published": "2024-11-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-26",
      "types": [
       "JournalArticle"
      ],
@@ -194814,6 +195259,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.40515v1",
     "primary_category": "cs.CL",
     "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-26",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a Qwen writing agent receives. Across twelve emissions reports, identifying the faulty entries and giving repair advice fixed none of the 35 numerical errors. Supplying calculated values alone fixed 33, and supplying both values and diagnoses fixed all 35. The writer could also use calculations from programs originally written for other reports. Across eight new country pairs, it reported all six requested values correctly in 94 of 96 revisions with these programs. Distilling feedback into writing instructions gave no consistent gain on later tasks. The clearest benefit came from keeping the calculation available when the writer revised its report.",
     "tier": "none",
