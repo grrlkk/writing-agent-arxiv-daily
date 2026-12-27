@@ -2,7 +2,7 @@
 
 > The primary axis: LLM agents that write and revise across multiple turns rather than generating once. Z1 in the FEAK-TC introduction.
 
-557 papers, newest first. Generated on **2026-12-26** (UTC).
+557 papers, newest first. Generated on **2026-12-27** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
 Browse by year: [2026 (272)](#2026) · [2025 (151)](#2025) · [2024 (134)](#2024)
