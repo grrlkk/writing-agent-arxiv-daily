@@ -4,19 +4,19 @@
    "Iterative Revision & Text Editing": 223,
    "Korean Writing & NLP": 74,
    "Multilingual & Cross-Lingual Agents": 555,
-   "Reward & Value Models": 1092,
+   "Reward & Value Models": 1094,
    "Search & Control for Generation": 314,
    "Self-Refine & Self-Correction": 402,
    "Semantic Drift & Faithfulness": 287,
    "Synthetic Preference Data": 490,
-   "Text Quality Evaluation": 777,
+   "Text Quality Evaluation": 778,
    "Writing Agent": 557
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "venue_tiers": {
    "demo": 13,
    "findings": 109,
-   "none": 3265,
+   "none": 3268,
    "other": 40,
    "strong": 42,
    "top": 782,
@@ -35983,6 +35983,7 @@
      "Yunjia Xi",
      "Qinglong Zhang",
      "Yun Liu",
+     "Haoyu Cao",
      "Zhijun Chen"
     ],
     "code_url": "",
@@ -35993,7 +35994,7 @@
     "matched": [
      "multilingual"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.39124v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.39124v2",
     "primary_category": "cs.CL",
     "published": "2026-12-23",
     "s2": {
@@ -36009,12 +36010,12 @@
     "tier": "none",
     "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
     "track": "",
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.39124v1"
+    "version": "2612.39124v2"
    },
    "2612.39352": {
     "abs_url": "https://arxiv.org/abs/2612.39352",
@@ -80991,6 +80992,65 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.41009v1"
+   },
+   "2612.41622": {
+    "abs_url": "https://arxiv.org/abs/2612.41622",
+    "authors": [
+     "Nuoya Xiong",
+     "Aarti Singh"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-29",
+    "id": "2612.41622",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.41622v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-25",
+    "status": "unknown",
+    "summary": "Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the worst-performing one. Unlike classical multi-objective RLHF methods which require training reward models and optimizing the final policy, our training-free setting assumes only access to existing expert models, without further training or explicit reward models. Recent training-free approaches combine existing experts through model merging or logits-level multi-objective decoding, but typically use fixed aggregation weights across all prompts and token positions, limiting their ability to handle context-dependent objective conflicts. We propose a decoding-time algorithm that adaptively combines expert logits at the token level using implicit reward signals derived from the models themselves. By shifting weights toward the current bottleneck objective during generation, our method avoids relying on a fixed global trade-off. Experiments on diverse multi-objective alignment tasks show that our method achieves stronger max-min performance than existing baselines without requiring additional training.",
+    "tier": "none",
+    "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+    "track": "",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.41622v1"
+   },
+   "2612.41847": {
+    "abs_url": "https://arxiv.org/abs/2612.41847",
+    "authors": [
+     "Ke Fang",
+     "Jiale Zhao",
+     "Lu Cheng"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-29",
+    "id": "2612.41847",
+    "journal_ref": "",
+    "matched": [
+     "reward hacking"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.41847v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-25",
+    "status": "unknown",
+    "summary": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overall response rubric. Experiments with Qwen3-4B show that rubric content primarily determines accuracy, while reward granularity controls response length. Our approach reduces response length by 38% and 56% across two backbones on an open-ended benchmark, without statistically significant changes in accuracy or degradation on closed-form benchmarks. These findings demonstrate that process-level rewards can mitigate response inflation while preserving task performance. Code is available at https://anonymous.4open.science/r/process-rubric-rewards.",
+    "tier": "none",
+    "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+    "track": "",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.41847v1"
    }
   },
   "Search & Control for Generation": {
@@ -171611,17 +171671,18 @@
      "Yingying Yu",
      "Ruixia Sheng",
      "Tao Wang",
-     "Bengu Wu"
+     "Bengu Wu",
+     "Quan Zu"
     ],
     "code_url": "https://github.com/Chao1208/rubric-as-a-variable",
-    "comment": "Preprint. 8-page main text in ICML format plus appendix. Code and data: https://github.com/Chao1208/rubric-as-a-variable",
+    "comment": "Code and data: https://github.com/Chao1208/rubric-as-a-variable",
     "first_seen": "2026-12-15",
     "id": "2612.22475",
     "journal_ref": "",
     "matched": [
      "rubric"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.22475v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.22475v3",
     "primary_category": "cs.CL",
     "published": "2026-12-14",
     "s2": {
@@ -171630,17 +171691,17 @@
      "venue": "",
      "year": 2026
     },
-    "status": "mentioned",
+    "status": "unknown",
     "summary": "Rubric-based LLM judges now grade benchmarks and supply rewards for training. How the rubric is written is left uncontrolled, and its effect is hard to isolate because verdicts also change under a rerun or a paraphrase. We propose a controlled-rewrite design with a five-vote measurement framework. Five rewrite operators each violate one writing property of a well-formed criterion, humans judge every rewritten criterion, and a paraphrase control sets the zero point. Five human votes per item suffice to estimate the error that all judges share, which judges alone cannot identify and adding judges does not remove. On 4,875 items from 240 Chinese tasks, judged by nine LLM judges and five annotators, compounding, subjectivizing, and context-removal rewrites make a judge change 4.4, 7.3, and 3.0 percentage points more of its verdicts than paraphrase does, and compounding and coarsening nearly double its error against humans. Judges err together, the original criteria included: where all five annotators agree, the majority of nine judges removes only about 50% of the disagreement with humans, against 82%-89% if judges erred independently given item difficulty. The human reference is itself uncertain: annotators re-judging the same item flip 8.6% of the time, 2.6-3.1 times as often as rerun judges. The results tell rubric authors which defects to fix first and let maintainers estimate a panel's shared error from five human votes per item on a sample.",
     "tier": "none",
     "title": "Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability",
     "track": "",
-    "updated": "2026-12-18",
-    "venue": "ICML",
-    "venue_evidence": "Preprint. 8-page main text in ICML format plus appendix. Code and data: https://github.com/Chao1208/rubric-as-a-variable",
-    "venue_source": "comment",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
     "venue_year": "",
-    "version": "2612.22475v2"
+    "version": "2612.22475v3"
    },
    "2612.22542": {
     "abs_url": "https://arxiv.org/abs/2612.22542",
@@ -172477,6 +172538,41 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.36396v1"
+   },
+   "2612.37326": {
+    "abs_url": "https://arxiv.org/abs/2612.37326",
+    "authors": [
+     "Hongjian Zhou",
+     "Sean Wu",
+     "Jinge Wu",
+     "Jaewon Lee",
+     "Junchi Yu",
+     "Fenglin Liu",
+     "Lei Clifton",
+     "David A. Clifton"
+    ],
+    "code_url": "",
+    "comment": "v2 restores the original manuscript and omits the additional experiments reported in v1",
+    "first_seen": "2026-12-29",
+    "id": "2612.37326",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.37326v2",
+    "primary_category": "cs.LG",
+    "published": "2026-12-22",
+    "status": "unknown",
+    "summary": "Effective monitoring of increasingly capable language models requires affordable methods that generalize across settings and access evidence beyond outputs. Existing monitoring methods, such as specialist probes, LLM-as-a-judge approaches and activation oracles, offer complementary strengths, yet combining reliable detection of multiple behaviours with scalable inference remains challenging. We introduce question-conditioned activation monitoring, which uses a shared reader to score monitoring questions over compressed target-model activations. Our implementation, SafeJev-9B, achieves the highest mean and minimum AUROC among the compared monitors, across safety detection tasks, including deception, harmful compliance and sycophancy, with minimal additional inference cost per added monitoring question. In addition, it reduces false alarms across behaviours and transfers a trained detection to an unseen agentic scenario. These results establish shared activation readers as a promising direction for scalable monitoring.",
+    "tier": "none",
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "track": "",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.37326v2"
    },
    "2612.37570": {
     "abs_url": "https://arxiv.org/abs/2612.37570",
