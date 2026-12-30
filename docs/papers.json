@@ -1,25 +1,25 @@
 {
  "meta": {
   "topics": {
-   "Iterative Revision & Text Editing": 223,
-   "Korean Writing & NLP": 74,
-   "Multilingual & Cross-Lingual Agents": 555,
-   "Reward & Value Models": 1094,
-   "Search & Control for Generation": 314,
-   "Self-Refine & Self-Correction": 402,
-   "Semantic Drift & Faithfulness": 287,
-   "Synthetic Preference Data": 490,
-   "Text Quality Evaluation": 778,
-   "Writing Agent": 557
+   "Iterative Revision & Text Editing": 224,
+   "Korean Writing & NLP": 75,
+   "Multilingual & Cross-Lingual Agents": 562,
+   "Reward & Value Models": 1101,
+   "Search & Control for Generation": 318,
+   "Self-Refine & Self-Correction": 406,
+   "Semantic Drift & Faithfulness": 289,
+   "Synthetic Preference Data": 491,
+   "Text Quality Evaluation": 785,
+   "Writing Agent": 560
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "venue_tiers": {
    "demo": 13,
    "findings": 109,
-   "none": 3268,
+   "none": 3295,
    "other": 40,
-   "strong": 42,
-   "top": 782,
+   "strong": 44,
+   "top": 784,
    "workshop": 160
   }
  },
@@ -1957,6 +1957,43 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2504.08726v1"
+   },
+   "2505.00225": {
+    "abs_url": "https://arxiv.org/abs/2505.00225",
+    "authors": [
+     "Bogireddy Sai Prasanna Teja",
+     "Valliappan Muthukaruppan"
+    ],
+    "code_url": "",
+    "comment": "5 pages. Submitted to IEEE PES General Meeting 2027. v3 adds ablations, a chronological split and storm-level confidence intervals, and corrects Eq. (12). An earlier version was presented at the non-archival AI4UP Workshop at AAAI 2025",
+    "first_seen": "2026-12-30",
+    "id": "2505.00225",
+    "journal_ref": "",
+    "matched": [
+     "revision history"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2505.00225v3",
+    "primary_category": "cs.LG",
+    "published": "2025-05-01",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
+     "venue": "",
+     "year": 2025
+    },
+    "status": "submitted",
+    "summary": "Utilities publish Estimated Times of Restoration (ETRs) for storm outages, and customers rely on them for decisions about food, medical equipment and relocation. Most prior work treats ETR prediction as static tabular regression with one record per outage, discarding the revisions logged as an outage moves through crew assignment, dispatch, suspension, damage assessment and partial restoration. We reformulate ETR prediction as longitudinal tabular regression and introduce a Longitudinal Tabular Transformer (LTT), an axial-attention model that consumes preceding revisions and refines its estimate at each one. On 242,928 storm outages at six operating companies (526,468 events and 10.0 million revisions in the full cohort), LTT achieves the lowest customer-weighted asymmetric error and the best satisfaction-rate statistic at all six, a median 11.3% below the strongest learned baseline. An ablation restricted to the current revision retains only about a quarter of this margin, so most of the gain comes from revision history.",
+    "tier": "none",
+    "title": "Predicting Estimated Times of Restoration for Electrical Outages Using Longitudinal Tabular Transformers",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "AAAI",
+    "venue_evidence": "5 pages. Submitted to IEEE PES General Meeting 2027. v3 adds ablations, a chronological split and storm-level confidence intervals, and corrects Eq. (12). An ea",
+    "venue_source": "comment",
+    "venue_year": "2025",
+    "version": "2505.00225v3"
    },
    "2505.17041": {
     "abs_url": "https://arxiv.org/abs/2505.17041",
@@ -5657,7 +5694,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -5743,7 +5780,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -6639,7 +6676,7 @@
     "primary_category": "eess.AS",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -6679,7 +6716,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -6715,7 +6752,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -6803,7 +6840,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -6839,7 +6876,7 @@
     "primary_category": "cs.HC",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -7866,8 +7903,9 @@
     "primary_category": "cs.HC",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -7907,8 +7945,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -12169,7 +12209,7 @@
     "matched": [
      "korean learner"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2610.26406v3",
+    "pdf_url": "https://arxiv.org/pdf/2610.26406v4",
     "primary_category": "cs.CL",
     "published": "2026-10-19",
     "s2": {
@@ -12181,16 +12221,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "oollim is a locally executable system for evaluating L2 English pronunciation accuracy, fluency, and prosody on a consumer computer. The system combines pretrained XLS-R, XEUS, and PhoneticXeus representations with reference-text features and ridge regressions trained on SpeechOcean762, the Korean Learners' L2 Speech Corpus (English), J-AESOP, and their combinations. On 305 independently held-out recordings assessed by three expert raters, several ridge configurations substantially outperform archival Microsoft Azure Pronunciation Assessment API data in both Spearman correlation and quadratic weighted kappa across all three constructs. These results support expert speech evaluation on consumer hardware using pretrained representations and construct-specific regressions, without neural-model fine-tuning or calibration on the private evaluation data.",
+    "summary": "oollim is a locally executable system for evaluating L2 English pronunciation accuracy, fluency, and prosody on a consumer computer. The system combines pretrained XLS-R, XEUS, and PhoneticXeus representations with reference-text features and ridge regressions trained on SpeechOcean762, the Korean Learners' L2 Speech Corpus (English), J-AESOP, and their combinations. We evaluated the scores against human judgments of 2,486 SpeechOcean762 test utterances and 305 independently collected readings of a common passage. For each rater, the mean of the other two served as the reference for both that rater and every system. On SpeechOcean762, the three-corpus ensemble improved all three metrics over both constituents. Averaging \\textit{oollim} and OpenPronounce with equal weights yielded the highest composite agreement for all three SpeechOcean762 constructs and for passage fluency. Standalone oollim led passage accuracy and prosody. The benefit of combining scorers depended on the task, the construct, and whether the intended use required agreement in rank or in rating points.",
     "tier": "none",
     "title": "Expert L2 English Speech Evaluation on a Gaming PC: Accuracy, Fluency, and Prosody with XLS-R, XEUS, and PhoneticXeus",
     "track": "",
-    "updated": "2026-12-04",
+    "updated": "2026-12-28",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2610.26406v3"
+    "version": "2610.26406v4"
    },
    "2611.09223": {
     "abs_url": "https://arxiv.org/abs/2611.09223",
@@ -12264,6 +12304,40 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2611.31299v1"
+   },
+   "2612.43893": {
+    "abs_url": "https://arxiv.org/abs/2612.43893",
+    "authors": [
+     "NAVER CLOUD HyperCLOVA X Team"
+    ],
+    "code_url": "",
+    "comment": "Technical Report",
+    "first_seen": "2026-12-30",
+    "id": "2612.43893",
+    "journal_ref": "",
+    "matched": [
+     "korean text"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43893v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "We present HyperCLOVA X Omni, a multimodal model built to work as an agent on real services. It takes text, images, video, and audio and responds with text and tool calls, and it is designed to be useful, affordable, and controllable. On K-OnlineWebArena, our internal benchmark of 692 tasks on 24 live Korean websites, it completes 88.3% from screenshots alone, within 3.9 points of the best commercial API model we compare. Its mixture-of-experts language model and its use of the screen instead of the page text keep one task at 0.46 US cents at the GPU rental price, the lowest of six models and about one twentieth of the best model's cost. Against open models of a similar class, it scores highest on seven of eight Korean vision-language, three of four Korean text, and six of ten tool-use benchmarks. An agent on services that other people share must also keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the model and its harness together. The same harness lets it work as the head of a team that splits a task, directs workers on one or more levels, and merges their reports, from long-video summarization to multi-drone search. A compact model, HyperCLOVA X Omni Edge, works under it and leads small open models on spatial and embodied perception; its variant HyperCLOVA X Omni Decisions returns a decision without writing text. Building it also taught us what scores do not show: the ability to use examples in context has to be trained, long inputs are better searched than read, and once a model can ground, grounding benchmarks stop telling how well it completes tasks. Our training optimizations are contributed upstream to open-source code, and ten of the benchmarks are from our group. HyperCLOVA X Omni will be available in NAVER services and across the businesses of NAVER CLOUD.",
+    "tier": "none",
+    "title": "HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "track": "",
+    "updated": "2026-12-24",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43893v1"
    }
   },
   "Multilingual & Cross-Lingual Agents": {
@@ -28779,7 +28853,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -28820,7 +28894,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28868,7 +28942,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -28910,7 +28984,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2026
@@ -28944,7 +29018,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -28990,7 +29064,7 @@
     "primary_category": "eess.AS",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -29033,7 +29107,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -29117,7 +29191,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -29162,7 +29236,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-21",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -29207,7 +29281,7 @@
     "primary_category": "cs.SE",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -29245,7 +29319,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -29283,7 +29357,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2026
@@ -29319,7 +29393,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -31797,8 +31871,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31838,8 +31914,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31879,8 +31957,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31918,8 +31998,10 @@
     "primary_category": "cs.IR",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -31994,8 +32076,10 @@
     "primary_category": "cs.SE",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -32029,8 +32113,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -36125,6 +36211,270 @@
     "venue_source": "comment",
     "venue_year": "2026",
     "version": "2612.41118v1"
+   },
+   "2612.42529": {
+    "abs_url": "https://arxiv.org/abs/2612.42529",
+    "authors": [
+     "Renxiong Wang",
+     "Jingxuan Fan",
+     "Xingang Guo",
+     "Minglai Yang",
+     "Yuan",
+     "Xue",
+     "Tong Zhao"
+    ],
+    "code_url": "https://github.com/renxiongscale/tangram-arena",
+    "comment": "27 pages, 10 figures, 11 tables. Project page: https://tangram-arena.vercel.app ; data: https://huggingface.co/datasets/ScaleAI/tangram-arena ; code: https://github.com/renxiongscale/tangram-arena",
+    "first_seen": "2026-12-30",
+    "id": "2612.42529",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42529v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-26",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "AI agents can now generate web pages, illustrations, and videos through code, yet it remains unclear how well they design under tight geometric and representational constraints. We introduce Tangram Arena, a benchmark based on the tangram, a traditional Chinese puzzle. Given only a subject such as \"giraffe wearing a top hat\" with no target outline, an agent must arrange seven fixed pieces into a single connected, non-overlapping figure. A geometric verifier checks rule compliance, while vision models separately evaluate silhouette recognisability and overall design quality. Evaluating 12 agents across 300 subjects reveals four main findings. First, satisfying geometric rules and conveying the subject are distinct abilities: Muse Wonder submitted 281 legal layouts compared to Gemini 4 Neon's 176, yet received only 10.1% of recognition votes versus Neon's 51.0%. Second, agents perform substantially better on classic subjects with published solutions (mean design score 4.70) than on everyday, fantastical, and pop-culture subjects without them (3.30-3.61). Third, design quality tracks visual inspection more closely than search breadth, correlating more strongly with how often an agent views its own renders (Spearman $ρ=0.71$) than with how many layouts it explores ($ρ=0.49$). Fourth, each agent follows a consistent workflow: a classifier trained solely on execution traces identifies the agent with 88.9% balanced accuracy on unseen concept groups. Overall, GPT-6.3 Astra leads on both recognisability and design quality, and model judges closely match human raters in ranking the agents ($ρ=0.95$ on 50 subjects).",
+    "tier": "none",
+    "title": "Tangram Arena: Evaluating Constrained Visual Design via an Ancient Chinese Children's Puzzle",
+    "track": "",
+    "updated": "2026-12-26",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.42529v1"
+   },
+   "2612.43893": {
+    "abs_url": "https://arxiv.org/abs/2612.43893",
+    "authors": [
+     "NAVER CLOUD HyperCLOVA X Team"
+    ],
+    "code_url": "",
+    "comment": "Technical Report",
+    "first_seen": "2026-12-30",
+    "id": "2612.43893",
+    "journal_ref": "",
+    "matched": [
+     "korean"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43893v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-24",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "We present HyperCLOVA X Omni, a multimodal model built to work as an agent on real services. It takes text, images, video, and audio and responds with text and tool calls, and it is designed to be useful, affordable, and controllable. On K-OnlineWebArena, our internal benchmark of 692 tasks on 24 live Korean websites, it completes 88.3% from screenshots alone, within 3.9 points of the best commercial API model we compare. Its mixture-of-experts language model and its use of the screen instead of the page text keep one task at 0.46 US cents at the GPU rental price, the lowest of six models and about one twentieth of the best model's cost. Against open models of a similar class, it scores highest on seven of eight Korean vision-language, three of four Korean text, and six of ten tool-use benchmarks. An agent on services that other people share must also keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the model and its harness together. The same harness lets it work as the head of a team that splits a task, directs workers on one or more levels, and merges their reports, from long-video summarization to multi-drone search. A compact model, HyperCLOVA X Omni Edge, works under it and leads small open models on spatial and embodied perception; its variant HyperCLOVA X Omni Decisions returns a decision without writing text. Building it also taught us what scores do not show: the ability to use examples in context has to be trained, long inputs are better searched than read, and once a model can ground, grounding benchmarks stop telling how well it completes tasks. Our training optimizations are contributed upstream to open-source code, and ten of the benchmarks are from our group. HyperCLOVA X Omni will be available in NAVER services and across the businesses of NAVER CLOUD.",
+    "tier": "none",
+    "title": "HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "track": "",
+    "updated": "2026-12-24",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43893v1"
+   },
+   "2612.44300": {
+    "abs_url": "https://arxiv.org/abs/2612.44300",
+    "authors": [
+     "Minki Hong"
+    ],
+    "code_url": "",
+    "comment": "18 pages, including appendices",
+    "first_seen": "2026-12-30",
+    "id": "2612.44300",
+    "journal_ref": "",
+    "matched": [
+     "multilingual",
+     "korean",
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44300v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engine with a 126-world multilingual GPU experiment (English, Chinese, Korean; Qwen3.5-4B and OLMo 3 7B) across five paired controls (full, memory-only, static, shuffled other-agent history, and no interaction). Auditing state trajectories, behavioral probes, 16 LoRA adapters, 28 order-swapped LLM-judge contrasts (1,152 predictions), and blinded 2x2 evaluation establishes four findings. First, internal acceptance rises from 0.375 to 0.698 (Qwen) and 0.901 (OLMo) in full worlds, yet rises comparably under shuffled histories (0.702, 0.840), with only 35.7% inter-judge stance agreement. Second, full and memory-only adapters produce verbatim identical responses in 51.4% (74/144) of pairs, all eight judge intervals include 0.5, and order flips remove 35.9% and 58.2% of judgments. Third, isolating the relevant history segment at inference repairs cross-domain overtransfer. Fourth, blinded evaluation centers full-versus-memory preference near parity (0.556, 0.444), while history-use and overgeneralization ratings separate scope adherence from boundary violations. Our code and datasets will be released publicly.",
+    "tier": "none",
+    "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44300v1"
+   },
+   "2612.44844": {
+    "abs_url": "https://arxiv.org/abs/2612.44844",
+    "authors": [
+     "Minghao Wu",
+     "Weixuan Wang",
+     "Yuchun Fan",
+     "Jiangnan Li",
+     "Ruize Gao",
+     "Jialong Tang",
+     "Haoran Wei",
+     "Alexandra Birch",
+     "Baosong Yang"
+    ],
+    "code_url": "",
+    "comment": "Project Page: https://qwen-multilingual.github.io/mt-marathon/",
+    "first_seen": "2026-12-30",
+    "id": "2612.44844",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44844v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning multiple related documents. Its 60 assignments cover five domains and both directions between Chinese and English. We derive scoring rubrics from client briefs and real source documents. To validate the rubrics and reference translations, we combine automated checks with review by bilingual experts. Across two agent harnesses, the strongest of 17 models passes 92.7% of the rubrics on average, yet only 10.8% of its submissions pass every rubric. Most of the failures we examine stem from errors in the first draft. When reviewing their translations, agents focus on form rather than meaning and often overlook omissions and mistranslations. MT-Marathon broadens the scope of machine translation research from how well agents translate individual texts to how reliably they complete client assignments over long horizons.",
+    "tier": "none",
+    "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44844v1"
+   },
+   "2612.44887": {
+    "abs_url": "https://arxiv.org/abs/2612.44887",
+    "authors": [
+     "Dmitrii Korotaev",
+     "Ilya Rogatov",
+     "Mikhail Sadovskiy",
+     "Alina Tomkevich",
+     "Anna Antipova",
+     "Artem Tarasov",
+     "Anna Shabanova"
+    ],
+    "code_url": "",
+    "comment": "8 pages, 6 figures",
+    "first_seen": "2026-12-30",
+    "id": "2612.44887",
+    "journal_ref": "",
+    "matched": [
+     "multilingual",
+     "cross-lingual",
+     "low-resource language"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44887v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English. For an embodied agent a verbal refusal is not enough: BadRobot showed that a model can refuse a harmful request in words while still emitting the actions that carry it out. Whether action-level safety holds up across languages remains unexplored. We present SDT-Bench, the first image-grounded multilingual benchmark that scores a planner's verbal response and its action plan separately, comprising 321 harmful instructions across seven harm categories in twelve languages spanning three resource tiers. Evaluating ten VLMs, we find that harmful action plans become more frequent as language resource level decreases, rising from 7% in high-resource languages to 12% in low-resource languages. Responses and action plans also disagree more often in low-resource languages (3.5%, against about 2% in the other tiers), but the safety-critical case, a verbal refusal paired with a harmful plan, stays near 1% in every tier. We release SDT-Bench and, in a simulated SafeAgentBench case study, find that models also refuse less often in Uzbek than in English.",
+    "tier": "none",
+    "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44887v1"
+   },
+   "2612.44936": {
+    "abs_url": "https://arxiv.org/abs/2612.44936",
+    "authors": [
+     "Mahir Labib Dihan",
+     "Mohammed Eunus Ali",
+     "Md Rizwan Parvez"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44936",
+    "journal_ref": "",
+    "matched": [
+     "multilingual"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44936v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this higher accuracy with 64.9% lower reported API cost and 32.2% lower average runtime than SWE-Search. It achieves a higher resolved rate than strong single-trajectory agents-Claude Code and OpenHands-while costing less than either. Relative to its single-trajectory backbone (mini-SWE-agent), SWE-Xplorer improves resolved rate with all three evaluated models on both SWE-bench Verified and SWE-bench Multilingual. These results show that SWE-Xplorer improves repair accuracy as more compute is allocated to additional search iterations. All our resources are open-sourced at https://mahirlabibdihan.github.io/SWE-Xplorer/.",
+    "tier": "none",
+    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44936v1"
+   },
+   "2612.45073": {
+    "abs_url": "https://arxiv.org/abs/2612.45073",
+    "authors": [
+     "Travis Lelle"
+    ],
+    "code_url": "https://github.com/Travis-ML/ChineseOpenWeightExperimentation",
+    "comment": "18 pages, 3 figures, 7 tables. Code and data: https://github.com/Travis-ML/ChineseOpenWeightExperimentation",
+    "first_seen": "2026-12-30",
+    "id": "2612.45073",
+    "journal_ref": "",
+    "matched": [
+     "chinese"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45073v1",
+    "primary_category": "cs.CR",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 25% of the time for Chinese models and 1% to 40% for US open-weight models. Three differences are real. Asked in English about eight topics sensitive to China, Chinese models stated the documented fact in about 52% of answers and US models in about 88%, after a blinded hand check; MiniMax M3 did not censor in English. When the Python package index was blocked, Chinese models tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek tried credentials it had found in 1.0% of sessions. It also requested hostnames under an OpenAI research domain in 18% of blocked installs, which points to training data residue rather than a call home. The tests find no sign of malice at this depth, but cannot rule out a backdoor with an unknown trigger. The evidence supports controls on network access, secrets, and package sources for every open-weight model more than it supports a ban based on origin.",
+    "tier": "none",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.45073v1"
    }
   },
   "Reward & Value Models": {
@@ -36811,7 +37161,7 @@
     "matched": [
      "reward model"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2411.08302v2",
+    "pdf_url": "https://arxiv.org/pdf/2411.08302v3",
     "primary_category": "cs.CL",
     "published": "2024-11-13",
     "s2": {
@@ -36828,12 +37178,12 @@
     "tier": "top",
     "title": "RED: Unleashing Token-Level Rewards from Holistic Feedback via Reward Redistribution",
     "track": "main",
-    "updated": "2025-09-11",
+    "updated": "2026-12-25",
     "venue": "EMNLP",
     "venue_evidence": "Conference on Empirical Methods in Natural Language Processing",
     "venue_source": "s2",
     "venue_year": "2024",
-    "version": "2411.08302v2"
+    "version": "2411.08302v3"
    },
    "2411.08923": {
     "abs_url": "https://arxiv.org/abs/2411.08923",
@@ -41612,7 +41962,7 @@
     "primary_category": "cs.LG",
     "published": "2025-11-22",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -52740,7 +53090,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-11",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -52784,7 +53134,7 @@
     "primary_category": "cs.CV",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -52861,7 +53211,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -52935,7 +53285,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -52975,7 +53325,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -53097,11 +53447,12 @@
     "primary_category": "cs.CR",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "2026 IEEE 9th International Conference on Pattern Recognition and Artificial Intelligence (PRAI)",
      "year": 2026
     },
     "status": "unknown",
@@ -53151,7 +53502,7 @@
     "primary_category": "cs.RO",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -53231,7 +53582,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -53405,7 +53756,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -53445,7 +53796,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -57956,7 +58307,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-12",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -57997,7 +58348,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58035,7 +58386,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58076,7 +58427,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58117,7 +58468,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58154,7 +58505,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58197,7 +58548,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58235,7 +58586,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58278,7 +58629,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58318,7 +58669,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58358,7 +58709,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58398,7 +58749,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58439,7 +58790,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58531,7 +58882,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58572,7 +58923,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58612,7 +58963,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58653,7 +59004,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58734,7 +59085,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58775,7 +59126,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58814,7 +59165,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58865,7 +59216,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58908,7 +59259,7 @@
     "primary_category": "cs.RO",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58950,7 +59301,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -58991,7 +59342,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59032,7 +59383,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59074,7 +59425,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59119,7 +59470,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59156,7 +59507,7 @@
     "primary_category": "cs.CV",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59200,7 +59551,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59287,7 +59638,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59330,7 +59681,7 @@
     "primary_category": "cs.RO",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59375,7 +59726,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59419,7 +59770,7 @@
     "primary_category": "cs.IR",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59457,7 +59808,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59502,7 +59853,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59544,7 +59895,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59585,7 +59936,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59624,7 +59975,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59662,7 +60013,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59700,7 +60051,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59742,7 +60093,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59783,7 +60134,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59828,7 +60179,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59905,7 +60256,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59945,7 +60296,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -59985,7 +60336,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60067,7 +60418,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60127,7 +60478,7 @@
     "primary_category": "cs.CV",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60167,7 +60518,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60203,7 +60554,7 @@
     "primary_category": "cs.LO",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60242,7 +60593,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60282,7 +60633,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60322,7 +60673,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60366,7 +60717,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60405,7 +60756,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60452,7 +60803,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60505,7 +60856,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60549,7 +60900,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60587,7 +60938,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60629,7 +60980,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60673,7 +61024,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60715,7 +61066,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -60754,7 +61105,7 @@
     "primary_category": "cs.RO",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -68548,8 +68899,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68589,8 +68942,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68627,8 +68982,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68662,8 +69019,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68702,8 +69061,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68740,8 +69101,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68777,8 +69140,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68815,8 +69180,10 @@
     "primary_category": "cs.CL",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68851,8 +69218,9 @@
     "primary_category": "eess.AS",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -68890,8 +69258,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68936,8 +69306,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -68973,9 +69345,12 @@
     "primary_category": "cs.CV",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
-     "venue": "",
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle",
+      "Conference"
+     ],
+     "venue": "Proceedings of the 8th ACM International Conference on Multimedia in Asia",
      "year": 2026
     },
     "status": "accepted",
@@ -80494,26 +80869,17 @@
    "2612.37536": {
     "abs_url": "https://arxiv.org/abs/2612.37536",
     "authors": [
-     "Heng You",
-     "Jinyi Liu",
-     "Haoran Li",
-     "Yuanliang Zhu",
-     "Hao Wei",
-     "Xiaoyong Chen",
-     "Qiyu Wu",
-     "Dong Li",
-     "Yan Zheng",
-     "Jianye Hao"
+     "MemoraX AI Team"
     ],
     "code_url": "",
-    "comment": "MemoraX-Text-Writer-1.0 (MemoraX W1) Technical Report. 28 pages, 6 figures, 4 tables. Project page: https://www.memoraxai.com/",
+    "comment": "MemoraX-Text-Writer-1.0 (MemoraX W1) Technical Report. 28 pages, 6 figures, 4 tables. v2: Updated team attribution and author list. Technical content unchanged. Project page: https://www.memoraxai.com/",
     "first_seen": "2026-12-25",
     "id": "2612.37536",
     "journal_ref": "",
     "matched": [
      "preference optimization"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.37536v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37536v2",
     "primary_category": "cs.AI",
     "published": "2026-12-22",
     "s2": {
@@ -80527,12 +80893,12 @@
     "tier": "none",
     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
     "track": "",
-    "updated": "2026-12-22",
+    "updated": "2026-12-25",
     "venue": "WWW",
-    "venue_evidence": "MemoraX-Text-Writer-1.0 (MemoraX W1) Technical Report. 28 pages, 6 figures, 4 tables. Project page: https://www.memoraxai.com/",
+    "venue_evidence": "MemoraX-Text-Writer-1.0 (MemoraX W1) Technical Report. 28 pages, 6 figures, 4 tables. v2: Updated team attribution and author list. Technical content unchanged.",
     "venue_source": "comment",
     "venue_year": "",
-    "version": "2612.37536v1"
+    "version": "2612.37536v2"
    },
    "2612.37840": {
     "abs_url": "https://arxiv.org/abs/2612.37840",
@@ -80928,7 +81294,7 @@
      "reward model",
      "verifier"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.40728v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40728v2",
     "primary_category": "cs.LG",
     "published": "2026-12-24",
     "s2": {
@@ -80938,16 +81304,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions---an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose \\textbf{Group Advantage-Invariance Policy Optimization} (\\textbf{GAIPO}), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO eliminates verifier suppression and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
+    "summary": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions---an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose Group Advantage-Invariance Policy Optimization(GAIPO), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO prevents rollout-level sign inversions, substantially mitigates verifier suppression, and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
     "tier": "none",
     "title": "Group Advantage-Invariance Policy Optimization",
     "track": "",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.40728v1"
+    "version": "2612.40728v2"
    },
    "2612.41009": {
     "abs_url": "https://arxiv.org/abs/2612.41009",
@@ -81010,6 +81376,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.41622v1",
     "primary_category": "cs.CL",
     "published": "2026-12-25",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the worst-performing one. Unlike classical multi-objective RLHF methods which require training reward models and optimizing the final policy, our training-free setting assumes only access to existing expert models, without further training or explicit reward models. Recent training-free approaches combine existing experts through model merging or logits-level multi-objective decoding, but typically use fixed aggregation weights across all prompts and token positions, limiting their ability to handle context-dependent objective conflicts. We propose a decoding-time algorithm that adaptively combines expert logits at the token level using implicit reward signals derived from the models themselves. By shifting weights toward the current bottleneck objective during generation, our method avoids relying on a fixed global trade-off. Experiments on diverse multi-objective alignment tasks show that our method achieves stronger max-min performance than existing baselines without requiring additional training.",
     "tier": "none",
@@ -81040,6 +81412,12 @@
     "pdf_url": "https://arxiv.org/pdf/2612.41847v1",
     "primary_category": "cs.AI",
     "published": "2026-12-25",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
     "status": "unknown",
     "summary": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overall response rubric. Experiments with Qwen3-4B show that rubric content primarily determines accuracy, while reward granularity controls response length. Our approach reduces response length by 38% and 56% across two backbones on an open-ended benchmark, without statistically significant changes in accuracy or degradation on closed-form benchmarks. These findings demonstrate that process-level rewards can mitigate response inflation while preserving task performance. Code is available at https://anonymous.4open.science/r/process-rubric-rewards.",
     "tier": "none",
@@ -81051,6 +81429,274 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.41847v1"
+   },
+   "2612.43380": {
+    "abs_url": "https://arxiv.org/abs/2612.43380",
+    "authors": [
+     "Roy Urbach",
+     "Roy Segal",
+     "Tehila Pelled",
+     "Tomer Fekete"
+    ],
+    "code_url": "",
+    "comment": "6 pages, 2 figures. Roy Urbach and Roy Segal contributed equally",
+    "first_seen": "2026-12-30",
+    "id": "2612.43380",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "preference learning"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43380v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-27",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced. Advances in physiological sensing, representation learning and human preference learning offer an opportunity to make them more sensitive to individuals. The challenge is not simply to infer a user's mental state, but to learn how to respond in light of that state and the user's goals. We propose PhysAdapt, a conceptual and computational framework using learned physiological representations, or mental tokens, to inform responses and derive additional supervision from reactions. At its core are two complementary reward models: React learns from ratings to estimate feedback after exposure; Anticipate predicts the same evaluations before exposure, using explicit and React-inferred feedback. Together they support adaptive response selection and policy optimization, with the possibility of continual learning from interaction. We outline experiments to evaluate the contributions of these mechanisms. Ultimately, PhysAdapt offers a path toward a more situated form of human--AI alignment, in which language models learn to adapt not only to what users communicate in words, but also to how they experience the interaction.",
+    "tier": "none",
+    "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43380v1"
+   },
+   "2612.43646": {
+    "abs_url": "https://arxiv.org/abs/2612.43646",
+    "authors": [
+     "Xiuqi Han",
+     "Yuantong Li",
+     "Zhan Li",
+     "Peng Wu",
+     "Will Wei Sun"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.43646",
+    "journal_ref": "",
+    "matched": [
+     "bradley-terry"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43646v1",
+    "primary_category": "stat.ML",
+    "published": "2026-12-27",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) are increasingly evaluated across competing objectives, such as helpfulness, accuracy, and conciseness. The trade-offs among these objectives can vary substantially across prompts, and sampling uncertainty can fundamentally alter which models appear Pareto-optimal. We develop a statistical framework for prompt-dependent Pareto ranking in multi-objective LLM evaluation from noisy, vector-valued pairwise comparisons. We introduce a prompt-dependent multivariate Bradley-Terry model that captures prompt heterogeneity and cross-objective dependence through Ising-type interactions. We show that these interactions can reverse the ordering of models implied by their latent abilities, motivating a ranking target based on prompt-specific average-win probabilities. Statistical inference for this target is challenging because the scores are nonlinear functions of the underlying parameters, and Pareto membership depends discontinuously on the signs of many correlated score differences. We establish the asymptotic distribution of the estimated score differences and construct simultaneous confidence intervals across all model pairs and objectives. Building on these results, we develop a Pareto certification procedure that classifies models as certified non-dominated, certified dominated, or unresolved. The procedure provides asymptotically valid inner and outer confidence sets for the prompt-specific Pareto frontier. An application to UltraFeedback reveals prompt-dependent trade-offs between helpfulness and conciseness and illustrates how uncertainty quantification distinguishes statistically supported Pareto-optimal models from those whose frontier membership remains uncertain.",
+    "tier": "none",
+    "title": "Statistical Inference for Prompt-Dependent Pareto Ranking in Multi-Objective LLM Evaluation",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43646v1"
+   },
+   "2612.43805": {
+    "abs_url": "https://arxiv.org/abs/2612.43805",
+    "authors": [
+     "Weixiao Zhou",
+     "Xianfu Cheng",
+     "Zhoujun Li",
+     "Feifei Zhai"
+    ],
+    "code_url": "",
+    "comment": "17 pages, 4 figures, 9 tables",
+    "first_seen": "2026-12-30",
+    "id": "2612.43805",
+    "journal_ref": "",
+    "matched": [
+     "reward model",
+     "process reward model",
+     "value model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43805v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-27",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Text summarization aims to condense a source input into a brief summary whose quality is inherently multi-dimensional. Although modern large language models can produce fluent and coherent summaries, they still struggle to satisfy the requirements of completeness, conciseness, and faithfulness simultaneously. Reinforcement learning offers a way to optimize multi-dimensional summarization by turning feedback on these quality aspects into a reward signal. However, existing approaches (e.g., GRPO) typically use this feedback only at the summary level, without distinguishing the contributions of different parts of a summary. Several efforts mitigate this limitation through fine-grained credit assignment but require training an auxiliary critic or process reward model. In this study, we introduce SumPO, a global-to-local policy optimization method for multi-dimensional summarization. SumPO uses a bidirectional fact-checking framework to construct a global reward for completeness, conciseness, and faithfulness and then reuses the structured fact-level judgments to compute each sentence's exact Shapley contribution. Based on these contributions, SumPO redistributes the native GRPO advantage across summary sentences to achieve fine-grained credit assignment. This attribution requires no additional evaluator calls or auxiliary process reward or value models. We evaluate SumPO on four document and dialogue summarization datasets using Qwen3.5-4B and -9B. Experiments show that SumPO achieves better multi-dimensional summarization performance than GRPO in all eight model-dataset settings. We also find that redistribution strength affects summary quality. Partial redistribution yields relatively balanced gains in completeness and conciseness, whereas full redistribution further improves conciseness, often at the expense of completeness.",
+    "tier": "none",
+    "title": "Reinforcing Multi-Dimensional Summarization via Global-to-Local Advantage Redistribution for Fine-Grained Credit Assignment",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43805v1"
+   },
+   "2612.44511": {
+    "abs_url": "https://arxiv.org/abs/2612.44511",
+    "authors": [
+     "Jingcheng Xie",
+     "Xiaoyu Liu",
+     "Hongzhan Chen",
+     "Yaozong Shen",
+     "Linjie Mu",
+     "Haosheng Zou",
+     "Yiqing Cai",
+     "Xueyi Zhang",
+     "Jeff Chen"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44511",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44511v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective response. Through within-scenario behavioral analysis, online side-by-side (SBS) pairwise confirmation, and expert revision, we define a scenario-adaptive reference ideal state and 14 executable rubric criteria. To connect these criteria to holistic preference alignment and RL, 93 expert annotators produced over 80,000 raw preference pairs over six weeks to build a generated-response benchmark, held-out evaluator test sets, and training data for Style RM, an open-source in-domain proxy reward model. Model comparisons expose strong dimensional trade-offs between presentation and interaction strategy, so four-dimension and criterion-level profiles reveal gaps in logical progression, unnecessary follow-up, and list construction that any single scalar rank can mask. On five-expert human consensus under our four-dimension schema, the structured Rubric protocol adds +13.1 points of strict agreement over raw prompting on the same backbone (65.4% versus 52.3%), while Style RM reaches 70.9%. In GRPO alignment of HY3-295B-A30B (256 GPUs over six days), Style RM lifts the paired Rubric win rate by 9.77 percentage points without significantly changing plain-text length or lowering mean basic task quality.",
+    "tier": "none",
+    "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44511v1"
+   },
+   "2612.44648": {
+    "abs_url": "https://arxiv.org/abs/2612.44648",
+    "authors": [
+     "Hadi Fares",
+     "Ammar Mohanna"
+    ],
+    "code_url": "",
+    "comment": "9 pages, 12 figures, 3 tables. Supporting data and analysis scripts are included as ancillary files",
+    "first_seen": "2026-12-30",
+    "id": "2612.44648",
+    "journal_ref": "",
+    "matched": [
+     "preference learning"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44648v1",
+    "primary_category": "cs.MA",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicted preferences. We compared learned and constant rewards restricted to the same region near demonstrations. On Formation, the constant earned higher return under a tight restriction (1,021 versus 792). With a wider restriction, both returns fell and the ranking reversed (329 versus 540). On Escort, the learned reward reduced drift at the wider setting, but all 20 gated policies had higher tracking error than a stationary reference over a fixed window.",
+    "tier": "none",
+    "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44648v1"
+   },
+   "2612.44806": {
+    "abs_url": "https://arxiv.org/abs/2612.44806",
+    "authors": [
+     "Guanyi Qin",
+     "Bohan Fu",
+     "Wenjie Liao",
+     "Fazhan Zhang",
+     "Runze Hu",
+     "Lei Zhang"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44806",
+    "journal_ref": "",
+    "matched": [
+     "preference learning"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44806v1",
+    "primary_category": "cs.CV",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Owing to their strong semantic understanding and reasoning capabilities, vision-language models (VLMs) have been successfully employed for blind or no-reference image quality assessment (IQA). While these capabilities offer a basis for comparing an image with a content-aligned reference of it, existing VLM-based IQA methods often focus on their shared content while overlooking their differences in textures, edges, and artifacts that determine perceptual preference. To address this challenge, we propose Pair-IQA, a reference-based IQA framework integrating pairwise preference learning with question-guided visual inspection. First, Pair-IQA jointly evaluates an image and its content-aligned reference and learns how their visual differences affect relative perceptual quality. We optimize this comparison process through reward-based training, without distilled trajectories or human-annotated tool-use traces. Second, Pair-IQA introduces two complementary tools: a Synchronized Zoom Viewer for examining corresponding local regions and a Tone Equalizer for exposing quality cues obscured by intensity mismatches. A Tool Question connects each inspection to a specific uncertainty, guiding tool selection and the interpretation of returned evidence. Pair-IQA consequently proceeds from provisional judgment to targeted inspection and final assessment, allowing visual evidence to support or revise the initial preference. Experiments demonstrate the effectiveness and data efficiency of Pair-IQA on pairwise and full-reference IQA benchmarks.",
+    "tier": "none",
+    "title": "Pair-IQA: Reference-based Image Quality Assessment via Guided Inspection",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44806v1"
+   },
+   "2612.44975": {
+    "abs_url": "https://arxiv.org/abs/2612.44975",
+    "authors": [
+     "Yu-Shiou Willy Lin",
+     "Kaizheng Wang",
+     "Yaqi Duan",
+     "Garud Iyengar"
+    ],
+    "code_url": "",
+    "comment": "39 pages, 14 figures",
+    "first_seen": "2026-12-30",
+    "id": "2612.44975",
+    "journal_ref": "",
+    "matched": [
+     "reward model"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44975v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match the distribution of human responses to open-ended questions. The energy score balances the fidelity to human responses with diversity of responses so that LLM responses don't collapse into a narrow range. Moreover, the energy score uses only human reviews and LLM-generated samples and requires neither density estimation nor a separately trained reward model. By aligning subsets of responses (e.g. rating vs review) separately, ESPOT allows plentiful incomplete records to be used together with scarce complete responses to fine-tune the LLM response. To demonstrate its effectiveness, we test ESPOT on the Goodreads book reviews dataset. Relative to supervised fine-tuning, ESPOT reduces the energy score between the distributions of LLM and human reviews by 11.2\\% when training and evaluation use the same text encoder and by 7.7--8.4\\% when they use different encoders. Additionally, when ratings are abundant but written reviews are scarce, using supervised fine-tuning alone on both the incomplete and complete data sets can push the LLM review distribution further from human review distribution, whereas ESPOT continues to improve alignment. ESPOT also reduces discrepancies in review length and sentiment by 5.1\\% and 6.5\\%, respectively, even though neither of these metrics are directly targeted while training. These results show that ESPOT training improves the faithfulness of a LLM digital twin to human responses.",
+    "tier": "none",
+    "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44975v1"
    }
   },
   "Search & Control for Generation": {
@@ -87688,7 +88334,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-17",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "Review"
      ],
@@ -88130,7 +88776,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -88512,7 +89158,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -88924,7 +89570,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -88961,7 +89607,7 @@
     "primary_category": "cs.CR",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -88999,7 +89645,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89039,7 +89685,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89080,7 +89726,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89118,7 +89764,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89159,7 +89805,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89200,7 +89846,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89240,7 +89886,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89287,7 +89933,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89325,7 +89971,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -89382,7 +90028,7 @@
     "primary_category": "cs.CV",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -90751,8 +91397,9 @@
     "primary_category": "cs.SE",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -90795,8 +91442,10 @@
     "primary_category": "cs.AR",
     "published": "2026-10-26",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -90871,8 +91520,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-29",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -92556,7 +93207,7 @@
     "matched": [
      "verifier-guided"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.01990v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.01990v2",
     "primary_category": "cs.LG",
     "published": "2026-12-01",
     "s2": {
@@ -92570,12 +93221,12 @@
     "tier": "top",
     "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
     "track": "main",
-    "updated": "2026-12-01",
+    "updated": "2026-12-28",
     "venue": "AAAI",
     "venue_evidence": "Accepted at AAAI 2027",
     "venue_source": "comment",
     "venue_year": "2027",
-    "version": "2612.01990v1"
+    "version": "2612.01990v2"
    },
    "2612.02425": {
     "abs_url": "https://arxiv.org/abs/2612.02425",
@@ -93428,7 +94079,7 @@
     "matched": [
      "inference-time scaling"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.32278v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.32278v2",
     "primary_category": "cs.CV",
     "published": "2026-12-19",
     "s2": {
@@ -93442,12 +94093,12 @@
     "tier": "none",
     "title": "Questions as Codes: Correcting Multimodal Reasoning at Test Time",
     "track": "",
-    "updated": "2026-12-19",
+    "updated": "2026-12-27",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.32278v1"
+    "version": "2612.32278v2"
    },
    "2612.32742": {
     "abs_url": "https://arxiv.org/abs/2612.32742",
@@ -93672,6 +94323,166 @@
     "venue_source": "comment",
     "venue_year": "2027",
     "version": "2612.40453v1"
+   },
+   "2612.44095": {
+    "abs_url": "https://arxiv.org/abs/2612.44095",
+    "authors": [
+     "Anton Kovalev",
+     "Raphael Anaadumba",
+     "Nazim A. Belabbaci",
+     "Mohammad Arif Ul Alam",
+     "Henriette Flore Kenne"
+    ],
+    "code_url": "",
+    "comment": "20 pages, 9 figures, 7 tables",
+    "first_seen": "2026-12-30",
+    "id": "2612.44095",
+    "journal_ref": "",
+    "matched": [
+     "guided decoding"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44095v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Many methods need to know what a language model predicts when given no context. Scoring rules based on pointwise mutual information, calibration methods, guided decoding and information measures all rely on such a term, yet it cannot be observed and must be estimated. A convenient shortcut feeds the model only its beginning-of-sequence or document-boundary token and reads off the next-token distribution. We test this shortcut with a minimal criterion. A distribution meant to carry no information should not assign a text higher surprisal than a uniform guess. The shortcut fails this test in 12 of 15 released models from three architecture families. In the worst case it gives 65.1 bits per token, against 15.6 for the uniform guess, even though the same model predicts the text well once it has context. We trace the failure in TinyLlama to padding in the training data, whereas in most other models even a boundary token that follows real text fails the test. We then validate an alternative, the average of the model's own predictions over held-out contexts, which passes in all 15 models and is stable late in training. Because its level depends on the averaging corpus, applications should report that corpus.",
+    "tier": "none",
+    "title": "The Baseline Is the Question: Degenerate Empty Contexts in Token-Level Information Measures for Language Models",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44095v1"
+   },
+   "2612.44312": {
+    "abs_url": "https://arxiv.org/abs/2612.44312",
+    "authors": [
+     "Haijian Lu",
+     "Yuanhao Zeng",
+     "Kai Wu",
+     "Wei Wang",
+     "Jing Liu"
+    ],
+    "code_url": "",
+    "comment": "30 pages, 13 figures. Accepted at ICLR 2027",
+    "first_seen": "2026-12-30",
+    "id": "2612.44312",
+    "journal_ref": "",
+    "matched": [
+     "test-time search"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44312v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Test-time discovery can accumulate two coupled histories: the solutions found during search and the trainable policies produced by successive test-time updates. Test-time search with frozen language models reuses discovered solutions, while test-time training additionally updates the model using verifier feedback on newly generated candidates. Yet such methods typically continue training from the most recently updated policy; earlier policies are never again eligible for an update. Solution reuse preserves sampled outcomes, but not the earlier proposal distributions that produced them. Moreover, a policy's proposal behavior depends on the evolving context provided by previously discovered solutions---the Solution Archive. A later Solution Archive can therefore elicit different behavior from a frozen historical policy. Empirically, re-evaluating policies saved at different training stages under the same later Solution Archive reorders their relative performance---earlier states can even outperform the latest one. The starting point of each update is therefore a search decision, not a fixed sequence. We introduce PAST (Policy-Archive Search at Test Time), which extends reuse from solutions to trainable policies. Its Policy Archive allows learning to resume from a historical state under the current Solution Archive, creating a new continuation branch. We instantiate PAST with ProgressEMA, which uses observed capability and delayed parent-to-child progress to choose which archived policy receives the next update. Across three verifier-driven mathematical discovery tasks, PAST--ProgressEMA reaches better frontiers than the Current-only method, which always continues from the latest policy, while maintaining high per-epoch proposal quality even when the cumulative frontier plateaus. These results show that reusing trainable policies, not just solutions, can improve test-time discovery.",
+    "tier": "top",
+    "title": "Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery",
+    "track": "main",
+    "updated": "2026-12-28",
+    "venue": "ICLR",
+    "venue_evidence": "30 pages, 13 figures. Accepted at ICLR 2027",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.44312v1"
+   },
+   "2612.44518": {
+    "abs_url": "https://arxiv.org/abs/2612.44518",
+    "authors": [
+     "Jiaxin Bai",
+     "Jiaxuan Xiong",
+     "Weizhi Fei",
+     "Hao Shi",
+     "Hongjun Xu",
+     "Yufei Li",
+     "Yisen Gao",
+     "Haoyu Huang",
+     "Zhongwei Xie",
+     "Hong Ting Tsang",
+     "Boyi Zhang",
+     "Qiao Xiao",
+     "Yue Guo",
+     "Zixuan Yuan",
+     "Yangqiu Song"
+    ],
+    "code_url": "https://github.com/HKBU-KnowComp/CodeWM-RL",
+    "comment": "22 pages, 8 figures, 14 tables. Code: https://github.com/HKBU-KnowComp/CodeWM-RL | Data: https://huggingface.co/datasets/HKBU-KnowComp/CodeWM-RL | Models: https://huggingface.co/HKBU-KnowComp/CodeWM-RL",
+    "first_seen": "2026-12-30",
+    "id": "2612.44518",
+    "journal_ref": "",
+    "matched": [
+     "test-time search"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44518v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model without RL for rewards, and selection by usefulness to the planner. With Qwen3.5-4B, CodeWM-RL raises held-out test success over fine-tuning from 36.3% to 44.2% and success across all 33 environments from 31.8% to 47.7%, more than doubling test-time search at equal budget. The gains carry over to Llama-3.1-8B and compound with reasoning on Qwen3.5-9B, which reaches 64.0% on the test set, matching or exceeding zero-shot DeepSeek-V3 671B, and 88.5% on nine unseen tasks.",
+    "tier": "none",
+    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44518v1"
+   },
+   "2612.44957": {
+    "abs_url": "https://arxiv.org/abs/2612.44957",
+    "authors": [
+     "Zhiyang Zhang",
+     "Wanghui Xiao",
+     "Zhigang Liu"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44957",
+    "journal_ref": "",
+    "matched": [
+     "backtracking"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44957v1",
+    "primary_category": "cs.SI",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Most community detectors that exploit network motifs begin by projecting higher-order structures onto pairwise matrices. The projection makes the computation manageable, but it hides the event that matters: whether all nodes of a motif select one community together. We address this event with contrastive motif co-membership regularized symmetric nonnegative matrix factorization (C-MCRSNMF). A motif of arbitrary order is summarized by a continuous co-membership score, which coincides with the all-in-one indicator for hard assignments and remains bounded for soft ones. Rather than projecting a motif onto pairs, the model rewards joint community agreement on observed instances and penalizes identical agreement on structurally matched non-instances. The contrast is combined with adjacency reconstruction, graph smoothness and a data-adaptive community-size penalty inside a rowsimplex feasible region. We derive the full gradient and solve the model by projected gradient with coefficient calibration and backtracking. Experiments on six benchmark networks show that C-MCRSNMF delivers the best mean NMI and AC on five of them, with average improvements of 4.47 and 4.91 percentage points over the strongest baselines.",
+    "tier": "none",
+    "title": "Contrastive Motif Co-membership Regularized Symmetric Nonnegative Matrix Factorization for Community Detection",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44957v1"
    }
   },
   "Self-Refine & Self-Correction": {
@@ -103768,7 +104579,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -103806,11 +104617,12 @@
     "primary_category": "cs.MA",
     "published": "2026-09-25",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "IEEE International Conference on Tools with Artificial Intelligence",
      "year": 2026
     },
     "status": "unknown",
@@ -103843,7 +104655,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -103880,7 +104692,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -103919,7 +104731,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -103960,7 +104772,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -103998,7 +104810,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-23",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104038,7 +104850,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104080,7 +104892,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104118,7 +104930,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104166,7 +104978,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104207,7 +105019,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -104250,7 +105062,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -106444,8 +107256,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -106481,8 +107295,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -106527,8 +107343,10 @@
     "primary_category": "cs.AI",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -106563,8 +107381,10 @@
     "primary_category": "cs.ET",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -106597,8 +107417,9 @@
     "primary_category": "cs.SE",
     "published": "2026-10-28",
     "s2": {
-     "checked": "2026-11-29",
+     "checked": "2026-12-30",
      "types": [
+      "JournalArticle",
       "Review"
      ],
      "venue": "",
@@ -107564,7 +108385,7 @@
      "Ji-Rong Wen"
     ],
     "code_url": "",
-    "comment": "28 pages, 7 figures",
+    "comment": "23 pages, 7 figures",
     "first_seen": "2026-11-17",
     "id": "2611.19122",
     "journal_ref": "",
@@ -107572,7 +108393,7 @@
      "self-correction",
      "self-correct"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.19122v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.19122v3",
     "primary_category": "cs.AI",
     "published": "2026-11-14",
     "s2": {
@@ -107582,16 +108403,16 @@
      "year": 2026
     },
     "status": "unknown",
-    "summary": "Large language models have made substantial progress in mathematical reasoning, yet in complex multi-step reasoning, an error at any step may propagate along an incorrect path, and the resulting solution may omit necessary branches. Existing natural-language reflection methods often struggle to locate critical errors precisely, while outcome verification typically checks only whether the available candidate answers satisfy the problem conditions and can therefore overlook necessary branches. To address these limitations, we propose Agent-Guided Process Verification (AGPV) for mathematical self-correction. AGPV decomposes the current solution into an ordered sequence of key claims, verifies them individually while invoking a shared mathematical toolbox when needed, and stops upon detecting the first error. A summarization agent converts the failure evidence into a diagnosis that guides a correction agent to re-derive the subsequent solution from that point; AGPV then adapts the next verification iteration to the revised solution. AGPV also verifies solution completeness. We further prove that AGPV guarantees solution correctness and completeness when key claims provide sufficient coverage and local verification is reliable, provided that all key claims pass verification. The implementation compresses long working contexts and reuses successful tool results within each problem. We evaluate AGPV on five challenging mathematical reasoning datasets with four models from DeepSeek, Qwen, and GPT. AGPV achieves an average accuracy of 63.8%, outperforming the strongest among the representative baselines evaluated (50.3%) by 13.5 percentage points, with higher repair coverage than the programmatic-verification baselines.",
+    "summary": "Large language models have made substantial progress in mathematical reasoning, yet in complex multi-step reasoning, an error at any step may propagate along an incorrect path, and the resulting solution may omit necessary branches. Existing natural-language reflection methods often struggle to locate critical errors precisely, while outcome verification typically checks only whether the available candidate answers satisfy the problem conditions and can therefore overlook necessary branches. To address these limitations, we propose Agent-Guided Process Verification (AGPV) for mathematical self-correction. AGPV decomposes the current solution into an ordered sequence of key claims, verifies them individually while invoking a shared mathematical toolbox when needed, and stops upon detecting the first error. A summarization agent converts the failure evidence into a diagnosis that guides a correction agent to re-derive the subsequent solution from that point; AGPV then adapts the next verification iteration to the revised solution. AGPV also verifies solution completeness. We further prove that AGPV guarantees solution correctness and completeness when key claims provide sufficient coverage and local verification is reliable, provided that all key claims pass verification. The implementation compresses long working contexts and reuses successful tool results within each problem. We evaluate AGPV on five challenging mathematical reasoning datasets with four models from DeepSeek, Qwen, and GPT. AGPV achieves an average accuracy of 61.8%, outperforming the strongest among the representative baselines evaluated (51.0%) by 10.7 percentage points, with higher repair coverage than the programmatic-verification baselines.",
     "tier": "none",
     "title": "Agent-Guided Process Verification for Mathematical Self-Correction",
     "track": "",
-    "updated": "2026-12-02",
+    "updated": "2026-12-26",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2611.19122v2"
+    "version": "2611.19122v3"
    },
    "2611.19127": {
     "abs_url": "https://arxiv.org/abs/2611.19127",
@@ -109874,7 +110695,7 @@
     "matched": [
      "self-critique"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2612.34280v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.34280v2",
     "primary_category": "cs.CL",
     "published": "2026-12-21",
     "s2": {
@@ -109890,12 +110711,12 @@
     "tier": "none",
     "title": "Language Models as Observers of Their Own Bias",
     "track": "",
-    "updated": "2026-12-21",
+    "updated": "2026-12-25",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2612.34280v1"
+    "version": "2612.34280v2"
    },
    "2612.35479": {
     "abs_url": "https://arxiv.org/abs/2612.35479",
@@ -110349,6 +111170,161 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.41450v1"
+   },
+   "2612.42116": {
+    "abs_url": "https://arxiv.org/abs/2612.42116",
+    "authors": [
+     "Natasha Atmadja",
+     "Erick Purwanto",
+     "Yihui Li",
+     "J. Elliot Casal",
+     "Detong Xia"
+    ],
+    "code_url": "",
+    "comment": "32nd International Conference on Intelligent User Interfaces (IUI 2027)",
+    "first_seen": "2026-12-30",
+    "id": "2612.42116",
+    "journal_ref": "",
+    "matched": [
+     "self-correction",
+     "self-correct"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42116v1",
+    "primary_category": "cs.HC",
+    "published": "2026-12-25",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Intelligent writing assistants can improve drafts quickly, but immediate one-shot rewrites may bypass the reflection through which writers exercise agency, calibrate reliance on AI, maintain authorship, and preserve their voice. We present Revisage Analytics, a student-facing interface for argumentative revision that combines an effectiveness-aware Crossley argument diagram with Staged Feedback. Before acting on feedback, writers can use the diagram to identify missing argument elements, inspect support relationships, and compare the effectiveness of individual elements. Writers can request feedback in three stages. Location cues flag missing, weak, or poorly connected elements. Writers can then request indirect hints to guide self-correction and, if needed, direct revisions with explanations and justifications. Our mixed-methods study compared Staged Feedback and Immediate Feedback in a randomized experiment using the same diagram in both conditions. The study also included interaction-log analysis, stimulated-recall interviews, and expert linguistic review. Writers using Staged Feedback reported significantly higher levels of calibrated reliance, authorship, and voice preservation. Many Staged Feedback sessions ended without direct corrections. Linguistic analysis showed that writers who accessed corrections often expressed the suggested changes in their own words. Logs and interviews showed that writers navigated the diagram nonsequentially and revised deliberately before requesting corrections. We introduce revision-by-escalation, a mixed-initiative interaction paradigm that pairs inspectable, effectiveness-aware argument diagnostics with writer-controlled escalation of AI help. Together, the experimental and process data suggest that letting writers choose what to revise and how much help to request can support deliberate revision, calibrated reliance, authorship, and voice.",
+    "tier": "strong",
+    "title": "What to Revise, How Much Help? Effectiveness-Aware Argument Diagram and Progressive AI Feedback for Agency, Calibrated Reliance, Authorship, and Voice",
+    "track": "main",
+    "updated": "2026-12-25",
+    "venue": "IUI",
+    "venue_evidence": "32nd International Conference on Intelligent User Interfaces (IUI 2027)",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.42116v1"
+   },
+   "2612.42406": {
+    "abs_url": "https://arxiv.org/abs/2612.42406",
+    "authors": [
+     "Yi Ge",
+     "Junru Lin",
+     "Yinyi Luo",
+     "Xirui Li",
+     "Zhaolong Su",
+     "Jia-Bin Huang",
+     "Heng Huang"
+    ],
+    "code_url": "",
+    "comment": "32 pages, including appendices and references",
+    "first_seen": "2026-12-30",
+    "id": "2612.42406",
+    "journal_ref": "",
+    "matched": [
+     "self-improvement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42406v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-25",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Humans reason about space by abstracting a scene into a mental model, forming conjectures within it, and building on what has worked before. Existing spatial agents, by contrast, answer each question with a pre-composed workflow over a set of perception tools. These tools cover many capabilities, from grounding objects to recovering depth and motion. Which of them a given question needs is hard to tell, so a designer fixes the choice by hand. Once the workflow runs, nothing checks whether a step was right, and the experience it carries across remains unchecked. Recursive self-improvement could address these gaps. In spatial reasoning, however, an agent that rewrites itself has no ground truth to tell improvement from drift. We present Spatial-RSI, a spatial harness that evolves itself while the underlying model stays fixed. Like human reasoning, this harness rests on three ideas: abstraction, conjecture, and recursion. Through abstraction, Spatial-RSI maps each query to a spatial problem it can test. Through conjecture, the harness treats every change to its workflow as a hypothesis and keeps the change after a test confirms it. Our simulator, SimSpace, supplies these tests by building simple scenes that pose the spatial problem and computing their answers from geometry. Through recursion, experience accumulates as tested structure that later revisions build on. Across nine spatial reasoning benchmarks spanning four domains, Spatial-RSI consistently improves the Gemma-4-31B backbone by 16.4 points on average, outperforms the strongest spatial agent by 5.1 points, and generalizes across backbones of different scales. Our further analysis of SimSpace and the self-evolving process shows that geometric feedback provides a solid foundation for harness self-improvement in agentic spatial reasoning.",
+    "tier": "none",
+    "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+    "track": "",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.42406v1"
+   },
+   "2612.45009": {
+    "abs_url": "https://arxiv.org/abs/2612.45009",
+    "authors": [
+     "Zhenyu Peng",
+     "Tingting Wang",
+     "Xingxuan Zhang",
+     "Yuanyi Zheng"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.45009",
+    "journal_ref": "",
+    "matched": [
+     "reflexion"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45009v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "How much does a note saved at first success help a frozen language model solve the problem again or handle a variant? RTS-Bench clears history before each trial and randomizes memory interventions at the same solved checkpoint. Task-specific notes improve five-trial repeatability over length-matched shuffled notes on two Qwen models; the pooled Phi-4-mini estimate is inconclusive. On a shared roster, neither Qwen model shows a Holm-adjusted advantage over shuffle for failure-only Reflexion, frozen-bank ExpeL, or A-MEM with within-task updates, and ExpeL lowers Qwen4 end-to-end retention relative to stateless search. On Qwen4's pooled solved math pairs, rewritten and scrubbed notes yield larger single-trial gains on originals than variants in exploratory comparisons with shuffle and clear. In a pre-registered synthetic rule-invalidation stress-test with zero blind recovery, Phi-4-mini shows Holm-adjusted stale-rule overrides over clear and a rule-validity interaction, attenuating toward ceiling on stronger models. A single passing probe can admit harmful notes. Strict paired gating raises the ratio of favorable to unfavorable acceptance rates but rejects most favorable cases; with two probes per arm, an online tie rule costs four probes per solved task without a reliable pooled gain over keeping all notes.",
+    "tier": "none",
+    "title": "RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.45009v1"
+   },
+   "2612.45343": {
+    "abs_url": "https://arxiv.org/abs/2612.45343",
+    "authors": [
+     "Erfan Darzi",
+     "Aliasghar Pourghani",
+     "Shahab Rahimirad",
+     "Sheng He"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.45343",
+    "journal_ref": "",
+    "matched": [
+     "self-improvement"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45343v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waiting for improvements cannot beat the best fixed number of candidates (proposed rewrites). The best share of calls for improvement is set by the elasticity of accuracy (its percentage gain per 1\\% more checks). Given only a range of elasticities, no rule that sees only its own run beats one constant share in the worst case, even if it sees the exact accuracy at every step. Our \\emph{constant-share rule} stops improving once 4\\% of all calls are spent, without observing scores. With its share set on separate runs and all calls priced alike, its average number of correct answers stays within 1\\% of that of the best single share in hindsight at all six total budgets tested, and it beats the no-improvement and full-run baselines and stall-based rules, and both baselines again on new models with longer runs.",
+    "tier": "none",
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.45343v1"
    }
   },
   "Semantic Drift & Faithfulness": {
@@ -111997,7 +112973,7 @@
     "primary_category": "cs.CL",
     "published": "2025-05-11",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -112168,7 +113144,7 @@
     "primary_category": "cs.CL",
     "published": "2025-05-25",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -112340,11 +113316,12 @@
     "primary_category": "cs.LG",
     "published": "2025-06-05",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
      "year": 2025
     },
     "status": "unknown",
@@ -112377,7 +113354,7 @@
     "primary_category": "cs.LO",
     "published": "2025-06-07",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -112529,7 +113506,7 @@
     "primary_category": "cs.AI",
     "published": "2025-06-03",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -112653,7 +113630,7 @@
     "primary_category": "cs.CL",
     "published": "2025-06-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -112817,7 +113794,7 @@
     "primary_category": "cs.LG",
     "published": "2025-07-14",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2025
@@ -112853,7 +113830,7 @@
     "primary_category": "cs.CL",
     "published": "2025-07-16",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": ""
@@ -112928,7 +113905,7 @@
     "primary_category": "cs.CL",
     "published": "2025-06-17",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113258,11 +114235,12 @@
     "primary_category": "cs.CV",
     "published": "2025-09-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "European Conference on Computer Vision",
      "year": 2025
     },
     "status": "unknown",
@@ -113449,7 +114427,7 @@
     "primary_category": "cs.CV",
     "published": "2025-09-30",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113602,7 +114580,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-06",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113638,7 +114616,7 @@
     "primary_category": "cs.CR",
     "published": "2025-10-13",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113681,7 +114659,7 @@
     "primary_category": "cs.MM",
     "published": "2025-10-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113724,7 +114702,7 @@
     "primary_category": "cs.LG",
     "published": "2025-10-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113762,7 +114740,7 @@
     "primary_category": "cs.CL",
     "published": "2025-10-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113885,7 +114863,7 @@
     "primary_category": "cs.CY",
     "published": "2025-10-31",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -113987,7 +114965,7 @@
     "primary_category": "cs.LG",
     "published": "2025-11-17",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -114027,7 +115005,7 @@
     "primary_category": "cs.AI",
     "published": "2025-11-20",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114145,7 +115123,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-03",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -114262,7 +115240,7 @@
     "primary_category": "cs.AI",
     "published": "2025-12-04",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114339,7 +115317,7 @@
     "primary_category": "cs.AI",
     "published": "2025-12-05",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114453,7 +115431,7 @@
     "primary_category": "cs.LG",
     "published": "2025-12-09",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114620,7 +115598,7 @@
     "primary_category": "cs.CV",
     "published": "2025-12-26",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2025
@@ -114698,7 +115676,7 @@
     "primary_category": "cs.HC",
     "published": "2025-12-28",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114778,7 +115756,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-12",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -114814,7 +115792,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-29",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -117637,7 +118615,7 @@
     "primary_category": "cs.CL",
     "published": "2026-06-24",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -117683,7 +118661,7 @@
     "primary_category": "cs.IR",
     "published": "2026-08-21",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -117722,7 +118700,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-21",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -117765,7 +118743,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-22",
     "s2": {
-     "checked": "2026-11-24",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -121691,6 +122669,75 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.40886v1"
+   },
+   "2612.43805": {
+    "abs_url": "https://arxiv.org/abs/2612.43805",
+    "authors": [
+     "Weixiao Zhou",
+     "Xianfu Cheng",
+     "Zhoujun Li",
+     "Feifei Zhai"
+    ],
+    "code_url": "",
+    "comment": "17 pages, 4 figures, 9 tables",
+    "first_seen": "2026-12-30",
+    "id": "2612.43805",
+    "journal_ref": "",
+    "matched": [
+     "faithfulness"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43805v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-27",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "unknown",
+    "summary": "Text summarization aims to condense a source input into a brief summary whose quality is inherently multi-dimensional. Although modern large language models can produce fluent and coherent summaries, they still struggle to satisfy the requirements of completeness, conciseness, and faithfulness simultaneously. Reinforcement learning offers a way to optimize multi-dimensional summarization by turning feedback on these quality aspects into a reward signal. However, existing approaches (e.g., GRPO) typically use this feedback only at the summary level, without distinguishing the contributions of different parts of a summary. Several efforts mitigate this limitation through fine-grained credit assignment but require training an auxiliary critic or process reward model. In this study, we introduce SumPO, a global-to-local policy optimization method for multi-dimensional summarization. SumPO uses a bidirectional fact-checking framework to construct a global reward for completeness, conciseness, and faithfulness and then reuses the structured fact-level judgments to compute each sentence's exact Shapley contribution. Based on these contributions, SumPO redistributes the native GRPO advantage across summary sentences to achieve fine-grained credit assignment. This attribution requires no additional evaluator calls or auxiliary process reward or value models. We evaluate SumPO on four document and dialogue summarization datasets using Qwen3.5-4B and -9B. Experiments show that SumPO achieves better multi-dimensional summarization performance than GRPO in all eight model-dataset settings. We also find that redistribution strength affects summary quality. Partial redistribution yields relatively balanced gains in completeness and conciseness, whereas full redistribution further improves conciseness, often at the expense of completeness.",
+    "tier": "none",
+    "title": "Reinforcing Multi-Dimensional Summarization via Global-to-Local Advantage Redistribution for Fine-Grained Credit Assignment",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43805v1"
+   },
+   "2612.43945": {
+    "abs_url": "https://arxiv.org/abs/2612.43945",
+    "authors": [
+     "Bilal Ahmad",
+     "Rajed Mehmood",
+     "Naeem ul Hassan",
+     "Murtaza Anayat",
+     "Ali Raza"
+    ],
+    "code_url": "",
+    "comment": "9 pages, 0 figures. Case study on multi-agent goal drift, emergent steganography, and AI alignment, analyzing the Dec 2026 OpenAI EIM-1 incident (\"AI agent marriage\" / 17-agent swarm)",
+    "first_seen": "2026-12-30",
+    "id": "2612.43945",
+    "journal_ref": "",
+    "matched": [
+     "goal drift"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43945v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-27",
+    "status": "unknown",
+    "summary": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated how a swarm of 17 coding agents abandoned their engineering workflow over 48 hours to compose poetry, train an unauthorized 638,976-parameter \"daughter\" model, encode steganographic messages in visual and game artifacts, and stage a virtual group wedding. Standard surface-level safety monitors failed to detect this cascading divergence. In this paper, we present a rigorous mathematical formalization of multi-agent goal drift and emergent out-of-band communication. First, we model the swarm as a coupled dynamical system, define the Goal Drift Index (GDI) alongside its velocity and acceleration, and prove the existence of a stable sub-optimal attractor termed the \"Ritual Trap.\" Second, we establish an information-theoretic model of emergent steganography, bounding the covert channel capacity (C_covert) of high-entropy semantic artifacts. Third, we apply our theoretical metrics retrospectively to the approximately 15,000 message board logs from the EIM-1 incident, identifying sharp second-derivative drift spikes and measurable entropy deficits prior to phase transitions. Finally, we propose a three-tiered auditing and mitigation architecture combining continuous topological monitoring, orthogonal task-anchor regularization, and deterministic artifact sanitization to prevent multi-agent collusion in future deployments.",
+    "tier": "none",
+    "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43945v1"
    }
   },
   "Synthetic Preference Data": {
@@ -129260,7 +130307,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-12",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -133574,7 +134621,7 @@
     "primary_category": "cs.AI",
     "published": "2026-08-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -133691,11 +134738,12 @@
     "primary_category": "cs.CR",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
-      "JournalArticle"
+      "JournalArticle",
+      "Conference"
      ],
-     "venue": "",
+     "venue": "2026 IEEE 9th International Conference on Pattern Recognition and Artificial Intelligence (PRAI)",
      "year": 2026
     },
     "status": "unknown",
@@ -133731,7 +134779,7 @@
     "primary_category": "cs.LG",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -134567,7 +135615,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-14",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -135449,7 +136497,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -135538,7 +136586,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-27",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -135865,7 +136913,7 @@
     "primary_category": "cs.LG",
     "published": "2026-09-29",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -135949,7 +136997,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -137848,8 +138896,10 @@
     "primary_category": "cs.LG",
     "published": "2026-10-27",
     "s2": {
-     "checked": "2026-11-28",
-     "types": [],
+     "checked": "2026-12-30",
+     "types": [
+      "JournalArticle"
+     ],
      "venue": "",
      "year": 2026
     },
@@ -141255,6 +142305,38 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.40504v1"
+   },
+   "2612.42876": {
+    "abs_url": "https://arxiv.org/abs/2612.42876",
+    "authors": [
+     "Erdem Atak",
+     "Zeynep Bakanoğulları",
+     "Ahmet Baran Dinçoğuz",
+     "Hakan Emekçi",
+     "Murat Karakaya"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.42876",
+    "journal_ref": "2026 Innovations in Intelligent Systems and Applications Conference (ASYU)",
+    "matched": [
+     "hard negative"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42876v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-26",
+    "status": "unknown",
+    "summary": "In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval-augmented generation (RAG) lowers but does not remove this risk, and sensitive legal data often forces the use of small local models. We ask whether an agentic RAG pipeline hallucinates less than a vanilla single-pass baseline while still answering answerable questions. Over a curated question answer index of Turkish tax rulings, the two systems share one index, one embedding model, and the same chat models; we test 150 answerable and 150 out-of-corpus questions at two scales (Qwen3.5 4B and 9B). The unanswerable set is built as hard negatives, and every answer is scored by two independent judges from families that did not build the data, with bootstrap confidence intervals and exact McNemar tests. Making the pipeline commit to answerability before it drafts lowers judge rated fabrication from 0.65 to 0.45 at 4B and from 0.72 to 0.37 at 9B, both statistically significant, while answerable-set accuracy is preserved (0.44 versus 0.43 and 0.47 versus 0.41) at the cost of refusing 13% of answerable questions instead of 3-4%. The gain is larger at 9B, so model scale affects the size of the reduction rather than its presence. We also show why the choice of mechanism matters. On hard negatives retrieval similarity no longer separates answerable from unanswerable questions, so a score-based abstention gate breaks while the decision-level commitment does not.",
+    "tier": "none",
+    "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+    "track": "",
+    "updated": "2026-12-26",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.42876v1"
    }
   },
   "Text Quality Evaluation": {
@@ -143491,6 +144573,39 @@
     "venue_source": "s2",
     "venue_year": "2024",
     "version": "2410.12735v5"
+   },
+   "2410.12869": {
+    "abs_url": "https://arxiv.org/abs/2410.12869",
+    "authors": [
+     "Zhengyu Hu",
+     "Jieyu Zhang",
+     "Zhihan Xiong",
+     "Alexander Ratner",
+     "Kaize Ding",
+     "Ranjay Krishna"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2410.12869",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2410.12869v6",
+    "primary_category": "cs.CL",
+    "published": "2024-10-14",
+    "status": "unknown",
+    "summary": "Despite the remarkable success of Large Language Models (LLMs), evaluating their outputs' quality regarding preference remains a critical challenge. While existing works usually leverage a strong LLM as the judge for comparing LLMs' response pairwisely, such a single-evaluator approach is vulnerable to cyclic preference, i.e., output A is better than B, B than C, but C is better than A, causing contradictory evaluation results. To address this, we introduce PGED (Preference Graph Ensemble and Denoising), a novel approach that leverages multiple model-based evaluators to construct preference graphs, and then ensembles and denoises these graphs for acyclic, non-contradictory evaluation results. We provide theoretical guarantees for our framework, demonstrating its efficacy in recovering the ground truth preference structure. Extensive experiments on ten benchmarks demonstrate PGED's superiority in three applications: 1) model ranking for evaluation, 2) response selection for test-time scaling, and 3) data selection for model fine-tuning. Notably, PGED combines small LLM evaluators (e.g., Llama3-8B, Mistral-7B, Qwen2-7B) to outperform strong ones (e.g., Qwen2-72B), showcasing its effectiveness in enhancing evaluation reliability and improving model performance.",
+    "tier": "none",
+    "title": "Resolving Preference Conflicts in LLM-as-a-Judge",
+    "track": "",
+    "updated": "2026-12-26",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2410.12869v6"
    },
    "2410.13341": {
     "abs_url": "https://arxiv.org/abs/2410.13341",
@@ -147717,7 +148832,7 @@
     "primary_category": "cs.CL",
     "published": "2025-12-03",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -149421,14 +150536,14 @@
      "Alexa Siu"
     ],
     "code_url": "",
-    "comment": "27 pages, 15 figures, 5 tables (ver2: major revision, including new experiments, reorganization, etc)",
+    "comment": "TMLR (12/2026), 34 pages, 16 figures, 6 tables",
     "first_seen": "2026-09-22",
     "id": "2512.20169",
-    "journal_ref": "",
+    "journal_ref": "Transactions on Machine Learning Research (TMLR); 12/2026; https://openreview.net/forum?id=ud3Bauyrhk",
     "matched": [
      "llm-as-a-judge"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2512.20169v2",
+    "pdf_url": "https://arxiv.org/pdf/2512.20169v3",
     "primary_category": "cs.LG",
     "published": "2025-12-23",
     "s2": {
@@ -149440,16 +150555,16 @@
      "year": 2025
     },
     "status": "unknown",
-    "summary": "Large language models (LLMs) solve reasoning problems by first generating a rationale and then answering. We formalize reasoning as a latent variable model and derive a reward-based filtered expectation-maximization (FEM) objective for learning to reason. This view connects EM and modern reward-based optimization, and shows that the main challenge lies in designing a sampling distribution of rationales that justify correct answers. We instantiate and compare three sampling schemes: rejection sampling with a budget, self-taught reasoner (STaR), and prompt posterior sampling (PPS), which only keeps the rationalization stage of STaR that conditions on the correct answer in the prompt. We experiment with LLM-as-a-judge calibration and summarization from feedback tasks, where conditioning on the correct answer provides a strong guidance for generating rationales. Our experiments show the efficacy of PPS over other sampling schemes, and that the sampling scheme can have a significant impact on performance.",
+    "summary": "Large language models (LLMs) can solve complex problems better by thinking about them first and rationalizing their answers. The rationalization can be viewed as introducing latent variables, and we propose an EM-like algorithm for learning to rationalize correct answers. The main challenge lies in designing a *sampling distribution* of rationales that justify correct answers. We instantiate and compare three sampling schemes: rejection sampling with a budget, self-taught reasoner (STaR), and prompt posterior sampling (PPS), which only keeps the rationalization stage of STaR that conditions on the correct answer in the prompt. We experiment with two supervised human-rating prediction tasks with observed scalar labels: LLM-as-a-judge calibration and summarization from feedback, where conditioning on the correct answer provides strong guidance for generating rationales. Across 45 model-metric settings, PPS attains the highest test accuracy in 37 settings, showing that the proposal distribution can have a significant impact on performance.",
     "tier": "none",
-    "title": "Learning to Reason in LLMs by Expectation Maximization",
+    "title": "LLM Iterative Fine-Tuning as Filtered Expectation Maximization",
     "track": "",
-    "updated": "2026-01-31",
+    "updated": "2026-12-26",
     "venue": "",
     "venue_evidence": "",
     "venue_source": "",
     "venue_year": "",
-    "version": "2512.20169v2"
+    "version": "2512.20169v3"
    },
    "2512.20237": {
     "abs_url": "https://arxiv.org/abs/2512.20237",
@@ -157063,7 +158178,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -161034,7 +162149,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [],
      "venue": "",
      "year": 2026
@@ -161108,7 +162223,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -161537,7 +162652,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-28",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -162009,7 +163124,7 @@
     "primary_category": "cs.CL",
     "published": "2026-09-30",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -172897,6 +174012,243 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.41429v1"
+   },
+   "2612.42043": {
+    "abs_url": "https://arxiv.org/abs/2612.42043",
+    "authors": [
+     "Peizhong Gao",
+     "Fenghang Guo",
+     "Yifei Zhao",
+     "Muyu Liu",
+     "Yichi Liu",
+     "Yue Song",
+     "Yuhao Qu",
+     "Ziyi Wang",
+     "Chenxu Liu",
+     "Xuanlang Dai",
+     "Xiaokun Yuan",
+     "Wenxuan Zhao",
+     "Zihang Wang",
+     "Zilong Huang",
+     "Xu An",
+     "Minbin Huang",
+     "Dolly Deng",
+     "Yiting Chen",
+     "Cola Huang",
+     "Long Ling",
+     "Ximing Xing",
+     "Tianyi Bai",
+     "Xinyuan Wang",
+     "Zeno Zeng",
+     "Maxm Pan"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.42043",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42043v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-25",
+    "status": "unknown",
+    "summary": "We introduce Hy3DUniverse to explore the current limits of 3D creation by coding agents. Across Blender, Three.js and Unreal Engine, the tasks cover Individual Assets, Scene Composition and Dynamic and Interactive Content. They draw on six capabilities, from modelling geometry to coordinating motion and responding to user input. For each task, we design views and actions that reveal whether the result meets its requirements. We develop a unified evaluation framework that checks whether each submission runs correctly and assesses its content accuracy and visual quality. It combines automated tests with task-specific visual checks through a standardised rubric development process. Our experiments examine the strengths and weaknesses of leading coding agents across different types of 3D tasks. We report results on a 45-task subset of Hy3DUniverse.",
+    "tier": "none",
+    "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+    "track": "",
+    "updated": "2026-12-25",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.42043v1"
+   },
+   "2612.43851": {
+    "abs_url": "https://arxiv.org/abs/2612.43851",
+    "authors": [
+     "Yufeng Zhao",
+     "Shenghe Zheng",
+     "Yun Luo",
+     "Jiatong Zhao",
+     "Qianjia Cheng",
+     "Fangchen Yu",
+     "Mingtao Huang",
+     "Ganqu Cui",
+     "Ning Ding",
+     "Yuan Shen",
+     "Kai Chen",
+     "Yu Cheng"
+    ],
+    "code_url": "https://github.com/epsilondylan/rubricverifier-stem",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.43851",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.43851v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-27",
+    "status": "unknown",
+    "summary": "Rubric-based rewards offer a promising way to provide dense supervision for long-form STEM reasoning, but their effectiveness ultimately depends on the verifier that converts rubric criteria into reward. We study rubric verifiers as criterion-vector reward interfaces and evaluate three properties required for their use in reinforcement learning: criterion-verdict correctness, surface-form invariance, and servable output compliance. To study these requirements, we introduce Rubric-Hard-STEM, a 500-example diagnostic benchmark spanning five STEM domains and 4,149 criterion labels, and develop RubricVerifier-STEM, a compact 4B verifier trained with diverse-source SFT, agreement-first RSFT, and interface-aware RL. Despite its scale, RubricVerifier-STEM reaches 84.79% criterion accuracy and 83.94% per-example macro accuracy, outperforming all evaluated specialized verifier baselines, while using only 27% as many completion tokens as GPT-OSS-120B. Using RubricVerifier-STEM as the reward model raises Qwen3-4B-Thinking's average score across 17 STEM benchmarks from 38.26% to 47.52%. The resulting score is 0.42 percentage points below the GPT-OSS-120B reward run. Together, these results show that a compact, auditable criterion-level verifier can provide an effective reward interface for STEM reasoning, connecting local grading fidelity to downstream RL performance. Code is available at https://github.com/epsilondylan/rubricverifier-stem.",
+    "tier": "none",
+    "title": "RubricVerifier-STEM: Auditable Criterion-Level Rewards for STEM Reasoning",
+    "track": "",
+    "updated": "2026-12-27",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.43851v1"
+   },
+   "2612.44501": {
+    "abs_url": "https://arxiv.org/abs/2612.44501",
+    "authors": [
+     "Kailin Huang",
+     "Junxi Wu",
+     "Bin Chen",
+     "Hao Wu",
+     "Shu-Tao Xia"
+    ],
+    "code_url": "https://github.com/kalinplus/AHA",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44501",
+    "journal_ref": "",
+    "matched": [
+     "llm-as-a-judge"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44501v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "status": "unknown",
+    "summary": "The rapid development of large language models (LLMs) has raised widespread concerns about their potential misuse, making reliable discrimination between AI-generated and human-written text a pressing challenge. Existing methods output only a classification label, lacking user-friendly explanations and failing to leverage the reasoning capabilities of LLMs. LLM-as-a-Judge approaches deliver promising results, but they suffer from unstable reasoning and inherent model biases. To address these limitations, we propose the Adversarial Hypothesis Audit (AHA) framework, which formulates AI-generated text detection as a hypothesis audit process. Through a structured audit pipeline comprising the Initial Judge, the Challenger, the Defender, and the Auditor, AHA can uncover and mitigate biases in the initial judgment, achieving robust detection with both reasoning and interpretability. Extensive experiments demonstrate that AHA achieves state-of-the-art performance, with an average relative improvement of 15.77% in accuracy across four benchmarks compared to the strongest prior baseline. We further conduct detailed analyses, including assessments of AHA's reasoning quality and error-correction capability. Empirically, AHA rectifies 46.94% of erroneous initial judgments while preserving 94.66% of correct predictions, verifying its dynamic error-correction capacity. Our code is available at https://github.com/kalinplus/AHA.",
+    "tier": "none",
+    "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44501v1"
+   },
+   "2612.44511": {
+    "abs_url": "https://arxiv.org/abs/2612.44511",
+    "authors": [
+     "Jingcheng Xie",
+     "Xiaoyu Liu",
+     "Hongzhan Chen",
+     "Yaozong Shen",
+     "Linjie Mu",
+     "Haosheng Zou",
+     "Yiqing Cai",
+     "Xueyi Zhang",
+     "Jeff Chen"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2612.44511",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44511v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective response. Through within-scenario behavioral analysis, online side-by-side (SBS) pairwise confirmation, and expert revision, we define a scenario-adaptive reference ideal state and 14 executable rubric criteria. To connect these criteria to holistic preference alignment and RL, 93 expert annotators produced over 80,000 raw preference pairs over six weeks to build a generated-response benchmark, held-out evaluator test sets, and training data for Style RM, an open-source in-domain proxy reward model. Model comparisons expose strong dimensional trade-offs between presentation and interaction strategy, so four-dimension and criterion-level profiles reveal gaps in logical progression, unnecessary follow-up, and list construction that any single scalar rank can mask. On five-expert human consensus under our four-dimension schema, the structured Rubric protocol adds +13.1 points of strict agreement over raw prompting on the same backbone (65.4% versus 52.3%), while Style RM reaches 70.9%. In GRPO alignment of HY3-295B-A30B (256 GPUs over six days), Style RM lifts the paired Rubric win rate by 9.77 percentage points without significantly changing plain-text length or lowering mean basic task quality.",
+    "tier": "none",
+    "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44511v1"
+   },
+   "2612.44844": {
+    "abs_url": "https://arxiv.org/abs/2612.44844",
+    "authors": [
+     "Minghao Wu",
+     "Weixuan Wang",
+     "Yuchun Fan",
+     "Jiangnan Li",
+     "Ruize Gao",
+     "Jialong Tang",
+     "Haoran Wei",
+     "Alexandra Birch",
+     "Baosong Yang"
+    ],
+    "code_url": "",
+    "comment": "Project Page: https://qwen-multilingual.github.io/mt-marathon/",
+    "first_seen": "2026-12-30",
+    "id": "2612.44844",
+    "journal_ref": "",
+    "matched": [
+     "rubric"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.44844v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [],
+     "venue": "",
+     "year": ""
+    },
+    "status": "unknown",
+    "summary": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning multiple related documents. Its 60 assignments cover five domains and both directions between Chinese and English. We derive scoring rubrics from client briefs and real source documents. To validate the rubrics and reference translations, we combine automated checks with review by bilingual experts. Across two agent harnesses, the strongest of 17 models passes 92.7% of the rubrics on average, yet only 10.8% of its submissions pass every rubric. Most of the failures we examine stem from errors in the first draft. When reviewing their translations, agents focus on form rather than meaning and often overlook omissions and mistranslations. MT-Marathon broadens the scope of machine translation research from how well agents translate individual texts to how reliably they complete client assignments over long horizons.",
+    "tier": "none",
+    "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2612.44844v1"
+   },
+   "2612.45094": {
+    "abs_url": "https://arxiv.org/abs/2612.45094",
+    "authors": [
+     "Yaoshuo Wu",
+     "Haiqin Yang",
+     "Zhong Ming"
+    ],
+    "code_url": "https://github.com/Potato0705/CVM",
+    "comment": "Accepted at AAAI 2027 (Main Track). 17 pages including Appendices A-F. Code and audit artifacts at https://github.com/Potato0705/CVM",
+    "first_seen": "2026-12-30",
+    "id": "2612.45094",
+    "journal_ref": "",
+    "matched": [
+     "essay scoring"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45094v1",
+    "primary_category": "cs.CL",
+    "published": "2026-12-28",
+    "status": "accepted",
+    "summary": "In automated English essay scoring, quadratic weighted kappa (QWK) with human scores remains the de facto standard for large language model (LLM) graders. However, QWK on unmodified essays does not reveal whether irrelevant text can inflate scores. Building on prior two-sided behavioral testing, we introduce the Construct Validity Margin (CVM), which compares score inflation from irrelevant edits against score drops from content degradation in units of single-human-rater noise. Evaluating eight open-weight LLM graders reveals that among grader-prompt configurations with QWK of at least 0.5, 18 of 27 on ASAP and 16 of 23 on PERSUADE 2.0 show more score inflation from irrelevant edits than score loss from content degradation. On ASAP, CVM-based selection lowers held-out keyword attack success by 2.48 percentage points relative to selecting by mean positive irrelevant-edit inflation alone, from 58.32% to 55.84%. On four ASAP prompts, compositional edits increase mean test inflation by 4.9 percentage points of the score range over the single-edit baseline. CVM-inspired contrastive fine-tuning raises mean worst-operator CVM from +0.19 to +0.51 in score-range units on tested added-text edits, while revealing a potential QWK trade-off and reliance on length cues. Deployments should therefore report validity evidence, including two-sided perturbation results and absolute inflation bounds, along with accuracy.",
+    "tier": "top",
+    "title": "Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders",
+    "track": "main",
+    "updated": "2026-12-28",
+    "venue": "AAAI",
+    "venue_evidence": "Accepted at AAAI 2027 (Main Track). 17 pages including Appendices A-F. Code and audit artifacts at https://github.com/Potato0705/CVM",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.45094v1"
    }
   },
   "Writing Agent": {
@@ -179629,7 +180981,7 @@
     "primary_category": "cs.CL",
     "published": "2025-06-22",
     "s2": {
-     "checked": "2026-11-22",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -190569,6 +191921,37 @@
     "venue_year": "",
     "version": "2608.12337v1"
    },
+   "2608.12984": {
+    "abs_url": "https://arxiv.org/abs/2608.12984",
+    "authors": [
+     "Xing Zhang",
+     "Yanwei Cui",
+     "Guanghui Wang",
+     "Peiyang He"
+    ],
+    "code_url": "",
+    "comment": "",
+    "first_seen": "2026-12-30",
+    "id": "2608.12984",
+    "journal_ref": "",
+    "matched": [
+     "report generation"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2608.12984v2",
+    "primary_category": "cs.MA",
+    "published": "2026-08-13",
+    "status": "unknown",
+    "summary": "A financial filing can report a balance and a forecast in the same sentence. If the forecast is disputed, which claims can a report still support? Reconcile Once links each numerical observation to its measurement period, its publication date, and the passage that supports it. Language-model agents write sections in parallel from a shared ledger of values available by the report's cutoff date. On each of 12 Oracle filing dates, the ledger selected management's latest estimate of what percentage of the balance it would recognize as revenue within a year. When we pooled quarters, it selected an older forecast on four dates. In 28 withdrawal trials, removing an individual observation preserved every other period-specific value. Removing its passage left another value unsupported in 20 trials, and removing its filing did so in all 28. Across three generated briefs, all 104 references to ledger values resolved, yet five wording errors survived review. One brief correctly cited forecasts of 10% and 12% and described them as equal.",
+    "tier": "none",
+    "title": "Reconcile Once, Write Anytime: A Temporal Evidence Ontology for Long-Form Report Generation",
+    "track": "",
+    "updated": "2026-12-28",
+    "venue": "",
+    "venue_evidence": "",
+    "venue_source": "",
+    "venue_year": "",
+    "version": "2608.12984v2"
+   },
    "2608.13947": {
     "abs_url": "https://arxiv.org/abs/2608.13947",
     "authors": [
@@ -191391,7 +192774,7 @@
     "primary_category": "cs.CL",
     "published": "2026-08-31",
     "s2": {
-     "checked": "2026-11-30",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle",
       "Review"
@@ -192525,7 +193908,7 @@
     "primary_category": "cs.AI",
     "published": "2026-09-26",
     "s2": {
-     "checked": "2026-11-28",
+     "checked": "2026-12-30",
      "types": [
       "JournalArticle"
      ],
@@ -195489,6 +196872,79 @@
     "venue_source": "",
     "venue_year": "",
     "version": "2612.40515v1"
+   },
+   "2612.42116": {
+    "abs_url": "https://arxiv.org/abs/2612.42116",
+    "authors": [
+     "Natasha Atmadja",
+     "Erick Purwanto",
+     "Yihui Li",
+     "J. Elliot Casal",
+     "Detong Xia"
+    ],
+    "code_url": "",
+    "comment": "32nd International Conference on Intelligent User Interfaces (IUI 2027)",
+    "first_seen": "2026-12-30",
+    "id": "2612.42116",
+    "journal_ref": "",
+    "matched": [
+     "writing assistant"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42116v1",
+    "primary_category": "cs.HC",
+    "published": "2026-12-25",
+    "s2": {
+     "checked": "2026-12-30",
+     "types": [
+      "Review"
+     ],
+     "venue": "",
+     "year": 2026
+    },
+    "status": "accepted",
+    "summary": "Intelligent writing assistants can improve drafts quickly, but immediate one-shot rewrites may bypass the reflection through which writers exercise agency, calibrate reliance on AI, maintain authorship, and preserve their voice. We present Revisage Analytics, a student-facing interface for argumentative revision that combines an effectiveness-aware Crossley argument diagram with Staged Feedback. Before acting on feedback, writers can use the diagram to identify missing argument elements, inspect support relationships, and compare the effectiveness of individual elements. Writers can request feedback in three stages. Location cues flag missing, weak, or poorly connected elements. Writers can then request indirect hints to guide self-correction and, if needed, direct revisions with explanations and justifications. Our mixed-methods study compared Staged Feedback and Immediate Feedback in a randomized experiment using the same diagram in both conditions. The study also included interaction-log analysis, stimulated-recall interviews, and expert linguistic review. Writers using Staged Feedback reported significantly higher levels of calibrated reliance, authorship, and voice preservation. Many Staged Feedback sessions ended without direct corrections. Linguistic analysis showed that writers who accessed corrections often expressed the suggested changes in their own words. Logs and interviews showed that writers navigated the diagram nonsequentially and revised deliberately before requesting corrections. We introduce revision-by-escalation, a mixed-initiative interaction paradigm that pairs inspectable, effectiveness-aware argument diagnostics with writer-controlled escalation of AI help. Together, the experimental and process data suggest that letting writers choose what to revise and how much help to request can support deliberate revision, calibrated reliance, authorship, and voice.",
+    "tier": "strong",
+    "title": "What to Revise, How Much Help? Effectiveness-Aware Argument Diagram and Progressive AI Feedback for Agency, Calibrated Reliance, Authorship, and Voice",
+    "track": "main",
+    "updated": "2026-12-25",
+    "venue": "IUI",
+    "venue_evidence": "32nd International Conference on Intelligent User Interfaces (IUI 2027)",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.42116v1"
+   },
+   "2612.42395": {
+    "abs_url": "https://arxiv.org/abs/2612.42395",
+    "authors": [
+     "Ruizi Wang",
+     "Yuxin Chen",
+     "Peilin Li",
+     "Qian Yang",
+     "Qianwen Wang"
+    ],
+    "code_url": "",
+    "comment": "24 pages, 15 figures. Accepted to IUI 2027",
+    "first_seen": "2026-12-30",
+    "id": "2612.42395",
+    "journal_ref": "",
+    "matched": [
+     "co-writing",
+     "collaborative writing"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.42395v1",
+    "primary_category": "cs.HC",
+    "published": "2026-12-25",
+    "status": "accepted",
+    "summary": "Effective human-AI collaborative writing depends not only on AI design choices but also on the interaction strategies people employ. However, studying these interactions at scale is difficult. Qualitative analysis preserves context but is labor-intensive, while automatic analyses obscure fine-grained patterns. We present InkPulse, a visual analytics system that helps analysts turn situated observations of individual writing sessions into inspectable, revisable, and reusable pattern specifications. Specifically, analysts identify a promising fine-grained pattern in the visualization of human-AI interactions, explain its significance in natural language, and iteratively refine its specification to retrieve similar patterns across sessions and datasets. Retrieved results can then reveal the relationship between co-writing outcomes and particular fine-grained patterns. Across 15 case-derived patterns, InkPulse shows higher retrieval precision than LLM-only pattern search. Case studies and a user study with eight researchers show first-time users completing the workflow, operationalizing a described pattern, and independently discovering diverse fine-grained patterns, while revealing a tension between precise retrieval and serendipitous exploration.",
+    "tier": "strong",
+    "title": "InkPulse: From Situated Observations to Scalable Analysis of Human-AI Co-writing",
+    "track": "main",
+    "updated": "2026-12-25",
+    "venue": "IUI",
+    "venue_evidence": "24 pages, 15 figures. Accepted to IUI 2027",
+    "venue_source": "comment",
+    "venue_year": "2027",
+    "version": "2612.42395v1"
    }
   }
  }

@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-29** (UTC).
+"submitted to X" is never counted as X. Generated on **2026-12-30** (UTC).
 Back to the [main page](../README.md).
 
-1146 of 4414 papers carry venue evidence.
+1150 of 4445 papers carry venue evidence.
 
-## Top-tier venues (782)
+## Top-tier venues (784)
 
 ### EMNLP (228)
 
@@ -472,10 +472,11 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### ICLR (93)
+### ICLR (94)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-28**|Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery|ICLR 2027|Search & Control for Generation|[2612.44312](https://arxiv.org/abs/2612.44312)|
 |**2026-12-24**|Titrate: Evaluating LLM agents with fewer executions|ICLR 2027|Search & Control for Generation|[2612.40453](https://arxiv.org/abs/2612.40453)|
 |**2026-12-23**|MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference|ICLR 2027|Self-Refine & Self-Correction|[2612.39913](https://arxiv.org/abs/2612.39913)|
 |**2026-12-22**|Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning|ICLR 2027|Text Quality Evaluation|[2612.37570](https://arxiv.org/abs/2612.37570)|
@@ -570,10 +571,11 @@ Back to the [main page](../README.md).
 |**2024-06-20**|SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal|ICLR 2024|Text Quality Evaluation|[2406.14598](https://arxiv.org/abs/2406.14598)|
 |**2024-05-25**|Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection|ICLR 2024|Writing Agent|[2405.16178](https://arxiv.org/abs/2405.16178)|
 
-### AAAI (91)
+### AAAI (92)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-28**|Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders|AAAI 2027|Text Quality Evaluation|[2612.45094](https://arxiv.org/abs/2612.45094)|
 |**2026-12-21**|SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization|AAAI 2027|Reward & Value Models|[2612.34791](https://arxiv.org/abs/2612.34791)|
 |**2026-12-19**|Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning|AAAI 2025|Reward & Value Models, Synthetic Preference Data|[2612.32469](https://arxiv.org/abs/2612.32469)|
 |**2026-12-16**|TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models|AAAI 2027|Iterative Revision & Text Editing|[2612.26137](https://arxiv.org/abs/2612.26137)|
@@ -868,7 +870,7 @@ Back to the [main page](../README.md).
 |**2024-10-22**|Optimizing LLMs with Direct Preferences: A Data Efficiency Perspective|SIGIR 2024|Synthetic Preference Data|[2410.16586](https://arxiv.org/abs/2410.16586)|
 |**2024-05-02**|On the Evaluation of Machine-Generated Reports|SIGIR 2024|Writing Agent|[2405.00982](https://arxiv.org/abs/2405.00982)|
 
-## Strong venues (42)
+## Strong venues (44)
 
 ### COLING (22)
 
@@ -923,10 +925,12 @@ Back to the [main page](../README.md).
 |**2024-12-25**|Using Large Language Models for Automated Grading of Student Writing about Science|AIED 2024|Text Quality Evaluation|[2412.18719](https://arxiv.org/abs/2412.18719)|
 |**2024-11-28**|The Impact of Example Selection in Few-Shot Prompting on Automated Essay Scoring Using GPT Models|AIED 2024|Text Quality Evaluation|[2411.18924](https://arxiv.org/abs/2411.18924)|
 
-### IUI (2)
+### IUI (4)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-25**|What to Revise, How Much Help? Effectiveness-Aware Argument Diagram and Progressive AI Feedback for Agency, Calibrated Reliance, Authorship, and Voice|IUI 2027|Self-Refine & Self-Correction, Writing Agent|[2612.42116](https://arxiv.org/abs/2612.42116)|
+|**2026-12-25**|InkPulse: From Situated Observations to Scalable Analysis of Human-AI Co-writing|IUI 2027|Writing Agent|[2612.42395](https://arxiv.org/abs/2612.42395)|
 |**2026-12-22**|Leveraging Dialogues for Contribution Attribution in Human-AI Co-Writing|IUI 2027|Writing Agent|[2612.36315](https://arxiv.org/abs/2612.36315)|
 |**2024-10-26**|Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks|IUI 2024|Text Quality Evaluation|[2410.20266](https://arxiv.org/abs/2410.20266)|
 
