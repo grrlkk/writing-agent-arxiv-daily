@@ -2,15 +2,16 @@
 
 > Edit-intention taxonomies, revision histories, and text-editing models — the direct precedent for FEAK-TC's action taxonomy (B1/W2).
 
-224 papers, newest first. Generated on **2026-12-30** (UTC).
+225 papers, newest first. Generated on **2027-01-01** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (140)](#2026) · [2025 (47)](#2025) · [2024 (37)](#2024)
+Browse by year: [2026 (141)](#2026) · [2025 (47)](#2025) · [2024 (37)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-29**|<details><summary>DStream: Parallel Speculative Decoding with Streaming Target Features</summary><br>Parallel drafters accelerate speculative decoding by predicting multiple tokens in one forward pass. However, accuracy declines at later positions, and early errors can block the acceptance of subsequent correct tokens. Iterative refinement can address both issues, but each additional pass incurs latency. We introduce DStream, a parallel speculative decoding framework that exploits the progressive availability of target hidden states to generate and refine drafts during verification. DStream fir...</details>|-|Jinwei Gan et al.|[2612.46599](https://arxiv.org/abs/2612.46599)|null|
 |**2026-12-23**|<details><summary>OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds</summary><br>We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints. To bypass non-differentiable token spaces, we compute directional derivatives of a surrogate objective function in continuous embedding space, decoupling gradient evaluation from sequence generation. We...</details>|NeurIPS 2026 (workshop)|Amirfarrokh Iranitalab et al.|[2612.39938](https://arxiv.org/abs/2612.39938)|null|
 |**2026-12-19**|<details><summary>TranslActive: Supporting Translators' Active Intervention in Machine Translation with LLMs</summary><br>Machine translation is commonly integrated into translators' work through post-editing, which limits them to passively editing machine output. This workflow reduces their control over the translation process, relegating them to less creative and more mechanical tasks. We aim to facilitate their autonomy and expertise throughout the machine translation process by aligning LLMs with their cognitive processes and professional workflows. Through iterative design with translation professors, we intro...</details>|-|Junhyeong Hwangbo et al.|[2612.32274](https://arxiv.org/abs/2612.32274)|null|
 |**2026-12-19**|<details><summary>Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing</summary><br>When a language model edits a human draft, the finished document mostly reflects the human author; the change between versions is where the editor acted. This makes edit-category prediction a measurement problem: should we represent the document or the edit, and do benchmark scores reflect the requested category or the instruction template used to generate it? We benchmark eight stylometric, lexical, and neural representations on all 273,418 GEN edits, then test template transfer with four repre...</details>|-|Md Olid Hasan Bhuiyan et al.|[2612.31887](https://arxiv.org/abs/2612.31887)|null|

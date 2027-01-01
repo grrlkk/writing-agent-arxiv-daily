@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2026-12-30** (UTC).
+"submitted to X" is never counted as X. Generated on **2027-01-01** (UTC).
 Back to the [main page](../README.md).
 
-1150 of 4445 papers carry venue evidence.
+1152 of 4482 papers carry venue evidence.
 
-## Top-tier venues (784)
+## Top-tier venues (786)
 
 ### EMNLP (228)
 
@@ -472,10 +472,11 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### ICLR (94)
+### ICLR (95)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-30**|Self-Supervised Object-Centric Cross-View Reasoning from a Single Image|ICLR 2027|Text Quality Evaluation|[2612.47774](https://arxiv.org/abs/2612.47774)|
 |**2026-12-28**|Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery|ICLR 2027|Search & Control for Generation|[2612.44312](https://arxiv.org/abs/2612.44312)|
 |**2026-12-24**|Titrate: Evaluating LLM agents with fewer executions|ICLR 2027|Search & Control for Generation|[2612.40453](https://arxiv.org/abs/2612.40453)|
 |**2026-12-23**|MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference|ICLR 2027|Self-Refine & Self-Correction|[2612.39913](https://arxiv.org/abs/2612.39913)|
@@ -668,7 +669,7 @@ Back to the [main page](../README.md).
 |**2024-05-26**|Automatically Generating Numerous Context-Driven SFT Data for LLMs across Diverse Granularity|AAAI 2024|Multilingual & Cross-Lingual Agents|[2405.16579](https://arxiv.org/abs/2405.16579)|
 |**2024-05-02**|The Psychosocial Impacts of Generative AI Harms|AAAI 2024|Writing Agent|[2405.01740](https://arxiv.org/abs/2405.01740)|
 
-### ICML (43)
+### ICML (44)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
@@ -690,6 +691,7 @@ Back to the [main page](../README.md).
 |**2026-04-27**|Large Language Models Explore by Latent Distilling|ICML 2026|Writing Agent|[2604.24927](https://arxiv.org/abs/2604.24927)|
 |**2025-12-22**|Demystifying LLM-as-a-Judge: Analytically Tractable Model for Inference-Time Scaling|ICML 2026|Search & Control for Generation, Text Quality Evaluation|[2512.19905](https://arxiv.org/abs/2512.19905)|
 |**2025-12-06**|When Distance Distracts: Representation Distance Bias in BT-Loss for Reward Models|ICML 2026|Reward & Value Models|[2512.06343](https://arxiv.org/abs/2512.06343)|
+|**2025-11-30**|ReJump: A Tree-Jump Representation for Analyzing and Improving LLM Reasoning|ICML 2026|Search & Control for Generation|[2512.00831](https://arxiv.org/abs/2512.00831)|
 |**2025-11-26**|How to Correctly Report LLM-as-a-Judge Evaluations|ICML 2026|Text Quality Evaluation|[2511.21140](https://arxiv.org/abs/2511.21140)|
 |**2025-11-20**|PersonaDrift: A Benchmark for Temporal Anomaly Detection in Language-Based Dementia Monitoring|ICML 2025|Semantic Drift & Faithfulness|[2511.16445](https://arxiv.org/abs/2511.16445)|
 |**2025-10-01**|Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards|ICML 2026|Search & Control for Generation|[2510.01167](https://arxiv.org/abs/2510.01167)|
