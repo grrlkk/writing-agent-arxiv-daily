@@ -2,15 +2,16 @@
 
 > Whether a model can improve its own draft with no external signal — the baseline the TVM has to beat (RQ4).
 
-411 papers, newest first. Generated on **2027-01-01** (UTC).
+412 papers, newest first. Generated on **2027-01-02** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (281)](#2026) · [2025 (66)](#2025) · [2024 (64)](#2024)
+Browse by year: [2026 (282)](#2026) · [2025 (66)](#2025) · [2024 (64)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-31**|<details><summary>Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement</summary><br>Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take o...</details>|-|Zeyi Chen et al.|[2612.50976](https://arxiv.org/abs/2612.50976)|null|
 |**2026-12-29**|<details><summary>A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results</summary><br>Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and c...</details>|-|Jee Eun Kim et al.|[2612.46500](https://arxiv.org/abs/2612.46500)|null|
 |**2026-12-29**|<details><summary>Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel</summary><br>Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where...</details>|-|Biao Shi et al.|[2612.46393](https://arxiv.org/abs/2612.46393)|null|
 |**2026-12-29**|<details><summary>Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation</summary><br>Large Reasoning Models trained with reinforcement learning and long Chain-of-Thought supervision perform well on mathematics, formal logic, programming, and scientific tasks, but their reasoning traces frequently become longer and more repetitive than accuracy gains justify. This survey reviews single-trajectory methods for maintaining or improving accuracy with fewer output tokens, counting both reasoning and answer tokens while setting aside parallel test-time scaling, serving-system optimizat...</details>|-|Lihao Zhuang et al.|[2612.46268](https://arxiv.org/abs/2612.46268)|null|

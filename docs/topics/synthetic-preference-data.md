@@ -2,15 +2,16 @@
 
 > Preference pairs without human labels — corruption, perturbation, contrastive negatives, RLAIF. Closest prior art to FEAK-guided corruption (W3).
 
-491 papers, newest first. Generated on **2027-01-01** (UTC).
+492 papers, newest first. Generated on **2027-01-02** (UTC).
 Back to the [archive index](../archive.md) · [main page](../../README.md).
 
-Browse by year: [2026 (303)](#2026) · [2025 (95)](#2025) · [2024 (93)](#2024)
+Browse by year: [2026 (304)](#2026) · [2025 (95)](#2025) · [2024 (93)](#2024)
 
 ## 2026
 
 |Publish Date|Title|Venue|Authors|PDF|Code|
 |---|---|---|---|---|---|
+|**2026-12-31**|<details><summary>EchoAlign: Learning Personalized Style from Parts to Whole</summary><br>Users differ in how they prefer responses to be expressed, including their desired levels of style attributes such as formality and concision. Supporting diverse style preferences in production calls for adaptation from limited preference data and compact personalization parameters alongside a shared model. We introduce EchoAlign, a family of two-stage preference-learning methods that progressively encode personalized style guidance into a compact soft prompt while keeping the language-model bac...</details>|-|Lyucheng Wu et al.|[2612.50284](https://arxiv.org/abs/2612.50284)|null|
 |**2026-12-26**|<details><summary>Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales</summary><br>In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval-augmented generation (RAG) lowers but does not remove this risk, and sensitive legal data often forces the use of small local models. We ask whether an agentic RAG pipeline hallucinates less than a vanilla single-pass baseline while still answering answerable questions. Over a curated question answer index of Turkish tax rulings, the two systems share one index, one embedding...</details>|-|Erdem Atak et al.|[2612.42876](https://arxiv.org/abs/2612.42876)|null|
 |**2026-12-24**|<details><summary>Blink's Awakening: A Recipe for Fast Static Embedding Models</summary><br>Static embedding models represent a text as the mean of its token vectors. With no attention or feed-forward layers, they are orders of magnitude faster than transformer encoders while retaining strong retrieval and similarity performance. We present three static models: blink-8M (English, 7.7M parameters), blink-multilingual-64M (100+ languages, 64.0M parameters), and blink-code-16M (code retrieval, 16.0M parameters), all trained with the same recipe. For each model, we train a domain-specific...</details>|-|Stéphan Tulkens et al.|[2612.40504](https://arxiv.org/abs/2612.40504)|null|
 |**2026-12-23**|<details><summary>Multilingual LLM Judges Reward Agreement with the Prompt's Language</summary><br>LLM judges label preference data and rank models across languages, and may favor English. Earlier comparisons often let language vary with correctness or content, so they cannot tell English preference from prompt agreement. We separate the two with content-matched responses and a prompt-only intervention in 22 judge configurations and 23 language subsets. Translating only the prompt into English, with both responses fixed, raises selection of a fully English response from 1.5-3.9% to 71.0-76.4%...</details>|-|Hyunjung Byun et al.|[2612.39126](https://arxiv.org/abs/2612.39126)|null|

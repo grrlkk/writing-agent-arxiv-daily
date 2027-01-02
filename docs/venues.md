@@ -9,12 +9,12 @@ metadata can be missing for older papers as well as recent preprints. Papers
 without a known venue are re-checked monthly, so this page fills in over time.
 
 Workshop, Findings, and demo tracks are listed apart from main-track papers, and
-"submitted to X" is never counted as X. Generated on **2027-01-01** (UTC).
+"submitted to X" is never counted as X. Generated on **2027-01-02** (UTC).
 Back to the [main page](../README.md).
 
-1152 of 4482 papers carry venue evidence.
+1153 of 4496 papers carry venue evidence.
 
-## Top-tier venues (786)
+## Top-tier venues (787)
 
 ### EMNLP (228)
 
@@ -472,10 +472,11 @@ Back to the [main page](../README.md).
 |**2024-04-23**|Aligning LLM Agents by Learning Latent Preference from User Edits|NeurIPS 2024|Writing Agent|[2404.15269](https://arxiv.org/abs/2404.15269)|
 |**2021-05-20**|KLUE: Korean Language Understanding Evaluation|NeurIPS 2021|Korean Writing & NLP|[2105.09680](https://arxiv.org/abs/2105.09680)|
 
-### ICLR (95)
+### ICLR (96)
 
 |Publish Date|Title|Venue|Topics|PDF|
 |---|---|---|---|---|
+|**2026-12-31**|CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark|ICLR 2027|Reward & Value Models|[2612.50188](https://arxiv.org/abs/2612.50188)|
 |**2026-12-30**|Self-Supervised Object-Centric Cross-View Reasoning from a Single Image|ICLR 2027|Text Quality Evaluation|[2612.47774](https://arxiv.org/abs/2612.47774)|
 |**2026-12-28**|Reusing Trainable States, Not Just Solutions: Policy-Archive Search at Test Time for Automated Discovery|ICLR 2027|Search & Control for Generation|[2612.44312](https://arxiv.org/abs/2612.44312)|
 |**2026-12-24**|Titrate: Evaluating LLM agents with fewer executions|ICLR 2027|Search & Control for Generation|[2612.40453](https://arxiv.org/abs/2612.40453)|
